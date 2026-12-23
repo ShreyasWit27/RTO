@@ -9,13 +9,20 @@ from typing import Any
 import joblib
 import numpy as np
 import pandas as pd
-from imblearn.over_sampling import SMOTE
-from imblearn.pipeline import Pipeline as ImbPipeline
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import StratifiedKFold, cross_validate
 from sklearn.pipeline import Pipeline
 from sklearn.tree import DecisionTreeClassifier
+
+try:
+    from imblearn.over_sampling import SMOTE
+    from imblearn.pipeline import Pipeline as ImbPipeline
+    IMBLEARN_AVAILABLE = True
+except ImportError:
+    SMOTE = None
+    ImbPipeline = None
+    IMBLEARN_AVAILABLE = False
 
 from src.config import (
     CV_FOLDS,
@@ -112,6 +119,9 @@ def run_smote_cv_benchmark(
     random_state: int = RANDOM_STATE,
 ) -> dict[str, dict[str, float]]:
     """Compare SMOTE oversampling inside CV folds (zero test leakage)."""
+    if not IMBLEARN_AVAILABLE or SMOTE is None or ImbPipeline is None:
+        return {}
+
     smote_candidates = {
         "Logistic Regression (SMOTE)": LogisticRegression(
             max_iter=1500, C=1.0, random_state=random_state

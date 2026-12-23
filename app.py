@@ -203,9 +203,45 @@ def get_optional_secret(section: str, key: str, default: str | None = None) -> s
     return default
 
 
+@st.cache_resource(show_spinner="Initializing dataset and ML pipeline artifacts for first cloud run...")
+def _bootstrap_artifacts_once() -> str | None:
+    """Thread-safe one-time bootstrap when data/ or models/ are missing in cloud deploy."""
+    try:
+        from src.train_model import train_and_evaluate_all
+
+        train_and_evaluate_all(
+            raw_path=RAW_DATASET_PATH,
+            generate_if_missing=True,
+            save_artifacts=True,
+        )
+        return None
+    except Exception as exc:
+        return str(exc)
+
+
+def ensure_runtime_artifacts() -> str | None:
+    """Generate synthetic dataset and train model only if artifacts are missing on disk."""
+    has_data = CLEANED_DATASET_PATH.exists() or RAW_DATASET_PATH.exists()
+    has_model = MODEL_ARTIFACT_PATH.exists() and METRICS_ARTIFACT_PATH.exists()
+    if has_data and has_model:
+        return None
+
+    err = _bootstrap_artifacts_once()
+    if err is None:
+        load_orders_data.clear()
+        load_metrics_bundle.clear()
+        load_feature_importance.clear()
+        get_model_pipeline.clear()
+    return err
+
+
 # ---------------------------------------------------------------------------
 # Sidebar Navigation & Configurable Thresholds
 # ---------------------------------------------------------------------------
+bootstrap_error = ensure_runtime_artifacts()
+if bootstrap_error:
+    st.error(f"Automatic dataset/model bootstrap failed: {bootstrap_error}")
+
 db_init_error: str | None = None
 try:
     init_db()

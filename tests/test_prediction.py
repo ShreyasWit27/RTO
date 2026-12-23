@@ -298,3 +298,16 @@ def test_streamlit_app_all_pages_and_form_submission(tmp_path, monkeypatch) -> N
     )
     assert save_batch_predictions(nan_batch, db_path=test_db) == 1
 
+
+def test_optional_imblearn_fallback(monkeypatch) -> None:
+    import src.train_model as tm
+    from sklearn.model_selection import StratifiedKFold
+
+    df = generate_synthetic_rto_dataset(n_rows=120, random_state=42)
+    cleaned = clean_dataset(df)
+    X_train, _, y_train, _ = split_train_test(cleaned, test_size=0.25)
+
+    monkeypatch.setattr(tm, "IMBLEARN_AVAILABLE", False)
+    cv = StratifiedKFold(n_splits=2, shuffle=True, random_state=42)
+    assert tm.run_smote_cv_benchmark(X_train, y_train, cv=cv) == {}
+
