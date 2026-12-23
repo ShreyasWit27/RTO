@@ -1,0 +1,87 @@
+Feature,MI_Score
+COD_High_Value_Interaction,0.05461
+Payment_Method_COD,0.04868
+Is_COD,0.04847
+Previous_RTO_Rate,0.04319
+COD_Distance_Interaction,0.04163
+Shipping_Charges,0.03599
+Price_to_Order_Ratio,0.0324
+Payment_Method_UPI,0.02919
+Customer_Rating,0.02842
+Previous_RTO_Count,0.02571
+Delivery_Distance,0.02176
+Shipping_to_Order_Ratio,0.02155
+Location_Tier_Tier-3,0.01686
+Location_Tier_Tier-1,0.01413
+Pincode_Zone_Unknown,0.01319
+Product_Category_Fashion & Apparel,0.01204
+Product_Category_Accessories & Jewelry,0.01156
+Distance_Bucket_Remote,0.00895
+Pincode_Zone_Zone_4,0.00855
+Pincode_Zone_Zone_2,0.0085
+Product_Category_Beauty & Personal Care,0.00749
+Customer_Location_Patna,0.00691
+Pincode_Zone_Zone_8,0.00688
+Order_Day_Monday,0.00685
+Customer_Location_Indore,0.0067
+Customer_Age,0.00659
+Payment_Method_Credit Card,0.00652
+Customer_Location_Siliguri,0.00635
+Courier_Partner_Shadowfax,0.00633
+Customer_Location_Jodhpur,0.0057
+Payment_Method_Wallet,0.00562
+Payment_Method_Debit Card,0.00537
+Order_Month,0.00517
+Distance_Bucket_Long-Haul,0.00512
+Customer_Location_Mumbai,0.00511
+Customer_Location_Lucknow,0.00505
+Order_Value,0.00482
+Is_First_Order,0.00481
+Customer_Location_Ranchi,0.00463
+Product_Category_Home & Kitchen,0.00434
+Courier_Partner_Delhivery,0.00433
+Pincode_Zone_Zone_7,0.00416
+Distance_Bucket_Local,0.00319
+Distance_Bucket_Regional,0.00249
+Product_Category_Health & Wellness,0.00247
+Pincode_Zone_Zone_5,0.00219
+Customer_Location_Jaipur,0.00142
+Customer_Location_Guwahati,0.00138
+Order_Day_Sunday,0.00117
+Customer_Location_Surat,0.00077
+Customer_Location_Varanasi,0.00075
+Customer_Location_Chandigarh,0.00063
+Courier_Partner_Ecom Express,0.00046
+Previous_Orders,0.0
+Customer_Location_Chennai,0.0
+Customer_Location_Bengaluru,0.0
+Customer_Location_Ahmedabad,0.0
+Is_Peak_Season,0.0
+Is_Weekend_Order,0.0
+Product_Price,0.0
+Location_Tier_Tier-2,0.0
+Pincode_Zone_Zone_6,0.0
+Customer_Location_Kolkata,0.0
+Customer_Location_Hyderabad,0.0
+Customer_Location_Delhi,0.0
+Pincode_Zone_Zone_1,0.0
+Customer_Location_Udaipur,0.0
+Customer_Location_Kochi,0.0
+Customer_Location_Nagpur,0.0
+Customer_Location_Pune,0.0
+Pincode_Zone_Zone_3,0.0
+Order_Day_Saturday,0.0
+Order_Day_Thursday,0.0
+Order_Day_Friday,0.0
+Product_Category_Footwear,0.0
+Product_Category_Electronics,0.0
+Payment_Method_Net Banking,0.0
+Order_Day_Tuesday,0.0
+Courier_Partner_Xpressbees,0.0
+Order_Day_Wednesday,0.0
+Courier_Partner_BlueDart,0.0
+Courier_Partner_DTDC,0.0
+Age_Group_45+,0.0
+Age_Group_35-44,0.0
+Age_Group_25-34,0.0
+Age_Group_18-24,0.0

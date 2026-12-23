@@ -1,0 +1,87 @@
+Feature,Importance,Raw_Importance
+Pincode_Zone_Zone_5,0.050025,0.7883
+Product_Category_Health & Wellness,0.0356,0.560996
+Previous_RTO_Rate,0.03343,0.526795
+Is_COD,0.031362,0.494208
+Product_Category_Footwear,0.030143,0.475002
+Customer_Location_Ahmedabad,0.028653,0.451516
+Customer_Location_Chennai,0.028096,0.442743
+Customer_Location_Chandigarh,0.024672,0.388785
+Previous_RTO_Count,0.023658,0.372806
+Product_Category_Home & Kitchen,0.023471,0.369862
+Customer_Location_Bengaluru,0.022232,0.350336
+Age_Group_18-24,0.020076,0.316365
+Pincode_Zone_Zone_4,0.019954,0.314438
+Is_First_Order,0.019566,0.308322
+Product_Category_Fashion & Apparel,0.01935,0.304922
+Courier_Partner_BlueDart,0.018248,0.287547
+Pincode_Zone_Zone_3,0.018236,0.287361
+Distance_Bucket_Local,0.017783,0.280233
+Distance_Bucket_Remote,0.017271,0.272151
+Pincode_Zone_Unknown,0.017199,0.271018
+Customer_Location_Indore,0.017103,0.26951
+Pincode_Zone_Zone_6,0.016949,0.267079
+Pincode_Zone_Zone_7,0.016679,0.262823
+Location_Tier_Tier-1,0.016446,0.259161
+Customer_Location_Hyderabad,0.016378,0.258089
+Customer_Location_Patna,0.016134,0.254235
+Age_Group_35-44,0.015355,0.241969
+Customer_Location_Kolkata,0.015121,0.238276
+Location_Tier_Tier-3,0.014921,0.235131
+Customer_Rating,0.014644,0.230759
+Age_Group_45+,0.014588,0.229882
+Pincode_Zone_Zone_8,0.014464,0.227932
+Customer_Location_Ranchi,0.013586,0.214095
+Payment_Method_COD,0.013215,0.208244
+Courier_Partner_Shadowfax,0.012721,0.20046
+Product_Category_Beauty & Personal Care,0.01251,0.197138
+Customer_Location_Mumbai,0.012403,0.195454
+Product_Category_Electronics,0.011723,0.18474
+Payment_Method_UPI,0.010704,0.168669
+Courier_Partner_Delhivery,0.010316,0.162568
+Is_Peak_Season,0.010155,0.160031
+Customer_Location_Pune,0.009796,0.154374
+Pincode_Zone_Zone_1,0.009757,0.153747
+Shipping_Charges,0.009631,0.151763
+COD_High_Value_Interaction,0.009056,0.142698
+Customer_Location_Varanasi,0.008839,0.139283
+Customer_Location_Lucknow,0.008824,0.139045
+Order_Day_Monday,0.008187,0.129012
+Customer_Location_Surat,0.007429,0.117073
+Courier_Partner_DTDC,0.007271,0.114584
+Customer_Location_Guwahati,0.00717,0.112985
+Customer_Location_Jaipur,0.006902,0.108769
+Customer_Location_Nagpur,0.006501,0.102449
+Is_Weekend_Order,0.006154,0.096981
+Customer_Age,0.005889,0.092796
+Delivery_Distance,0.005762,0.090802
+Pincode_Zone_Zone_2,0.005745,0.090534
+Customer_Location_Kochi,0.005541,0.087316
+Customer_Location_Delhi,0.005386,0.084879
+Payment_Method_Credit Card,0.005226,0.082352
+Product_Category_Accessories & Jewelry,0.005017,0.079051
+Customer_Location_Udaipur,0.00489,0.077062
+Order_Day_Tuesday,0.004771,0.075179
+Customer_Location_Jodhpur,0.004719,0.07436
+Courier_Partner_Ecom Express,0.004606,0.072581
+Age_Group_25-34,0.004519,0.071206
+Distance_Bucket_Regional,0.004473,0.07049
+Order_Month,0.00397,0.062565
+Location_Tier_Tier-2,0.003823,0.060251
+Product_Price,0.003281,0.051695
+COD_Distance_Interaction,0.002759,0.043475
+Order_Day_Thursday,0.002512,0.039588
+Order_Day_Wednesday,0.002272,0.035805
+Shipping_to_Order_Ratio,0.002092,0.032973
+Payment_Method_Net Banking,0.002068,0.032587
+Order_Value,0.001847,0.029098
+Order_Day_Friday,0.001665,0.026236
+Courier_Partner_Xpressbees,0.001383,0.02179
+Customer_Location_Siliguri,0.001288,0.0203
+Order_Day_Saturday,0.001287,0.020273
+Previous_Orders,0.000878,0.013843
+Payment_Method_Wallet,0.000847,0.013341
+Distance_Bucket_Long-Haul,0.000362,0.005709
+Payment_Method_Debit Card,0.000281,0.004426
+Order_Day_Sunday,9.9e-05,0.001564
+Price_to_Order_Ratio,8.1e-05,0.001277

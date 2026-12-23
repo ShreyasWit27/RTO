@@ -1,0 +1,1301 @@
+Customer_Age,Customer_Location,Product_Category,Order_Value,Payment_Method,Delivery_Pincode,Previous_Orders,Previous_RTO_Count,Customer_Rating,Shipping_Charges,Delivery_Distance,Order_Day,Order_Month,Is_First_Order,Product_Price,Courier_Partner,RTO
+32.0,Udaipur,Home & Kitchen,2192.59,COD,313482,9,1,5.0,153.27,1584.0,Saturday,12,0,2039.32,Ecom Express,1
+38.0,Guwahati,Footwear,758.24,COD,781117,0,0,5.0,159.24,1577.0,Friday,9,1,599.0,Delhivery,1
+39.0,Ranchi,Health & Wellness,1780.22,COD,834242,6,3,2.7,148.77,1616.7,Sunday,10,0,1631.45,Shadowfax,1
+27.0,Guwahati,Beauty & Personal Care,1769.32,COD,781114,4,4,3.5,125.47,1055.1,Tuesday,9,0,1643.85,Ecom Express,1
+36.0,Bengaluru,Home & Kitchen,1840.29,UPI,560246,13,4,4.3,0.0,15.0,Saturday,1,0,1840.29,BlueDart,0
+18.0,Delhi,Health & Wellness,1075.53,UPI,110110,5,3,3.0,56.32,150.0,Saturday,6,0,1075.53,Delhivery,0
+31.0,Chennai,Fashion & Apparel,1206.38,COD,600424,0,0,4.0,99.25,265.4,Friday,3,1,1107.13,BlueDart,1
+46.0,Mumbai,Fashion & Apparel,1268.9,UPI,400455,3,2,2.7,0.0,190.9,Friday,5,0,1268.9,Delhivery,0
+33.0,Jaipur,Electronics,4167.32,Credit Card,302896,6,0,3.9,0.0,881.7,Monday,10,0,4167.32,Delhivery,0
+19.0,Siliguri,Fashion & Apparel,848.04,COD,734926,0,0,4.0,158.23,1893.2,Tuesday,8,1,689.81,DTDC,1
+19.0,Indore,Footwear,1302.72,UPI,452452,5,0,4.3,0.0,390.7,Saturday,10,0,1302.72,BlueDart,0
+18.0,Surat,Health & Wellness,814.61,COD,395229,5,2,3.7,129.69,638.4,Friday,2,0,684.92,Ecom Express,1
+32.0,Mumbai,Beauty & Personal Care,600.79,UPI,400215,5,1,4.5,60.11,238.3,Tuesday,6,0,585.1,Delhivery,0
+33.0,Mumbai,Beauty & Personal Care,2546.13,COD,400930,8,1,3.6,109.67,333.1,Thursday,12,0,1218.23,Delhivery,1
+31.0,Lucknow,Fashion & Apparel,1339.46,COD,226754,0,0,4.2,131.66,,Saturday,1,1,1207.8,Delhivery,1
+37.0,Guwahati,Electronics,2621.78,COD,781848,2,0,4.1,137.19,1542.6,Wednesday,4,0,2484.59,BlueDart,1
+41.0,Lucknow,Footwear,1173.65,UPI,226548,0,0,4.8,61.98,630.8,Thursday,3,1,1136.39,Shadowfax,0
+18.0,Lucknow,Fashion & Apparel,7614.45,Wallet,226760,3,0,4.9,0.0,120.0,Saturday,12,0,3841.58,Delhivery,0
+44.0,Bengaluru,Fashion & Apparel,957.09,COD,560634,13,4,3.8,108.9,410.6,Tuesday,7,0,848.19,Xpressbees,1
+32.0,Hyderabad,Fashion & Apparel,980.86,COD,500178,0,0,3.7,96.88,366.7,Sunday,10,1,883.98,Ecom Express,0
+28.0,Delhi,Health & Wellness,558.37,UPI,110819,3,1,4.0,41.47,348.6,Tuesday,4,0,539.61,Ecom Express,0
+42.0,Kochi,Fashion & Apparel,661.98,UPI,682977,7,1,4.6,75.94,580.8,Saturday,4,0,627.58,Delhivery,0
+39.0,Nagpur,Electronics,6468.21,COD,440213,5,0,3.4,128.92,844.9,Wednesday,1,0,6339.29,DTDC,0
+18.0,Indore,Home & Kitchen,1097.83,UPI,452168,0,0,4.1,71.83,410.3,Thursday,1,1,1085.65,Xpressbees,0
+29.0,Guwahati,Home & Kitchen,2390.29,COD,781568,0,0,4.0,112.62,905.2,Friday,9,1,2277.67,Shadowfax,0
+18.0,Lucknow,Fashion & Apparel,817.2,UPI,226764,4,1,3.9,68.06,,Thursday,2,0,810.89,Xpressbees,0
+41.0,Udaipur,Fashion & Apparel,1677.9,Net Banking,313025,1,0,4.5,0.0,1252.9,Friday,11,0,1677.9,Delhivery,0
+26.0,Bengaluru,Fashion & Apparel,1388.84,Debit Card,560157,7,0,4.8,0.0,168.0,Friday,2,0,1388.84,Delhivery,0
+27.0,Hyderabad,Accessories & Jewelry,943.67,COD,500506,4,1,4.4,93.59,15.0,Saturday,9,0,850.08,Shadowfax,0
+29.0,Patna,Fashion & Apparel,1510.41,COD,800783,5,1,4.0,147.32,1310.8,Wednesday,1,0,1363.09,Xpressbees,1
+48.0,Indore,Health & Wellness,1862.35,COD,452959,0,0,3.2,96.7,379.2,Saturday,9,1,1765.65,Delhivery,0
+36.0,Patna,Fashion & Apparel,2037.95,UPI,800091,4,0,4.2,0.0,764.2,Thursday,6,0,2037.95,Delhivery,0
+42.0,Delhi,Fashion & Apparel,1341.87,COD,110198,0,0,3.6,95.2,90.2,Tuesday,10,1,1246.67,Delhivery,0
+46.0,Delhi,Fashion & Apparel,4559.6,COD,110961,0,0,4.0,106.5,359.4,Monday,2,1,2226.55,Xpressbees,1
+33.0,Delhi,Accessories & Jewelry,865.72,Wallet,110833,11,3,3.8,46.16,172.5,Monday,11,0,850.03,Delhivery,0
+21.0,Siliguri,Accessories & Jewelry,1360.45,COD,734397,0,0,3.8,139.91,1478.5,Monday,7,1,610.27,Delhivery,1
+21.0,Jodhpur,Beauty & Personal Care,892.03,COD,342016,3,0,4.8,136.34,1171.2,Friday,4,0,755.69,Shadowfax,0
+30.0,Bengaluru,Electronics,7911.0,COD,560051,0,0,4.5,96.93,227.5,Friday,11,1,2604.69,Ecom Express,0
+26.0,Kolkata,Home & Kitchen,2382.73,COD,700053,0,0,4.1,109.03,245.8,Wednesday,11,1,2273.7,Shadowfax,0
+44.0,Kolkata,Electronics,1022.81,UPI,700448,5,0,4.3,48.85,272.1,Friday,7,0,986.75,Ecom Express,0
+29.0,Chennai,Fashion & Apparel,1510.26,UPI,600307,4,0,5.0,0.0,345.8,Wednesday,7,0,1510.26,Delhivery,0
+28.0,Jaipur,Fashion & Apparel,597.77,UPI,302691,6,1,3.2,61.15,399.7,Saturday,12,0,542.48,BlueDart,0
+23.0,Chandigarh,Footwear,2962.34,COD,160897,0,0,4.2,144.59,1019.5,Wednesday,7,1,2817.75,Delhivery,1
+22.0,Nagpur,Home & Kitchen,1376.18,COD,440563,4,0,4.7,133.45,886.0,Tuesday,10,0,1242.73,Xpressbees,0
+23.0,Kochi,Health & Wellness,1171.03,COD,682355,0,0,4.4,97.63,120.0,Friday,4,1,1073.4,DTDC,1
+33.0,Lucknow,Home & Kitchen,2198.64,COD,226071,4,0,4.2,127.78,902.4,Saturday,10,0,2070.86,Delhivery,0
+34.0,Hyderabad,Electronics,2928.87,COD,500343,8,2,3.5,85.86,56.7,Friday,7,0,2843.01,Xpressbees,1
+40.0,Nagpur,Health & Wellness,2340.51,UPI,440742,0,0,3.9,0.0,344.0,Tuesday,11,1,1215.62,Ecom Express,0
+18.0,Mumbai,Home & Kitchen,2115.89,COD,400097,14,4,2.8,95.86,169.1,Wednesday,11,0,2020.03,Delhivery,1
+33.0,Chennai,Beauty & Personal Care,463.18,COD,600650,5,1,4.5,,387.4,Thursday,8,0,334.62,Ecom Express,1
+30.0,Ranchi,Footwear,2171.61,UPI,834579,0,0,3.9,0.0,1318.4,Tuesday,12,1,2171.61,Xpressbees,0
+27.0,Jodhpur,Fashion & Apparel,711.85,UPI,342528,1,0,3.5,85.51,926.5,Wednesday,11,0,644.65,BlueDart,1
+31.0,Bengaluru,Footwear,2061.72,COD,560184,8,0,4.5,107.04,254.8,Sunday,3,0,1954.68,DTDC,0
+36.0,Lucknow,Footwear,1165.63,COD,226373,11,6,2.9,110.55,851.6,Wednesday,4,0,1055.08,DTDC,1
+29.0,Lucknow,Fashion & Apparel,1076.08,COD,226636,13,2,4.2,126.94,881.7,Tuesday,9,0,949.14,BlueDart,0
+24.0,Chennai,Fashion & Apparel,1424.96,UPI,600852,16,2,3.8,0.0,15.0,Monday,8,0,1424.96,Delhivery,0
+39.0,Delhi,Footwear,1907.81,COD,110907,0,0,4.6,118.92,429.4,Saturday,10,1,1788.89,Delhivery,0
+46.0,Mumbai,Fashion & Apparel,1707.86,COD,400260,0,0,4.5,105.3,232.4,Saturday,10,1,1602.56,Ecom Express,1
+35.0,Pune,Footwear,2042.24,Debit Card,411307,10,5,2.8,0.0,470.1,Friday,6,0,2042.24,Delhivery,0
+39.0,Hyderabad,Health & Wellness,747.42,UPI,500946,3,0,4.6,66.16,110.6,Thursday,12,0,711.48,BlueDart,0
+24.0,Mumbai,Beauty & Personal Care,452.26,UPI,400573,0,0,4.3,51.21,303.9,Sunday,3,1,419.08,DTDC,0
+35.0,Indore,Home & Kitchen,1229.14,UPI,452003,0,0,3.8,,599.4,Wednesday,4,1,1176.65,BlueDart,0
+41.0,Patna,Footwear,1367.59,UPI,800859,7,2,4.5,0.0,972.9,Friday,11,0,1367.59,Ecom Express,0
+18.0,Jodhpur,Beauty & Personal Care,1315.08,COD,342924,7,1,4.5,112.28,583.2,Saturday,9,0,601.4,Shadowfax,1
+34.0,Varanasi,Accessories & Jewelry,1413.08,COD,221754,0,0,,133.94,863.5,Wednesday,2,1,1279.14,Delhivery,1
+28.0,Pune,Home & Kitchen,1101.12,Debit Card,411402,4,0,4.7,42.85,217.2,Wednesday,1,0,1080.15,Xpressbees,0
+38.0,Jaipur,Footwear,1034.83,Net Banking,302907,0,0,4.0,76.74,940.9,Friday,6,1,971.41,Shadowfax,0
+24.0,Guwahati,Footwear,1558.36,Credit Card,781263,4,0,4.7,0.0,1568.3,Thursday,3,0,1558.36,BlueDart,0
+37.0,Ahmedabad,Footwear,833.09,Credit Card,380118,4,2,2.5,60.32,136.5,Monday,2,0,790.83,Ecom Express,0
+28.0,Ranchi,Beauty & Personal Care,608.27,Credit Card,834843,0,0,4.2,76.17,938.7,Friday,12,1,543.34,Ecom Express,0
+30.0,Udaipur,Fashion & Apparel,1798.43,COD,313602,0,0,3.9,143.59,1460.9,Friday,7,1,1654.84,Ecom Express,1
+46.0,Delhi,Home & Kitchen,959.33,COD,110075,0,0,4.0,109.44,15.0,Sunday,2,1,849.89,Delhivery,0
+57.0,Delhi,Health & Wellness,573.95,Net Banking,110986,6,3,3.1,62.07,278.0,Monday,10,0,514.87,Ecom Express,0
+26.0,Udaipur,Home & Kitchen,2566.57,Credit Card,313486,0,0,3.3,0.0,649.7,Tuesday,8,1,2566.57,Xpressbees,0
+29.0,Jaipur,Health & Wellness,570.58,COD,302728,4,1,3.8,105.34,526.5,Monday,10,0,465.24,BlueDart,0
+48.0,Bengaluru,Fashion & Apparel,2417.29,COD,560101,0,0,4.2,83.41,189.1,Sunday,4,1,1166.94,Delhivery,1
+42.0,Pune,Fashion & Apparel,452.98,UPI,411228,0,0,3.8,47.11,182.0,Monday,10,1,416.79,Delhivery,0
+25.0,Kochi,Fashion & Apparel,1953.98,COD,682387,1,0,5.0,105.98,510.0,Saturday,11,0,1848.0,Xpressbees,0
+33.0,Jaipur,Electronics,5724.35,UPI,302303,0,0,4.4,0.0,866.4,Tuesday,3,1,2890.73,BlueDart,0
+30.0,Hyderabad,Beauty & Personal Care,816.68,Debit Card,500715,3,0,4.1,57.04,463.1,Wednesday,4,0,785.31,Ecom Express,0
+40.0,Delhi,Health & Wellness,1800.66,COD,110782,4,0,4.9,95.66,120.8,Wednesday,11,0,1705.0,BlueDart,1
+41.0,Delhi,Footwear,1264.73,Debit Card,110590,0,0,3.3,0.0,229.6,Monday,11,1,1264.73,Delhivery,0
+26.0,Pune,Footwear,1674.66,UPI,411441,15,1,5.0,0.0,267.2,Thursday,2,0,1674.66,BlueDart,0
+31.0,Bengaluru,Electronics,11800.54,UPI,560047,5,0,4.2,0.0,236.3,Wednesday,8,0,11800.54,Delhivery,0
+35.0,Bengaluru,Beauty & Personal Care,1003.08,COD,560529,5,0,3.9,113.71,439.6,Tuesday,6,0,889.37,Ecom Express,0
+33.0,Hyderabad,Footwear,1293.6,COD,500209,7,4,3.1,103.43,472.1,Monday,1,0,1190.17,Shadowfax,1
+18.0,Patna,Electronics,9923.48,COD,800650,0,0,4.0,170.16,1864.2,Tuesday,5,1,4876.66,Delhivery,1
+24.0,Delhi,Beauty & Personal Care,972.04,Wallet,110797,2,2,2.3,60.18,252.5,Saturday,10,0,952.91,Ecom Express,1
+24.0,Bengaluru,Accessories & Jewelry,1014.24,UPI,560960,4,2,3.0,58.84,162.8,Friday,10,0,1014.24,Ecom Express,0
+39.0,Patna,Footwear,1360.71,Wallet,800676,0,0,3.9,0.0,1362.0,Wednesday,4,1,1360.71,DTDC,0
+44.0,Chandigarh,Footwear,3311.96,COD,160980,1,0,5.0,91.48,336.0,Wednesday,5,0,1610.24,Delhivery,0
+46.0,Indore,Home & Kitchen,2364.0,COD,452951,0,0,4.6,139.17,1013.7,Tuesday,11,1,2224.83,Delhivery,1
+24.0,Indore,Home & Kitchen,1624.38,COD,452602,0,0,3.8,108.89,120.0,Monday,5,1,1515.49,Xpressbees,0
+31.0,Patna,Health & Wellness,1412.86,COD,800203,5,1,3.8,133.81,1203.6,Friday,5,0,1279.05,Xpressbees,1
+42.0,Varanasi,Beauty & Personal Care,550.66,COD,221280,2,1,2.6,179.32,1995.8,Sunday,11,0,371.34,BlueDart,1
+28.0,Ahmedabad,Fashion & Apparel,1463.55,UPI,380529,10,3,4.2,0.0,191.1,Monday,3,0,1463.55,Ecom Express,0
+29.0,Jodhpur,Fashion & Apparel,2510.38,Debit Card,342112,3,2,2.3,0.0,1390.3,Tuesday,6,0,1293.87,Xpressbees,1
+28.0,Nagpur,Fashion & Apparel,3429.66,COD,440131,0,0,3.2,116.82,378.4,Tuesday,2,1,1104.28,Ecom Express,0
+24.0,Indore,Fashion & Apparel,1085.85,COD,452577,2,0,3.8,103.0,590.8,Sunday,1,0,982.85,Delhivery,0
+18.0,Mumbai,Accessories & Jewelry,1058.84,COD,400949,13,3,3.6,117.09,229.8,Tuesday,1,0,941.75,Ecom Express,0
+36.0,Udaipur,Fashion & Apparel,5222.21,Net Banking,313288,2,1,3.8,0.0,1761.1,Sunday,1,0,2819.65,BlueDart,1
+29.0,Udaipur,Fashion & Apparel,1194.82,UPI,313840,0,0,4.0,89.28,1099.7,Friday,5,1,1146.7,Delhivery,0
+20.0,Patna,Electronics,932.89,Wallet,800862,2,0,4.6,99.35,1113.9,Tuesday,1,0,899.0,Delhivery,0
+26.0,Jaipur,Footwear,1230.55,Debit Card,302126,3,0,3.8,0.0,947.1,Tuesday,1,0,1230.55,Xpressbees,0
+38.0,Nagpur,Fashion & Apparel,1634.44,COD,440407,28,0,5.0,119.4,841.3,Monday,6,0,1515.04,Delhivery,0
+30.0,Lucknow,Beauty & Personal Care,597.93,UPI,226163,5,1,3.4,39.16,469.6,Saturday,8,0,591.63,Xpressbees,0
+19.0,Chennai,Fashion & Apparel,1370.71,UPI,600590,4,2,2.8,0.0,159.8,Wednesday,6,0,739.17,DTDC,0
+27.0,Jaipur,Footwear,2187.98,COD,302714,2,0,4.4,122.58,632.4,Saturday,11,0,2065.4,Delhivery,1
+20.0,Ahmedabad,Beauty & Personal Care,905.45,UPI,380301,0,0,3.9,57.34,231.8,Thursday,2,1,863.48,Ecom Express,0
+30.0,Jaipur,Accessories & Jewelry,398.25,UPI,302454,4,0,3.4,64.2,674.9,Monday,12,0,353.98,Ecom Express,0
+24.0,Mumbai,Fashion & Apparel,2157.41,UPI,400120,0,0,3.6,0.0,228.7,Friday,6,1,2157.41,Ecom Express,0
+23.0,Chennai,Fashion & Apparel,1741.11,Debit Card,600744,5,1,4.4,0.0,97.3,Wednesday,2,0,1741.11,Xpressbees,0
+18.0,Surat,Health & Wellness,1500.6,UPI,395273,1,0,4.0,0.0,986.4,Saturday,4,0,1500.6,Shadowfax,0
+18.0,Jodhpur,Electronics,7789.01,COD,342281,0,0,3.6,137.39,1329.1,Sunday,10,1,3825.81,Xpressbees,1
+43.0,Ranchi,Health & Wellness,1647.31,UPI,834458,0,0,3.9,0.0,350.0,Tuesday,10,1,850.27,Xpressbees,0
+28.0,Bengaluru,Beauty & Personal Care,983.34,COD,560317,15,5,3.6,96.65,15.0,Friday,9,0,886.69,Xpressbees,1
+37.0,Guwahati,Fashion & Apparel,1354.58,Credit Card,781537,3,1,3.8,0.0,770.8,Wednesday,12,0,1354.58,Delhivery,0
+38.0,Mumbai,Footwear,1076.58,UPI,400745,0,0,3.8,45.74,234.0,Tuesday,7,1,1076.58,Ecom Express,0
+31.0,Bengaluru,Footwear,1282.49,COD,560531,5,1,3.7,88.55,15.0,Monday,12,0,1193.94,Delhivery,0
+22.0,Bengaluru,Beauty & Personal Care,970.55,UPI,560801,0,0,4.6,66.19,383.4,Saturday,6,1,467.42,BlueDart,0
+25.0,Ahmedabad,Beauty & Personal Care,1504.94,Debit Card,380739,0,0,3.7,0.0,145.4,Saturday,6,1,1504.94,Ecom Express,0
+31.0,Bengaluru,Home & Kitchen,1506.97,UPI,560569,1,0,4.4,,285.7,Saturday,2,0,1506.97,Shadowfax,0
+25.0,Bengaluru,Footwear,2394.24,Credit Card,560507,0,0,3.3,0.0,15.0,Wednesday,3,1,2394.24,Xpressbees,0
+36.0,Mumbai,Fashion & Apparel,1030.48,UPI,400023,9,2,4.0,44.05,81.5,Saturday,11,0,1008.29,BlueDart,1
+23.0,Delhi,Fashion & Apparel,2578.64,COD,110115,8,3,3.1,91.87,414.7,Monday,6,0,2486.77,Delhivery,0
+41.0,Bengaluru,Home & Kitchen,4045.87,COD,560946,0,0,4.1,90.15,360.3,Friday,8,1,1977.86,BlueDart,0
+26.0,Mumbai,Accessories & Jewelry,923.47,Wallet,400130,0,0,4.0,45.27,54.0,Thursday,7,1,883.58,Shadowfax,0
+27.0,Delhi,Fashion & Apparel,1293.26,COD,110738,3,1,,89.79,218.4,Wednesday,8,0,1203.47,Delhivery,0
+18.0,Chennai,Beauty & Personal Care,5875.44,UPI,600418,2,1,3.4,0.0,243.4,Monday,6,0,2096.97,Ecom Express,0
+49.0,Hyderabad,Health & Wellness,978.58,Wallet,500095,7,0,3.9,43.51,88.2,Friday,2,0,975.36,Delhivery,0
+30.0,Kochi,Beauty & Personal Care,571.16,UPI,682165,19,1,4.2,56.64,537.2,Monday,7,0,516.57,Xpressbees,0
+19.0,Varanasi,Footwear,3770.96,COD,221019,2,0,4.2,116.95,514.2,Tuesday,1,0,3654.01,BlueDart,0
+34.0,Delhi,Fashion & Apparel,1664.23,COD,110015,3,1,3.6,103.38,179.9,Sunday,11,0,1560.85,Shadowfax,1
+30.0,Hyderabad,Home & Kitchen,1331.04,Debit Card,500998,0,0,3.9,0.0,308.1,Monday,8,1,1331.04,Shadowfax,0
+29.0,Lucknow,Footwear,5643.76,UPI,226855,1,0,3.6,0.0,344.1,Monday,4,0,2039.62,Ecom Express,0
+21.0,Udaipur,Accessories & Jewelry,512.04,COD,313193,6,4,2.2,138.51,1412.1,Sunday,12,0,373.53,Xpressbees,1
+29.0,Delhi,Health & Wellness,3044.03,COD,110448,7,4,3.1,103.41,293.1,Sunday,4,0,1470.31,BlueDart,0
+39.0,Bengaluru,Fashion & Apparel,811.23,Credit Card,560200,8,1,,53.37,22.6,Wednesday,1,0,758.39,Ecom Express,0
+33.0,Pune,Fashion & Apparel,507.78,UPI,411528,10,0,5.0,47.77,285.7,Sunday,2,0,481.65,Xpressbees,0
+26.0,Mumbai,Fashion & Apparel,1552.08,COD,400367,0,0,4.9,100.6,203.3,Saturday,3,1,1451.48,Delhivery,0
+34.0,Udaipur,Fashion & Apparel,1618.0,COD,313632,6,1,4.6,138.73,1140.9,Thursday,7,0,1479.27,DTDC,1
+33.0,Pune,Home & Kitchen,1636.52,COD,411166,2,0,4.4,,322.6,Wednesday,3,0,1541.64,Delhivery,0
+36.0,Delhi,Fashion & Apparel,1247.56,COD,110899,5,1,5.0,93.21,53.9,Tuesday,10,0,1154.35,Delhivery,0
+27.0,Chandigarh,Beauty & Personal Care,2185.89,UPI,160316,3,1,3.2,0.0,767.4,Wednesday,6,0,1104.85,Xpressbees,0
+18.0,Hyderabad,Beauty & Personal Care,2483.73,COD,500692,1,0,4.9,103.17,143.2,Thursday,5,0,1190.28,Ecom Express,0
+18.0,Bengaluru,Beauty & Personal Care,1116.68,UPI,560188,4,0,4.2,48.75,400.9,Tuesday,6,0,1085.29,Shadowfax,0
+,Bengaluru,Electronics,3600.37,UPI,560845,0,0,3.3,0.0,152.2,Tuesday,5,1,3600.37,Xpressbees,0
+38.0,Siliguri,Electronics,8466.17,COD,734640,3,1,3.6,122.93,933.3,Thursday,7,0,8343.24,Ecom Express,0
+,Mumbai,Fashion & Apparel,780.39,COD,400102,0,0,3.3,94.37,172.9,Tuesday,10,1,686.02,Xpressbees,1
+27.0,Hyderabad,Beauty & Personal Care,795.77,COD,500470,0,0,4.2,115.14,299.3,Monday,9,1,680.63,Xpressbees,0
+37.0,Bengaluru,Beauty & Personal Care,870.85,UPI,560918,3,0,5.0,48.47,310.9,Wednesday,5,0,870.85,Shadowfax,0
+33.0,Chennai,Accessories & Jewelry,1622.02,COD,600687,0,0,4.3,96.5,155.1,Monday,9,1,762.76,Delhivery,0
+28.0,Bengaluru,Footwear,1063.89,COD,560232,2,0,4.3,104.36,294.9,Thursday,1,0,959.53,Ecom Express,0
+25.0,Chandigarh,Health & Wellness,787.17,COD,160015,0,0,4.6,118.91,470.8,Tuesday,4,1,668.26,Xpressbees,0
+18.0,Kochi,Electronics,1387.03,COD,682459,17,2,4.3,130.99,899.9,Sunday,5,0,1256.04,BlueDart,1
+40.0,Chennai,Health & Wellness,1066.62,Credit Card,600027,0,0,3.2,57.51,285.4,Monday,8,1,1054.11,BlueDart,0
+50.0,Surat,Health & Wellness,1311.98,COD,395850,6,2,4.2,108.91,417.4,Tuesday,8,0,1203.07,DTDC,0
+33.0,Kolkata,Fashion & Apparel,2440.7,COD,700756,0,0,3.7,85.64,239.3,Sunday,2,1,2355.06,DTDC,0
+32.0,Chandigarh,Health & Wellness,1078.09,UPI,160061,1,0,4.9,69.16,332.0,Thursday,4,0,1065.89,Xpressbees,0
+,Varanasi,Electronics,4609.01,Debit Card,221384,2,1,3.4,0.0,999.3,Saturday,8,0,4609.01,Delhivery,0
+18.0,Indore,Home & Kitchen,953.99,Credit Card,452197,0,0,4.3,88.99,1098.4,Thursday,6,1,459.72,Delhivery,1
+20.0,Delhi,Beauty & Personal Care,1102.32,COD,110035,0,0,3.5,116.79,567.5,Thursday,1,1,985.53,Delhivery,1
+30.0,Lucknow,Home & Kitchen,2616.96,UPI,226226,0,0,3.8,0.0,705.1,Friday,12,1,1316.77,Xpressbees,0
+32.0,Indore,Beauty & Personal Care,705.32,Credit Card,452373,9,3,4.5,72.28,,Sunday,6,0,638.64,Delhivery,0
+37.0,Mumbai,Fashion & Apparel,524.36,COD,400598,4,1,3.6,82.43,77.2,Tuesday,12,0,441.93,Delhivery,1
+35.0,Chennai,Accessories & Jewelry,1030.87,COD,600542,0,0,4.0,100.62,18.0,Thursday,6,1,930.25,Delhivery,1
+38.0,Udaipur,Footwear,4325.96,UPI,313526,4,0,4.9,0.0,1472.4,Tuesday,2,0,4325.96,BlueDart,0
+36.0,Bengaluru,Beauty & Personal Care,1530.37,Debit Card,560435,6,1,,0.0,42.9,Wednesday,6,0,1530.37,Ecom Express,0
+33.0,Bengaluru,Home & Kitchen,2101.3,COD,560213,1,1,3.7,104.76,269.6,Wednesday,12,0,1996.54,Delhivery,1
+22.0,Nagpur,Fashion & Apparel,932.87,COD,440034,0,0,4.9,100.77,367.9,Thursday,10,1,832.1,Shadowfax,0
+35.0,Hyderabad,Electronics,8197.99,UPI,500547,5,0,4.4,0.0,36.3,Tuesday,2,0,8197.99,Xpressbees,0
+37.0,Jaipur,Footwear,8773.47,COD,302644,6,0,4.5,116.64,576.4,Monday,6,0,2885.61,BlueDart,0
+45.0,Jaipur,Footwear,1256.62,Wallet,302573,0,0,4.7,0.0,287.1,Sunday,1,1,1256.62,DTDC,1
+22.0,Jodhpur,Fashion & Apparel,1713.05,UPI,342492,8,0,4.0,0.0,1421.9,Saturday,11,0,1713.05,Delhivery,0
+28.0,Delhi,Fashion & Apparel,887.62,UPI,110534,0,0,5.0,47.96,27.2,Saturday,3,1,887.62,Xpressbees,0
+36.0,Varanasi,Home & Kitchen,2061.13,UPI,221938,0,0,4.4,0.0,1284.3,Saturday,12,1,2061.13,DTDC,0
+33.0,Delhi,Footwear,888.77,UPI,110422,5,3,2.9,51.66,406.4,Monday,10,0,882.2,Xpressbees,0
+25.0,Ranchi,Footwear,2940.88,COD,834791,0,0,3.6,124.0,692.4,Friday,10,1,2816.88,Delhivery,0
+41.0,Kolkata,Beauty & Personal Care,1156.74,Credit Card,700046,9,1,3.7,52.96,238.7,Sunday,8,0,1121.46,Xpressbees,1
+34.0,Hyderabad,Beauty & Personal Care,334.17,UPI,500740,0,0,4.2,51.99,129.4,Thursday,3,1,286.01,BlueDart,0
+30.0,Kolkata,Home & Kitchen,4130.21,COD,700736,0,0,4.2,91.51,215.0,Friday,11,1,2019.35,Delhivery,0
+29.0,Lucknow,Fashion & Apparel,1145.33,Debit Card,226956,6,3,3.5,71.79,820.6,Tuesday,10,0,1145.33,Xpressbees,0
+27.0,Bengaluru,Accessories & Jewelry,798.86,COD,560415,5,0,,,365.7,Thursday,10,0,695.16,BlueDart,0
+22.0,Mumbai,Electronics,1260.74,Credit Card,400429,0,0,4.6,0.0,69.9,Saturday,11,1,1260.74,Xpressbees,0
+43.0,Udaipur,Footwear,2522.58,COD,313058,0,0,3.2,142.18,1146.5,Saturday,5,1,2380.4,Xpressbees,1
+37.0,Indore,Footwear,1150.74,UPI,452199,6,0,5.0,76.3,730.5,Friday,11,0,1125.75,DTDC,0
+35.0,Delhi,Fashion & Apparel,1523.07,COD,110176,7,4,2.7,104.48,127.8,Monday,12,0,1418.59,Delhivery,1
+18.0,Nagpur,Home & Kitchen,1564.17,COD,440924,14,0,4.4,142.73,770.9,Tuesday,7,0,1421.44,Delhivery,0
+41.0,Hyderabad,Beauty & Personal Care,681.78,Wallet,500798,2,2,2.4,54.36,359.1,Thursday,7,0,628.18,Shadowfax,0
+18.0,Pune,Footwear,4851.81,UPI,411044,7,3,4.1,0.0,212.2,Saturday,10,0,1634.38,Delhivery,0
+27.0,Surat,Fashion & Apparel,1781.64,UPI,395567,14,7,4.1,0.0,933.1,Sunday,4,0,1781.64,Shadowfax,1
+27.0,Chennai,Health & Wellness,960.31,COD,600963,5,2,3.3,96.1,15.0,Tuesday,4,0,864.21,Ecom Express,1
+26.0,Jodhpur,Fashion & Apparel,990.88,Net Banking,342199,1,1,2.9,80.61,1369.8,Friday,6,0,919.08,Xpressbees,1
+30.0,Hyderabad,Accessories & Jewelry,1261.79,COD,500421,4,2,3.4,97.43,62.6,Saturday,5,0,582.18,BlueDart,0
+42.0,Pune,Fashion & Apparel,973.06,COD,411991,10,5,4.0,95.18,91.1,Tuesday,12,0,877.88,Delhivery,1
+53.0,Udaipur,Fashion & Apparel,1211.68,COD,313072,0,0,4.3,157.62,1759.2,Monday,1,1,1054.06,DTDC,1
+37.0,Pune,Fashion & Apparel,2114.5,Wallet,411143,2,1,4.3,0.0,15.0,Thursday,8,0,1124.78,Delhivery,0
+20.0,Chennai,Health & Wellness,3528.06,COD,600914,11,2,4.0,86.49,15.0,Friday,9,0,3441.57,Delhivery,0
+27.0,Delhi,Footwear,924.64,UPI,110240,1,0,4.5,56.72,172.2,Sunday,10,0,885.49,Xpressbees,0
+36.0,Delhi,Footwear,1129.98,UPI,,0,0,4.4,46.85,106.3,Sunday,4,1,1092.98,BlueDart,0
+30.0,Ahmedabad,Fashion & Apparel,2593.66,UPI,380886,3,0,4.9,0.0,257.2,Saturday,5,0,1306.18,Xpressbees,0
+34.0,Indore,Fashion & Apparel,3068.07,COD,452200,3,0,4.3,111.63,689.4,Wednesday,9,0,2956.44,Delhivery,1
+48.0,Varanasi,Footwear,932.03,UPI,221585,18,0,4.1,84.75,1126.2,Monday,7,0,919.13,Ecom Express,0
+31.0,Nagpur,Accessories & Jewelry,829.96,Debit Card,440058,5,1,3.3,85.59,1110.0,Saturday,11,0,760.31,Xpressbees,1
+44.0,Hyderabad,Home & Kitchen,942.7,Net Banking,500825,12,5,3.8,53.74,375.9,Tuesday,8,0,914.59,Delhivery,1
+33.0,Indore,Electronics,3595.34,UPI,452569,5,4,2.5,0.0,463.6,Friday,4,0,1890.47,Ecom Express,1
+44.0,Jaipur,Accessories & Jewelry,679.02,COD,302398,4,0,4.1,121.15,657.3,Sunday,9,0,557.87,BlueDart,0
+34.0,Pune,Electronics,2287.63,COD,411712,1,0,4.6,98.4,178.4,Friday,10,0,2189.23,Delhivery,0
+28.0,Delhi,Footwear,1040.55,COD,110058,0,0,3.5,104.57,183.2,Sunday,11,1,935.98,Xpressbees,1
+36.0,Hyderabad,Fashion & Apparel,807.05,COD,500548,0,0,4.3,94.62,89.4,Monday,4,1,712.43,Ecom Express,0
+,Chennai,Fashion & Apparel,1159.59,Debit Card,600649,0,0,3.4,60.39,247.5,Tuesday,10,1,1146.12,Delhivery,1
+19.0,Kochi,Health & Wellness,4598.54,UPI,682138,2,0,5.0,0.0,379.7,Saturday,11,0,1572.89,Delhivery,0
+39.0,Pune,Beauty & Personal Care,659.79,UPI,411187,10,1,5.0,67.5,285.3,Monday,9,0,622.28,Delhivery,0
+24.0,Delhi,Footwear,1635.58,COD,110284,6,1,4.0,114.5,192.2,Tuesday,11,0,1521.08,Xpressbees,1
+31.0,Jaipur,Electronics,5989.79,UPI,302601,0,0,,0.0,657.8,Thursday,4,1,5989.79,BlueDart,0
+23.0,Lucknow,Fashion & Apparel,890.65,UPI,226677,8,0,4.1,70.09,1158.3,Thursday,9,0,857.79,Delhivery,1
+36.0,Kolkata,Electronics,971.33,UPI,700487,0,0,3.7,73.37,189.9,Tuesday,8,1,899.0,Xpressbees,0
+31.0,Udaipur,Beauty & Personal Care,1130.56,Debit Card,313017,3,1,2.5,75.14,1170.8,Friday,9,0,1063.76,Xpressbees,0
+21.0,Lucknow,Accessories & Jewelry,900.14,UPI,226532,0,0,4.8,71.41,348.3,Friday,2,1,835.62,Shadowfax,0
+27.0,Nagpur,Home & Kitchen,3085.63,Wallet,440727,0,0,4.6,0.0,716.7,Wednesday,7,1,1619.12,Ecom Express,0
+37.0,Pune,Beauty & Personal Care,1071.52,COD,411924,14,2,3.8,99.07,119.8,Sunday,4,0,972.45,Ecom Express,1
+46.0,Delhi,Electronics,2485.35,UPI,110454,0,0,3.7,0.0,147.7,Thursday,5,1,2485.35,Delhivery,0
+34.0,Kochi,Fashion & Apparel,1618.11,Debit Card,682304,0,0,3.7,0.0,527.4,Monday,10,1,1618.11,Ecom Express,1
+34.0,Jaipur,Fashion & Apparel,816.16,Debit Card,302129,7,1,4.1,77.28,997.3,Sunday,7,0,792.87,Delhivery,0
+28.0,Patna,Footwear,3861.94,COD,800080,0,0,4.1,137.64,1137.3,Tuesday,8,1,1862.15,Xpressbees,1
+32.0,Mumbai,Beauty & Personal Care,1292.1,COD,400657,0,0,3.9,106.22,433.9,Friday,3,1,1185.88,BlueDart,0
+26.0,Chandigarh,Beauty & Personal Care,1996.86,COD,160813,5,0,4.6,120.75,528.6,Tuesday,10,0,1876.11,Xpressbees,0
+24.0,Jaipur,Fashion & Apparel,711.0,UPI,302889,0,0,4.2,47.34,482.8,Saturday,3,1,695.77,Delhivery,0
+32.0,Patna,Home & Kitchen,640.34,COD,800123,4,0,4.5,144.0,1344.9,Thursday,1,0,496.34,Shadowfax,0
+26.0,Mumbai,Beauty & Personal Care,877.38,COD,400133,15,0,4.4,91.61,335.4,Tuesday,6,0,785.77,BlueDart,0
+25.0,Siliguri,Beauty & Personal Care,1751.79,UPI,734108,7,1,4.3,0.0,1092.2,Friday,3,0,941.38,DTDC,0
+41.0,Jodhpur,Accessories & Jewelry,651.56,COD,342603,10,3,3.4,147.43,1368.2,Monday,9,0,504.13,BlueDart,1
+34.0,Patna,Beauty & Personal Care,1137.78,COD,800680,3,3,2.3,138.2,1082.7,Thursday,5,0,999.58,Xpressbees,1
+32.0,Indore,Beauty & Personal Care,1532.0,COD,452708,6,1,4.6,109.44,968.3,Saturday,2,0,1422.56,Delhivery,0
+26.0,Delhi,Health & Wellness,1333.54,Credit Card,110934,0,0,5.0,0.0,89.3,Tuesday,3,1,1333.54,Xpressbees,0
+27.0,Jodhpur,Beauty & Personal Care,1979.7,COD,342160,2,1,3.1,136.52,896.4,Monday,9,0,1843.18,Delhivery,1
+40.0,Jodhpur,Fashion & Apparel,1530.11,UPI,342844,0,0,,0.0,797.1,Saturday,6,1,1530.11,Shadowfax,0
+34.0,Patna,Electronics,2251.49,COD,800010,0,0,3.9,126.41,969.7,Tuesday,2,1,2125.08,Ecom Express,1
+21.0,Chandigarh,Health & Wellness,4255.18,COD,160056,4,1,4.0,139.22,668.0,Tuesday,5,0,2057.98,BlueDart,0
+41.0,Lucknow,Fashion & Apparel,1405.6,COD,226360,6,0,4.5,111.45,459.6,Wednesday,1,0,1294.15,Xpressbees,1
+22.0,Bengaluru,Home & Kitchen,1967.01,COD,560153,21,4,3.7,101.24,48.8,Saturday,2,0,1865.77,Xpressbees,1
+30.0,Kolkata,Beauty & Personal Care,491.69,COD,700371,3,1,3.3,106.13,288.5,Sunday,5,0,385.56,Delhivery,0
+34.0,Hyderabad,Beauty & Personal Care,1107.08,COD,500344,6,3,2.9,103.37,342.1,Wednesday,4,0,1003.71,Delhivery,1
+42.0,Nagpur,Fashion & Apparel,1188.27,Debit Card,440142,1,0,5.0,69.77,972.2,Sunday,1,0,1161.8,Xpressbees,0
+38.0,Hyderabad,Beauty & Personal Care,1018.11,COD,500296,1,1,2.6,98.08,15.0,Tuesday,10,0,920.03,Ecom Express,1
+23.0,Pune,Health & Wellness,1048.36,UPI,411661,5,0,4.0,56.91,112.9,Monday,1,0,1048.36,Delhivery,0
+35.0,Surat,Beauty & Personal Care,613.61,UPI,395014,5,2,3.5,89.99,947.0,Saturday,1,0,552.79,DTDC,0
+27.0,Pune,Home & Kitchen,1181.71,UPI,411050,3,0,4.4,24.85,317.9,Friday,1,0,1175.41,Xpressbees,0
+41.0,Bengaluru,Accessories & Jewelry,715.67,UPI,560101,6,0,5.0,40.16,223.5,Sunday,3,0,711.48,Xpressbees,0
+21.0,Mumbai,Health & Wellness,1262.46,UPI,400723,0,0,4.1,0.0,229.1,Saturday,2,1,1262.46,Delhivery,0
+42.0,Guwahati,Accessories & Jewelry,1805.48,COD,781188,0,0,3.3,174.92,1765.3,Monday,11,1,1630.56,BlueDart,1
+30.0,Indore,Fashion & Apparel,670.69,COD,452113,3,0,3.1,125.97,728.9,Wednesday,7,0,544.72,BlueDart,0
+18.0,Kochi,Fashion & Apparel,2400.66,UPI,682789,5,1,3.5,0.0,311.5,Saturday,4,0,851.09,Delhivery,1
+29.0,Lucknow,Home & Kitchen,1444.74,UPI,226690,3,0,4.0,0.0,276.8,Monday,10,0,1444.74,DTDC,0
+,Delhi,Beauty & Personal Care,812.29,COD,110651,0,0,3.8,114.33,293.5,Wednesday,5,1,348.98,BlueDart,0
+37.0,Indore,Footwear,813.27,COD,452261,4,1,4.0,121.35,821.8,Saturday,12,0,691.92,BlueDart,0
+37.0,Bengaluru,Fashion & Apparel,1694.46,COD,560381,3,0,4.0,85.88,227.1,Tuesday,9,0,1608.58,Ecom Express,1
+53.0,Hyderabad,Accessories & Jewelry,2513.79,COD,500671,1,0,4.5,83.94,198.5,Wednesday,10,0,2429.85,DTDC,0
+18.0,Mumbai,Health & Wellness,1057.25,UPI,400610,0,0,5.0,80.74,360.2,Monday,3,1,1017.35,Ecom Express,0
+18.0,Nagpur,Fashion & Apparel,1589.19,Credit Card,440533,0,0,3.9,0.0,968.9,Sunday,4,1,1589.19,DTDC,0
+22.0,Jodhpur,Fashion & Apparel,1255.15,COD,342415,5,3,3.5,108.65,512.4,Thursday,11,0,1146.5,Xpressbees,1
+21.0,Kolkata,Beauty & Personal Care,4988.93,UPI,700850,6,0,4.8,0.0,545.8,Thursday,4,0,1784.25,BlueDart,0
+26.0,Delhi,Beauty & Personal Care,878.48,COD,110866,0,0,3.1,96.62,15.0,Thursday,5,1,781.86,Delhivery,0
+42.0,Lucknow,Home & Kitchen,2571.17,Credit Card,226872,0,0,3.7,0.0,251.7,Thursday,3,1,2571.17,Delhivery,0
+30.0,Ranchi,Fashion & Apparel,1368.76,UPI,834773,3,0,3.8,0.0,1103.5,Sunday,6,0,1368.76,,0
+45.0,Ranchi,Home & Kitchen,1313.45,COD,834475,0,0,4.0,149.44,1085.4,Wednesday,1,1,1164.01,Delhivery,1
+32.0,Kochi,Fashion & Apparel,942.59,COD,682011,0,0,4.8,118.99,809.9,Sunday,3,1,823.6,DTDC,1
+21.0,Mumbai,Fashion & Apparel,571.79,Net Banking,400805,10,7,3.4,47.49,15.0,Saturday,10,0,554.57,Delhivery,0
+20.0,Guwahati,Beauty & Personal Care,613.43,COD,781862,5,1,4.0,141.62,1566.2,Friday,6,0,471.81,BlueDart,0
+26.0,Pune,Beauty & Personal Care,735.06,COD,411659,0,0,4.6,97.73,343.8,Sunday,1,1,637.33,BlueDart,0
+18.0,Bengaluru,Footwear,1621.75,Debit Card,560592,3,0,4.0,0.0,97.9,Friday,11,0,1621.75,Delhivery,0
+31.0,Kolkata,Fashion & Apparel,4556.29,COD,700932,0,0,4.4,111.49,294.7,Thursday,10,1,4444.8,Delhivery,1
+26.0,Ahmedabad,Health & Wellness,2176.56,COD,380592,3,2,3.7,110.0,366.2,Tuesday,9,0,1033.28,BlueDart,0
+26.0,Patna,Electronics,5225.79,COD,800342,0,0,4.8,147.43,1201.2,Monday,5,1,2539.18,Xpressbees,0
+36.0,Ahmedabad,Fashion & Apparel,895.81,UPI,380698,0,0,5.0,52.12,299.3,Saturday,4,1,850.47,Delhivery,0
+39.0,Kolkata,Accessories & Jewelry,1013.71,COD,700117,0,0,4.2,85.55,76.2,Friday,12,1,928.16,Xpressbees,0
+38.0,Jaipur,Electronics,22031.92,Credit Card,302010,0,0,4.0,0.0,586.4,Saturday,8,1,22031.92,Ecom Express,0
+23.0,Chandigarh,Health & Wellness,1133.52,UPI,160382,11,0,5.0,37.55,120.0,Friday,12,0,1119.94,Delhivery,0
+49.0,Pune,Fashion & Apparel,995.25,Net Banking,411400,0,0,3.4,60.77,382.1,Sunday,10,1,987.54,Shadowfax,0
+30.0,Chennai,Accessories & Jewelry,495.67,UPI,600574,15,3,4.4,42.19,249.2,Friday,6,0,455.27,DTDC,0
+31.0,Guwahati,Fashion & Apparel,3170.84,UPI,781182,4,0,4.4,0.0,1401.1,Sunday,9,0,3170.84,Delhivery,0
+33.0,Varanasi,Footwear,2633.37,UPI,221810,5,4,3.3,0.0,1666.2,Thursday,9,0,2633.37,Delhivery,0
+38.0,Guwahati,Beauty & Personal Care,675.5,UPI,781218,4,0,3.8,89.17,1131.8,Friday,4,0,634.07,BlueDart,0
+19.0,Jodhpur,Footwear,1850.77,UPI,342979,4,1,3.7,0.0,1435.1,Sunday,10,0,1850.77,Shadowfax,1
+18.0,Mumbai,Fashion & Apparel,7261.62,UPI,400321,10,6,2.8,0.0,478.8,Friday,9,0,3750.64,Delhivery,1
+37.0,Kochi,Fashion & Apparel,568.55,Wallet,682502,0,0,4.1,51.27,120.0,Thursday,3,1,557.06,Delhivery,0
+19.0,Siliguri,Home & Kitchen,3160.71,COD,734715,5,0,4.5,141.98,1197.1,Friday,12,0,3018.73,Shadowfax,0
+57.0,Ahmedabad,Footwear,5659.81,COD,380478,9,3,5.0,117.69,315.7,Friday,10,0,2771.06,Delhivery,1
+38.0,Kolkata,Fashion & Apparel,2296.35,COD,700900,2,0,4.9,93.59,97.2,Monday,5,0,2202.76,BlueDart,0
+18.0,Mumbai,Fashion & Apparel,1872.0,COD,400264,7,2,3.7,109.89,222.1,Wednesday,8,0,1762.11,Delhivery,0
+43.0,Ranchi,Health & Wellness,1167.19,UPI,834183,0,0,3.9,84.6,1460.5,Wednesday,8,1,1082.74,BlueDart,0
+32.0,Ahmedabad,Health & Wellness,1980.16,COD,380147,6,4,2.9,115.96,143.7,Friday,6,0,1864.2,BlueDart,0
+44.0,Mumbai,Accessories & Jewelry,957.18,COD,400013,0,0,3.8,98.22,177.1,Friday,12,1,858.96,Delhivery,0
+30.0,Mumbai,Beauty & Personal Care,637.59,UPI,400510,2,1,3.1,53.63,77.3,Wednesday,12,0,626.7,Delhivery,0
+41.0,Varanasi,Footwear,10549.66,COD,221740,0,0,3.5,120.61,786.5,Monday,11,1,3476.35,Delhivery,1
+41.0,Mumbai,Fashion & Apparel,2954.53,COD,400733,0,0,4.4,121.05,361.8,Wednesday,10,1,2833.48,Ecom Express,0
+28.0,Hyderabad,Home & Kitchen,803.13,UPI,500610,4,1,4.5,48.93,159.8,Friday,11,0,399.0,Ecom Express,0
+28.0,Surat,Fashion & Apparel,2911.45,COD,395736,5,0,5.0,117.93,635.8,Saturday,4,0,1396.76,Shadowfax,1
+,Lucknow,Beauty & Personal Care,498.57,Credit Card,226855,1,0,3.3,84.21,629.1,Saturday,3,0,440.27,Xpressbees,0
+35.0,Siliguri,Electronics,6001.05,Debit Card,,0,0,4.2,0.0,,Friday,11,1,6001.05,,0
+39.0,Lucknow,Footwear,1306.01,COD,226351,6,2,2.8,108.01,467.5,Wednesday,12,0,599.0,Shadowfax,1
+57.0,Nagpur,Footwear,1373.91,COD,440173,3,0,4.7,114.43,771.8,Wednesday,1,0,1259.48,Delhivery,0
+24.0,Hyderabad,Fashion & Apparel,1266.04,Wallet,500360,0,0,4.1,0.0,336.0,Sunday,7,1,1266.04,Ecom Express,0
+46.0,Pune,Fashion & Apparel,906.97,Wallet,411002,5,3,3.3,44.49,493.5,Monday,5,0,904.38,Xpressbees,1
+32.0,Ahmedabad,Fashion & Apparel,1307.69,UPI,380168,3,2,3.5,0.0,81.6,Tuesday,5,0,1307.69,BlueDart,0
+40.0,Ranchi,Fashion & Apparel,4793.17,COD,834470,7,1,4.6,125.95,944.6,Saturday,11,0,1555.74,Xpressbees,1
+39.0,Delhi,Electronics,3020.21,Credit Card,110614,2,2,2.7,0.0,231.3,Wednesday,4,0,3020.21,BlueDart,0
+27.0,Mumbai,Fashion & Apparel,811.86,COD,400985,4,0,4.5,116.43,269.3,Tuesday,8,0,695.43,BlueDart,0
+44.0,Pune,Fashion & Apparel,1038.31,UPI,411048,1,0,4.2,63.23,249.9,Saturday,5,0,1013.79,BlueDart,0
+29.0,Kochi,Beauty & Personal Care,966.92,COD,682276,0,0,,103.03,256.8,Sunday,10,1,863.89,Delhivery,1
+18.0,Delhi,Health & Wellness,1378.66,UPI,110391,0,0,3.7,0.0,175.8,Wednesday,11,1,1378.66,BlueDart,0
+18.0,Surat,Health & Wellness,3073.25,COD,395186,6,3,3.7,120.65,1125.5,Wednesday,8,0,1476.3,Ecom Express,1
+37.0,Indore,Fashion & Apparel,865.77,UPI,452130,0,0,3.6,54.62,554.5,Thursday,8,1,864.74,Xpressbees,0
+18.0,Siliguri,Fashion & Apparel,1450.18,COD,734075,0,0,4.3,136.08,1046.9,Thursday,10,1,1314.1,Xpressbees,1
+21.0,Pune,Footwear,1693.08,COD,411060,6,3,2.9,109.55,287.2,Saturday,11,0,1583.53,Ecom Express,0
+25.0,Bengaluru,Health & Wellness,881.68,Credit Card,560453,10,2,4.4,40.7,298.8,Saturday,9,0,881.68,Xpressbees,0
+32.0,Chandigarh,Fashion & Apparel,1227.08,Credit Card,160856,4,1,3.8,0.0,1032.5,Sunday,11,0,1227.08,BlueDart,0
+30.0,Patna,Home & Kitchen,1202.89,Debit Card,800174,5,0,4.3,75.92,1001.7,Sunday,8,0,1159.95,Ecom Express,0
+28.0,Patna,Beauty & Personal Care,1059.91,UPI,800045,3,2,2.6,86.51,1185.5,Sunday,3,0,340.49,Delhivery,0
+33.0,Mumbai,Health & Wellness,759.05,COD,400225,2,0,4.2,105.77,305.4,Friday,7,0,653.28,Shadowfax,0
+24.0,Jaipur,Fashion & Apparel,2965.3,Debit Card,302321,0,0,4.5,0.0,861.2,Thursday,9,1,1516.68,Shadowfax,0
+33.0,Guwahati,Electronics,7632.62,Credit Card,781959,10,2,4.9,0.0,392.5,Tuesday,9,0,7632.62,DTDC,0
+55.0,Delhi,Electronics,1425.74,UPI,110195,4,0,3.9,0.0,15.0,Friday,3,0,1425.74,Xpressbees,0
+27.0,Delhi,Fashion & Apparel,3766.26,Wallet,110103,0,0,4.9,0.0,58.5,Thursday,7,1,1974.23,DTDC,0
+39.0,Hyderabad,Beauty & Personal Care,770.83,COD,500920,1,0,4.6,98.03,160.4,Sunday,1,0,672.8,BlueDart,0
+39.0,Surat,Fashion & Apparel,1944.05,COD,395879,0,0,4.2,96.95,120.0,Thursday,10,1,1847.1,Xpressbees,1
+33.0,Bengaluru,Fashion & Apparel,1169.39,UPI,560157,0,0,4.0,52.6,112.6,Wednesday,10,1,1169.39,Delhivery,0
+31.0,Bengaluru,Beauty & Personal Care,819.61,UPI,560602,4,1,3.7,53.79,266.5,Thursday,7,0,779.08,BlueDart,0
+34.0,Chandigarh,Footwear,3332.18,COD,160197,10,0,4.1,114.5,677.4,Thursday,10,0,1072.56,Delhivery,1
+23.0,Kochi,Electronics,4421.46,Debit Card,682597,0,0,4.7,0.0,935.4,Friday,4,1,1531.58,BlueDart,0
+18.0,Kolkata,Beauty & Personal Care,830.27,Credit Card,700530,5,0,3.8,,237.9,Friday,12,0,800.7,Xpressbees,0
+34.0,Ahmedabad,Fashion & Apparel,978.03,UPI,,10,2,3.5,50.83,288.6,Sunday,6,0,973.09,Delhivery,1
+18.0,Chennai,Footwear,763.9,UPI,600704,0,0,3.4,56.88,137.2,Friday,3,1,718.78,Delhivery,0
+18.0,Delhi,Accessories & Jewelry,1299.15,COD,110976,10,2,3.2,94.93,15.0,Thursday,10,0,1204.22,Ecom Express,0
+25.0,Patna,Footwear,6117.02,COD,800453,2,0,4.9,130.19,1197.2,Friday,7,0,1995.61,BlueDart,0
+30.0,Hyderabad,Fashion & Apparel,1124.68,Debit Card,500368,0,0,4.3,47.78,381.7,Thursday,8,1,1123.24,BlueDart,0
+41.0,Ranchi,Home & Kitchen,1166.37,Credit Card,834701,5,1,4.4,56.61,583.8,Friday,1,0,1164.39,Xpressbees,0
+20.0,Kochi,Electronics,1056.29,COD,682520,0,0,5.0,121.94,704.7,Wednesday,10,1,934.35,Delhivery,1
+,Kochi,Fashion & Apparel,1359.06,UPI,682645,0,0,3.8,0.0,120.0,Friday,3,1,721.07,BlueDart,0
+26.0,Hyderabad,Home & Kitchen,1339.46,UPI,500545,5,1,4.9,0.0,274.9,Monday,12,0,1339.46,DTDC,0
+30.0,Pune,Beauty & Personal Care,3130.47,UPI,411336,0,0,3.5,0.0,95.9,Thursday,9,1,1580.84,Ecom Express,0
+31.0,Udaipur,Fashion & Apparel,1248.89,COD,313144,8,2,3.4,118.24,799.3,Wednesday,9,0,1130.65,Xpressbees,1
+26.0,Chennai,Beauty & Personal Care,1754.12,COD,600802,2,0,4.6,75.81,88.3,Tuesday,9,0,1678.31,Delhivery,0
+29.0,Lucknow,Accessories & Jewelry,1462.03,COD,226705,0,0,3.9,102.31,356.2,Saturday,9,1,1359.72,Xpressbees,1
+25.0,Delhi,Accessories & Jewelry,1491.36,COD,110050,0,0,4.2,105.64,142.8,Friday,11,1,692.86,BlueDart,0
+34.0,Udaipur,Home & Kitchen,1626.16,UPI,313907,7,0,3.7,0.0,1555.0,Friday,8,0,1626.16,Delhivery,0
+28.0,Udaipur,Accessories & Jewelry,1224.42,UPI,313538,1,1,2.6,0.0,1082.0,Tuesday,9,0,640.67,Delhivery,0
+30.0,Udaipur,Fashion & Apparel,2960.63,COD,313629,3,0,4.6,133.95,1241.7,Friday,1,0,1413.34,BlueDart,0
+34.0,Mumbai,Footwear,1253.71,UPI,400157,1,0,3.9,0.0,89.3,Wednesday,5,0,1253.71,Shadowfax,0
+20.0,Hyderabad,Footwear,768.12,COD,500750,5,2,4.0,100.73,238.1,Friday,10,0,667.39,DTDC,0
+34.0,Delhi,Health & Wellness,909.41,Wallet,110290,4,1,3.9,40.31,32.8,Sunday,11,0,909.41,Shadowfax,0
+30.0,Guwahati,Fashion & Apparel,1336.83,Debit Card,781487,3,0,4.8,0.0,1819.0,Sunday,4,0,676.34,Delhivery,0
+19.0,Udaipur,Footwear,2877.83,COD,313951,0,0,4.3,160.23,1687.9,Thursday,1,1,2717.6,Ecom Express,1
+31.0,Ranchi,Home & Kitchen,3472.41,UPI,834416,0,0,4.1,0.0,852.7,Tuesday,10,1,1206.57,Delhivery,0
+25.0,Udaipur,Fashion & Apparel,1367.02,Net Banking,313950,7,0,4.1,0.0,1635.2,Thursday,5,0,1367.02,BlueDart,0
+30.0,Jaipur,Footwear,675.5,UPI,302257,3,0,4.8,75.16,849.8,Friday,10,0,639.72,BlueDart,0
+27.0,Ranchi,Accessories & Jewelry,1014.01,UPI,834305,0,0,4.2,78.4,925.2,Friday,6,1,1003.68,BlueDart,0
+18.0,Pune,Beauty & Personal Care,533.15,Credit Card,411748,0,0,3.3,50.08,15.0,Saturday,2,1,518.45,Delhivery,0
+49.0,Nagpur,Footwear,2945.68,UPI,440778,0,0,4.2,0.0,636.5,Thursday,9,1,2945.68,BlueDart,0
+,Lucknow,Fashion & Apparel,2300.02,COD,226956,1,0,4.3,105.52,746.5,Friday,11,0,1097.25,Xpressbees,1
+18.0,Hyderabad,Fashion & Apparel,1095.23,Debit Card,500482,1,0,3.5,54.43,15.0,Tuesday,1,0,1095.23,DTDC,0
+31.0,Hyderabad,Electronics,3920.64,COD,500556,4,1,2.9,105.37,301.2,Saturday,12,0,3815.27,Ecom Express,0
+37.0,Udaipur,Beauty & Personal Care,1011.59,Debit Card,313582,3,0,3.8,,1149.3,Wednesday,8,0,313.08,BlueDart,0
+44.0,Delhi,Fashion & Apparel,1345.43,Credit Card,110838,2,0,4.6,0.0,100.5,Sunday,7,0,1345.43,DTDC,0
+35.0,Nagpur,Fashion & Apparel,1403.21,COD,440370,6,4,3.4,104.86,554.8,Wednesday,4,0,1298.35,Delhivery,1
+28.0,Guwahati,Electronics,1664.89,COD,781117,9,1,4.7,136.19,1209.5,Saturday,1,0,1528.7,BlueDart,0
+21.0,Kolkata,Beauty & Personal Care,823.5,COD,700677,7,2,4.8,110.8,15.0,Saturday,6,0,712.7,DTDC,0
+33.0,Ranchi,Health & Wellness,3405.01,UPI,834918,1,0,4.7,0.0,782.5,Monday,11,0,1702.92,BlueDart,0
+18.0,Kolkata,Home & Kitchen,1755.25,UPI,700827,5,1,3.9,0.0,403.7,Tuesday,4,0,1755.25,DTDC,1
+26.0,Chennai,Beauty & Personal Care,1046.59,COD,600713,3,1,4.3,104.36,41.7,Wednesday,4,0,942.23,Delhivery,1
+31.0,Ranchi,Health & Wellness,576.43,UPI,834102,0,0,3.9,91.11,1203.8,Sunday,3,1,497.68,Ecom Express,0
+20.0,Varanasi,Beauty & Personal Care,1453.48,UPI,221141,8,3,3.5,0.0,1105.2,Thursday,3,0,1453.48,BlueDart,0
+25.0,Chandigarh,Footwear,1534.86,Wallet,160402,11,2,3.6,0.0,542.4,Sunday,6,0,1534.86,Ecom Express,1
+44.0,Pune,Fashion & Apparel,3273.92,UPI,411891,0,0,3.7,0.0,17.8,Wednesday,7,1,1659.17,BlueDart,0
+18.0,Kochi,Health & Wellness,2390.09,COD,682920,0,0,3.9,108.22,434.0,Sunday,2,1,2281.87,Xpressbees,0
+30.0,Ahmedabad,Fashion & Apparel,824.41,COD,380180,0,0,5.0,102.99,210.9,Tuesday,4,1,721.42,Delhivery,0
+34.0,Mumbai,Fashion & Apparel,1117.08,UPI,400105,5,4,3.7,55.5,312.4,Friday,7,0,1088.57,Ecom Express,1
+18.0,Delhi,Beauty & Personal Care,382.06,Credit Card,110507,0,0,4.3,30.08,38.5,Tuesday,2,1,360.52,Xpressbees,0
+24.0,Lucknow,Home & Kitchen,2442.71,COD,226032,1,1,3.2,142.16,678.7,Monday,7,0,2300.55,Delhivery,1
+30.0,Bengaluru,Home & Kitchen,2984.24,UPI,560734,2,0,4.4,0.0,202.7,Thursday,10,0,1592.05,BlueDart,0
+32.0,Hyderabad,Health & Wellness,2050.63,COD,500928,9,4,4.3,97.03,70.3,Friday,9,0,976.8,Xpressbees,1
+43.0,Hyderabad,Footwear,2508.59,UPI,500349,1,0,3.6,0.0,164.2,Thursday,6,0,2508.59,Xpressbees,0
+53.0,Kochi,Health & Wellness,2673.54,Debit Card,682469,0,0,3.5,0.0,726.2,Thursday,5,1,1359.0,Delhivery,0
+34.0,Jodhpur,Beauty & Personal Care,1724.42,UPI,342513,5,0,4.1,0.0,1365.1,Thursday,12,0,903.22,Xpressbees,0
+31.0,Jodhpur,Home & Kitchen,2243.37,UPI,342748,3,0,3.9,0.0,1587.4,Friday,1,0,2243.37,DTDC,0
+28.0,Jodhpur,Accessories & Jewelry,1275.91,UPI,342353,5,1,4.4,0.0,1100.1,Monday,12,0,1275.91,BlueDart,0
+22.0,Hyderabad,Electronics,1906.45,COD,500693,4,0,4.5,108.45,96.3,Sunday,10,0,899.0,DTDC,0
+29.0,Delhi,Electronics,4096.54,Net Banking,110222,8,4,,0.0,34.9,Saturday,9,0,4096.54,Delhivery,0
+26.0,Lucknow,Fashion & Apparel,1882.15,Wallet,226767,2,0,4.6,0.0,120.0,Wednesday,12,0,1882.15,Delhivery,0
+32.0,Siliguri,Health & Wellness,1455.09,COD,734348,9,3,4.0,130.94,966.3,Sunday,9,0,1324.15,Delhivery,1
+32.0,Delhi,Beauty & Personal Care,928.36,COD,110971,5,0,4.4,97.23,266.2,Monday,3,0,831.13,Delhivery,0
+36.0,Hyderabad,Home & Kitchen,5052.96,COD,500496,0,0,4.0,79.68,227.3,Sunday,8,1,1657.76,BlueDart,1
+28.0,Kochi,Fashion & Apparel,502.99,COD,682082,0,0,3.7,103.99,742.1,Friday,4,1,399.0,BlueDart,0
+39.0,Chandigarh,Home & Kitchen,2153.85,COD,160186,2,0,5.0,145.84,1085.8,Friday,6,0,2008.01,Delhivery,1
+26.0,Varanasi,Fashion & Apparel,3197.72,COD,221431,0,0,4.0,132.35,1111.9,Sunday,11,1,1021.79,Delhivery,1
+32.0,Guwahati,Fashion & Apparel,867.62,UPI,781612,0,0,4.9,94.94,1181.3,Tuesday,8,1,804.96,BlueDart,0
+20.0,Delhi,Home & Kitchen,1484.4,UPI,110658,0,0,4.1,0.0,164.9,Monday,5,1,1484.4,DTDC,0
+39.0,Surat,Beauty & Personal Care,1800.08,COD,395197,6,2,3.7,110.51,265.2,Monday,8,0,1689.57,Shadowfax,1
+35.0,Delhi,Home & Kitchen,1390.89,COD,110645,13,0,4.5,103.11,482.2,Sunday,11,0,1287.78,Ecom Express,0
+29.0,Delhi,Fashion & Apparel,2119.75,COD,110798,6,1,3.1,108.21,318.7,Saturday,6,0,2011.54,BlueDart,0
+22.0,Delhi,Footwear,1392.21,UPI,110369,11,1,4.2,0.0,56.2,Friday,5,0,1392.21,Delhivery,0
+27.0,Jodhpur,Fashion & Apparel,2169.35,Net Banking,342046,10,0,4.9,0.0,1167.8,Saturday,2,0,1111.0,BlueDart,0
+22.0,Ranchi,Fashion & Apparel,2332.65,Credit Card,834159,0,0,3.7,0.0,1471.5,Thursday,6,1,1167.8,BlueDart,0
+30.0,Mumbai,Fashion & Apparel,1009.74,UPI,400352,5,0,4.8,46.39,15.0,Friday,11,0,1009.74,Shadowfax,0
+24.0,Lucknow,Home & Kitchen,893.05,COD,226958,0,0,4.0,120.04,826.0,Wednesday,1,1,773.01,Xpressbees,0
+29.0,Ranchi,Fashion & Apparel,2365.66,COD,834969,1,0,3.7,125.66,1222.4,Friday,11,0,2240.0,Delhivery,1
+28.0,Chennai,Home & Kitchen,903.03,COD,600425,12,0,4.1,107.63,450.3,Sunday,5,0,795.4,Xpressbees,1
+21.0,Kochi,Beauty & Personal Care,1414.75,COD,682097,4,2,2.9,112.43,857.0,Thursday,1,0,1302.32,Shadowfax,1
+28.0,Mumbai,Home & Kitchen,2863.44,COD,400362,0,0,4.1,92.29,15.0,Saturday,6,1,2771.15,Xpressbees,0
+37.0,Chandigarh,Fashion & Apparel,1056.3,COD,160565,2,0,4.0,124.97,484.7,Tuesday,5,0,931.33,Shadowfax,0
+30.0,Hyderabad,Fashion & Apparel,451.36,UPI,500274,0,0,3.3,52.59,257.8,Thursday,6,1,416.36,Delhivery,0
+30.0,Kochi,Electronics,3925.65,UPI,682127,3,0,4.5,0.0,1107.1,Tuesday,1,0,3925.65,Ecom Express,0
+24.0,Surat,Fashion & Apparel,2350.07,Wallet,395685,2,0,5.0,0.0,730.0,Sunday,5,0,1271.4,Ecom Express,0
+27.0,Bengaluru,Footwear,3669.05,COD,560028,0,0,4.3,106.55,32.1,Saturday,6,1,1187.5,Xpressbees,0
+29.0,Jaipur,Health & Wellness,1320.14,COD,302528,0,0,3.3,116.73,777.0,Saturday,1,1,1203.41,Ecom Express,1
+33.0,Chennai,Fashion & Apparel,1262.01,UPI,600335,1,0,4.1,0.0,223.1,Sunday,7,0,1262.01,Ecom Express,0
+31.0,Varanasi,Accessories & Jewelry,1264.86,UPI,221908,0,0,4.1,0.0,1298.5,Saturday,11,1,1264.86,Xpressbees,0
+30.0,Mumbai,Home & Kitchen,1352.14,Wallet,400320,0,0,4.4,0.0,273.2,Sunday,10,1,733.97,Delhivery,0
+37.0,Surat,Footwear,2519.85,UPI,395680,5,1,4.2,0.0,727.6,Friday,12,0,2519.85,Xpressbees,0
+31.0,Kolkata,Beauty & Personal Care,470.11,COD,700982,0,0,4.1,78.95,56.7,Tuesday,6,1,391.16,DTDC,0
+25.0,Indore,Fashion & Apparel,1017.15,UPI,452709,0,0,4.0,57.73,645.0,Tuesday,5,1,1017.15,BlueDart,0
+23.0,Pune,Accessories & Jewelry,531.45,COD,411213,6,3,3.8,117.47,216.2,Tuesday,8,0,413.98,Delhivery,0
+41.0,Bengaluru,Fashion & Apparel,2784.53,UPI,560215,0,0,3.7,0.0,244.0,Sunday,11,1,2784.53,Xpressbees,0
+29.0,Lucknow,Footwear,1078.3,Net Banking,226438,0,0,4.9,46.95,265.1,Thursday,9,1,1052.58,Ecom Express,0
+36.0,Kochi,Beauty & Personal Care,487.55,COD,682759,0,0,3.9,128.54,785.3,Saturday,6,1,359.01,BlueDart,1
+31.0,Indore,Health & Wellness,2060.55,UPI,452440,4,1,3.5,0.0,463.3,Friday,11,0,2060.55,Delhivery,0
+18.0,Delhi,Electronics,1934.34,UPI,110178,0,0,3.5,0.0,185.5,Thursday,11,1,1934.34,Delhivery,0
+26.0,Ranchi,Home & Kitchen,3038.34,COD,834003,1,0,4.2,104.58,350.0,Saturday,4,0,1466.88,Delhivery,0
+38.0,Indore,Beauty & Personal Care,335.45,UPI,452401,4,1,3.8,77.12,576.6,Saturday,4,0,278.15,Delhivery,1
+34.0,Ahmedabad,Accessories & Jewelry,1989.12,UPI,380609,0,0,3.4,0.0,425.0,Thursday,12,1,1989.12,Delhivery,0
+33.0,Chennai,Beauty & Personal Care,628.36,COD,600555,0,0,3.9,89.44,87.6,Wednesday,11,1,538.92,Xpressbees,0
+27.0,Chandigarh,Accessories & Jewelry,857.07,COD,160938,3,0,4.3,101.64,532.8,Sunday,9,0,755.43,Delhivery,0
+39.0,Chandigarh,Health & Wellness,2291.39,Net Banking,160582,0,0,4.2,0.0,163.3,Saturday,9,1,1162.18,Ecom Express,0
+31.0,Chandigarh,Fashion & Apparel,1494.43,COD,160856,4,2,3.7,122.18,734.3,Saturday,12,0,1372.25,Delhivery,1
+29.0,Chennai,Fashion & Apparel,895.33,COD,600284,13,4,3.5,86.17,34.3,Thursday,1,0,809.16,Delhivery,1
+24.0,Mumbai,Electronics,1333.51,UPI,400282,0,0,4.6,0.0,340.7,Friday,2,1,1333.51,DTDC,0
+30.0,Surat,Footwear,5278.0,UPI,395708,0,0,4.0,0.0,635.4,Wednesday,11,1,2643.49,Xpressbees,0
+21.0,Ranchi,Accessories & Jewelry,2297.31,UPI,834694,3,1,4.2,0.0,1326.8,Thursday,11,0,1247.38,BlueDart,0
+28.0,Guwahati,Electronics,3312.28,COD,781563,8,0,4.6,143.63,1457.8,Monday,11,0,3168.65,DTDC,1
+18.0,Varanasi,Beauty & Personal Care,625.85,COD,221440,8,0,4.8,166.45,1732.6,Friday,5,0,459.4,Delhivery,0
+18.0,Mumbai,Fashion & Apparel,1744.88,UPI,400896,1,1,2.5,0.0,319.3,Monday,4,0,1744.88,Delhivery,1
+22.0,Delhi,Footwear,3817.48,UPI,110743,10,0,4.3,0.0,475.8,Saturday,8,0,2020.85,Ecom Express,0
+29.0,Chennai,Health & Wellness,1969.99,COD,600722,11,3,,81.5,114.4,Saturday,7,0,1888.49,Xpressbees,0
+21.0,Jodhpur,Beauty & Personal Care,1247.11,COD,342232,3,2,3.0,108.9,943.2,Thursday,1,0,1138.21,BlueDart,1
+31.0,Surat,Fashion & Apparel,1606.8,COD,395768,6,3,4.2,115.1,513.4,Monday,2,0,1491.7,BlueDart,1
+19.0,Mumbai,Home & Kitchen,7099.18,UPI,400941,5,0,4.1,0.0,93.2,Friday,4,0,7099.18,Delhivery,0
+23.0,Surat,Health & Wellness,852.73,Net Banking,395808,4,0,4.0,70.43,644.4,Wednesday,9,0,789.2,Shadowfax,0
+35.0,Kochi,Fashion & Apparel,1297.48,COD,682797,0,0,3.8,97.6,332.0,Tuesday,11,1,1199.88,,0
+34.0,Mumbai,Health & Wellness,1229.89,Credit Card,400647,6,1,4.3,0.0,351.8,Saturday,5,0,1229.89,Shadowfax,0
+33.0,Lucknow,Footwear,2277.51,UPI,226825,0,0,4.4,0.0,266.4,Tuesday,1,1,2277.51,Delhivery,0
+,Mumbai,Electronics,4257.78,COD,400721,7,2,3.3,104.03,293.3,Saturday,8,0,4153.75,Ecom Express,0
+27.0,Bengaluru,Electronics,3536.07,COD,560860,0,0,4.1,84.17,15.0,Thursday,6,1,3451.9,Ecom Express,0
+35.0,Hyderabad,Beauty & Personal Care,1211.93,UPI,500243,5,0,4.8,0.0,339.3,Sunday,12,0,1211.93,Xpressbees,0
+19.0,Delhi,Health & Wellness,726.08,UPI,110254,0,0,5.0,51.98,186.3,Wednesday,5,1,726.08,Ecom Express,0
+53.0,Kochi,Fashion & Apparel,1063.51,COD,682700,6,2,4.4,110.2,421.0,Thursday,12,0,953.31,Xpressbees,0
+26.0,Delhi,Fashion & Apparel,922.0,COD,110527,7,4,2.9,106.83,242.9,Sunday,4,0,815.17,Ecom Express,1
+23.0,Mumbai,Electronics,3551.26,UPI,400474,7,2,3.4,0.0,15.0,Saturday,7,0,3551.26,Delhivery,0
+26.0,Delhi,Beauty & Personal Care,1091.31,COD,110507,2,0,4.5,77.15,76.1,Sunday,9,0,1014.16,Delhivery,0
+21.0,Patna,Footwear,2710.85,Debit Card,800401,0,0,3.9,0.0,953.9,Thursday,1,1,2710.85,Delhivery,0
+35.0,Jodhpur,Fashion & Apparel,2582.18,UPI,342178,0,0,4.6,0.0,706.0,Monday,4,1,1315.75,BlueDart,0
+39.0,Indore,Health & Wellness,1838.38,Net Banking,452119,2,0,4.1,0.0,806.1,Thursday,5,0,1838.38,DTDC,0
+23.0,Surat,Electronics,2492.83,UPI,395212,0,0,4.1,0.0,518.9,Friday,3,1,2492.83,Delhivery,0
+18.0,Chennai,Fashion & Apparel,2189.46,UPI,600624,0,0,4.3,0.0,145.8,Tuesday,5,1,2189.46,Delhivery,0
+27.0,Varanasi,Home & Kitchen,970.14,COD,221486,0,0,4.1,141.71,1004.8,Thursday,4,1,828.43,BlueDart,1
+26.0,Chandigarh,Fashion & Apparel,2152.64,COD,160079,1,0,4.3,127.38,894.8,Tuesday,5,0,1012.63,DTDC,0
+25.0,Bengaluru,Health & Wellness,4593.07,UPI,560341,1,0,3.6,,150.0,Monday,5,0,1537.43,Ecom Express,0
+29.0,Chandigarh,Beauty & Personal Care,1088.37,UPI,160393,9,1,3.8,86.54,972.4,Sunday,11,0,1042.4,Delhivery,0
+24.0,Surat,Fashion & Apparel,1430.55,COD,395394,0,0,4.1,132.8,891.1,Wednesday,2,1,1297.75,DTDC,1
+18.0,Hyderabad,Electronics,3797.25,COD,500032,6,1,3.5,105.75,163.5,Wednesday,10,0,1230.5,Xpressbees,0
+24.0,Hyderabad,Fashion & Apparel,1642.17,Credit Card,500828,3,0,4.8,0.0,480.1,Friday,12,0,862.33,Xpressbees,0
+30.0,Nagpur,Footwear,3439.82,COD,440959,3,0,4.0,97.25,536.9,Friday,2,0,1114.19,Xpressbees,1
+39.0,Varanasi,Health & Wellness,1040.12,COD,221294,10,1,4.2,110.17,627.1,Friday,11,0,929.95,BlueDart,0
+33.0,Pune,Fashion & Apparel,2111.88,UPI,411621,5,0,4.4,0.0,195.3,Wednesday,7,0,2111.88,Delhivery,0
+25.0,Ranchi,Electronics,5081.36,COD,834382,7,2,4.1,144.78,1003.5,Monday,6,0,4936.58,BlueDart,0
+25.0,Patna,Health & Wellness,1026.03,COD,800926,4,1,3.8,151.71,1700.4,Thursday,9,0,874.32,Delhivery,1
+24.0,Lucknow,Beauty & Personal Care,692.05,UPI,226451,7,5,3.3,64.62,402.6,Monday,3,0,658.25,Xpressbees,1
+23.0,Bengaluru,Health & Wellness,1377.78,COD,560853,6,0,4.0,91.33,36.5,Tuesday,10,0,1286.45,,0
+21.0,Indore,Footwear,961.94,UPI,452843,1,0,5.0,66.47,669.5,Tuesday,5,0,937.43,Ecom Express,0
+33.0,Kochi,Health & Wellness,1357.19,COD,682664,7,1,4.2,104.6,442.0,Friday,7,0,1252.59,,0
+,Bengaluru,Electronics,3566.87,COD,560133,5,0,4.7,105.77,266.5,Sunday,9,0,3461.1,Ecom Express,0
+,Nagpur,Home & Kitchen,734.2,UPI,440209,0,0,4.6,60.69,1148.5,Wednesday,4,1,711.17,Xpressbees,0
+26.0,Patna,Electronics,5920.99,UPI,800108,6,0,3.5,0.0,1428.4,Friday,1,0,3178.79,Ecom Express,0
+31.0,Ahmedabad,Home & Kitchen,704.22,Debit Card,380606,2,0,4.8,46.48,145.9,Friday,4,0,695.15,Xpressbees,0
+46.0,Mumbai,Fashion & Apparel,3460.54,COD,400153,0,0,3.8,104.26,322.1,Friday,8,1,3356.28,Delhivery,0
+27.0,Surat,Fashion & Apparel,1065.37,COD,395307,3,0,4.5,113.01,445.2,Thursday,2,0,952.36,Shadowfax,0
+26.0,Delhi,Health & Wellness,1129.16,COD,110358,0,0,3.9,102.16,72.2,Thursday,1,1,1027.0,BlueDart,1
+27.0,Delhi,Footwear,3483.76,UPI,110535,0,0,4.3,0.0,,Saturday,8,1,1766.15,Xpressbees,0
+43.0,Udaipur,Home & Kitchen,1284.87,COD,313854,7,0,3.7,99.54,350.0,Saturday,4,0,1185.33,Delhivery,1
+32.0,Nagpur,Health & Wellness,1581.58,COD,440704,6,0,3.7,134.35,,Wednesday,12,0,1447.23,Xpressbees,0
+25.0,Varanasi,Fashion & Apparel,1342.8,COD,221795,9,1,4.1,148.82,1573.5,Friday,10,0,1193.98,BlueDart,1
+30.0,Mumbai,Fashion & Apparel,1817.96,UPI,400827,0,0,4.6,0.0,46.9,Sunday,2,1,1817.96,Xpressbees,0
+18.0,Udaipur,Fashion & Apparel,1370.02,COD,313269,2,0,4.1,132.99,1097.0,Monday,2,0,1237.03,Xpressbees,0
+18.0,Hyderabad,Fashion & Apparel,2052.14,COD,500925,3,1,3.9,105.93,422.7,Wednesday,5,0,1946.21,Xpressbees,0
+36.0,Mumbai,Fashion & Apparel,583.62,Net Banking,400830,3,0,4.7,55.62,401.3,Tuesday,7,0,543.71,Delhivery,0
+32.0,Kolkata,Fashion & Apparel,2034.19,Credit Card,700336,0,0,3.9,0.0,172.8,Sunday,5,1,2034.19,DTDC,0
+18.0,Nagpur,Health & Wellness,880.17,Credit Card,440261,0,0,4.3,62.76,830.7,Sunday,8,1,822.69,Xpressbees,0
+19.0,Udaipur,Home & Kitchen,1668.16,Credit Card,313267,4,0,4.3,0.0,1016.6,Monday,4,0,1668.16,Xpressbees,0
+26.0,Ranchi,Footwear,1187.72,COD,834247,1,0,4.3,139.53,980.5,Thursday,11,0,1048.19,Xpressbees,1
+18.0,Bengaluru,Footwear,1682.32,COD,560569,5,3,3.7,112.25,449.5,Wednesday,10,0,1570.07,Ecom Express,1
+40.0,Udaipur,Home & Kitchen,1325.72,UPI,313931,1,0,3.4,0.0,1271.3,Wednesday,8,0,1325.72,DTDC,0
+55.0,Guwahati,Fashion & Apparel,494.45,UPI,781607,0,0,4.1,85.44,1102.1,Friday,9,1,431.55,Delhivery,1
+32.0,Mumbai,Home & Kitchen,1120.3,UPI,400865,0,0,4.4,36.45,179.8,Monday,6,1,1120.3,Delhivery,0
+46.0,Chennai,Electronics,2521.04,COD,600987,0,0,4.4,110.6,274.1,Wednesday,11,1,2410.44,Delhivery,0
+38.0,Hyderabad,Home & Kitchen,984.09,UPI,500218,0,0,4.1,37.0,127.8,Saturday,5,1,964.79,DTDC,0
+31.0,Mumbai,Health & Wellness,780.47,COD,400798,4,0,4.7,106.95,134.6,Tuesday,2,0,673.52,DTDC,0
+20.0,Kochi,Fashion & Apparel,1322.36,COD,682146,0,0,3.9,115.81,507.6,Thursday,9,1,1206.55,Ecom Express,0
+23.0,Delhi,Footwear,1176.45,COD,110074,0,0,3.8,84.82,36.5,Thursday,5,1,1091.63,Ecom Express,1
+18.0,Chandigarh,Beauty & Personal Care,596.77,COD,160865,7,1,4.0,98.77,302.2,Monday,10,0,249.0,Xpressbees,1
+37.0,Hyderabad,Fashion & Apparel,1661.18,UPI,500988,4,1,4.6,0.0,73.4,Sunday,1,0,1661.18,DTDC,0
+25.0,Chennai,Electronics,2471.65,UPI,600295,5,0,3.7,0.0,117.0,Monday,6,0,2471.65,Delhivery,0
+23.0,Indore,Fashion & Apparel,1090.67,Debit Card,452210,0,0,3.8,70.18,739.3,Friday,10,1,1090.67,Delhivery,0
+34.0,Kochi,Fashion & Apparel,1093.54,UPI,682046,5,0,3.9,102.6,1007.6,Tuesday,9,0,1032.14,Delhivery,0
+,Ahmedabad,Home & Kitchen,5644.38,UPI,380630,0,0,,0.0,114.9,Wednesday,4,1,5644.38,Ecom Express,0
+36.0,Jodhpur,Home & Kitchen,1713.63,COD,342698,0,0,3.9,153.7,1754.2,Tuesday,11,1,1559.93,Ecom Express,0
+18.0,Hyderabad,Fashion & Apparel,1817.23,UPI,500305,2,1,3.1,0.0,105.0,Sunday,11,0,948.77,Ecom Express,0
+33.0,Mumbai,Beauty & Personal Care,539.5,COD,400381,10,3,3.9,88.11,137.2,Thursday,4,0,451.39,Shadowfax,0
+35.0,Indore,Fashion & Apparel,1171.5,UPI,452200,2,1,,0.0,382.9,Wednesday,1,0,601.68,Ecom Express,1
+28.0,Hyderabad,Home & Kitchen,561.02,COD,500561,5,1,4.2,83.31,29.2,Wednesday,2,0,477.71,Shadowfax,0
+34.0,Bengaluru,Footwear,1913.58,COD,560989,0,0,5.0,114.33,376.4,Friday,12,1,1799.25,Xpressbees,0
+42.0,Kolkata,Accessories & Jewelry,910.8,UPI,700967,5,0,3.9,49.55,443.7,Tuesday,9,0,865.08,Delhivery,0
+39.0,Jaipur,Fashion & Apparel,1206.55,UPI,302610,1,0,,73.98,730.0,Wednesday,1,0,1154.5,DTDC,0
+24.0,Ranchi,Beauty & Personal Care,621.98,UPI,834668,3,0,4.8,67.62,903.9,Wednesday,10,0,587.81,BlueDart,0
+55.0,Ahmedabad,Fashion & Apparel,1694.5,Net Banking,380731,0,0,4.3,0.0,216.4,Tuesday,9,1,1694.5,Shadowfax,0
+43.0,Mumbai,Accessories & Jewelry,299.52,UPI,400279,0,0,3.5,54.51,15.0,Friday,7,1,249.0,Delhivery,0
+38.0,Varanasi,Footwear,1623.8,UPI,221944,3,0,4.2,0.0,1925.8,Wednesday,12,0,1623.8,Shadowfax,0
+42.0,Kochi,Fashion & Apparel,1019.42,COD,682124,1,0,3.3,123.36,812.3,Friday,1,0,896.06,Xpressbees,1
+36.0,Hyderabad,Fashion & Apparel,2985.12,Credit Card,500623,0,0,4.0,0.0,92.0,Tuesday,11,1,1598.65,Delhivery,1
+24.0,Guwahati,Beauty & Personal Care,1395.35,COD,781637,0,0,4.3,157.17,1413.2,Saturday,1,1,1238.18,Shadowfax,0
+35.0,Hyderabad,Home & Kitchen,2541.75,Net Banking,500758,4,3,3.1,0.0,15.0,Saturday,2,0,2541.75,Ecom Express,0
+31.0,Mumbai,Fashion & Apparel,933.79,UPI,400596,6,1,3.2,53.2,235.7,Tuesday,7,0,891.26,BlueDart,0
+36.0,Lucknow,Footwear,1999.28,UPI,226623,5,2,3.4,0.0,232.2,Wednesday,6,0,1999.28,Shadowfax,1
+23.0,Udaipur,Beauty & Personal Care,4269.06,Debit Card,313205,0,0,4.3,0.0,1280.7,Thursday,11,1,1538.0,Xpressbees,0
+23.0,Ranchi,Fashion & Apparel,2964.13,COD,834720,0,0,3.7,131.03,747.2,Friday,3,1,1416.55,Xpressbees,1
+26.0,Hyderabad,Accessories & Jewelry,872.62,COD,500013,6,0,4.4,104.87,310.7,Saturday,2,0,767.75,Delhivery,1
+35.0,Jaipur,Beauty & Personal Care,1011.62,UPI,302848,0,0,4.3,53.33,361.7,Sunday,2,1,958.33,Delhivery,0
+18.0,Pune,Accessories & Jewelry,825.24,UPI,411884,0,0,4.0,39.11,340.0,Sunday,8,1,790.63,Delhivery,0
+27.0,Ahmedabad,Home & Kitchen,1644.93,COD,380242,6,2,2.9,93.84,97.8,Sunday,7,0,1551.09,Xpressbees,1
+24.0,Lucknow,Electronics,1435.15,Credit Card,226359,0,0,4.5,0.0,339.5,Tuesday,11,1,1435.15,BlueDart,0
+27.0,Pune,Footwear,718.73,UPI,411611,2,0,3.6,53.32,240.4,Tuesday,1,0,697.03,Ecom Express,0
+47.0,Pune,Fashion & Apparel,1467.02,COD,411412,3,0,3.8,90.13,285.6,Wednesday,5,0,1376.89,Ecom Express,1
+40.0,Hyderabad,Fashion & Apparel,1164.06,UPI,500914,5,2,3.9,47.18,209.5,Monday,3,0,1164.06,DTDC,0
+20.0,Chennai,Beauty & Personal Care,2670.29,COD,600978,4,2,3.6,104.01,72.3,Saturday,2,0,1283.14,Delhivery,0
+,Kochi,Accessories & Jewelry,579.65,COD,682108,11,6,2.8,133.02,730.2,Monday,10,0,446.63,Delhivery,1
+47.0,Kolkata,Footwear,1114.86,COD,700903,11,1,4.3,84.18,233.9,Saturday,6,0,1030.68,Shadowfax,0
+21.0,Kolkata,Health & Wellness,756.09,COD,700394,1,0,3.7,107.79,313.8,Saturday,7,0,648.3,BlueDart,0
+39.0,Indore,Home & Kitchen,742.66,UPI,452742,0,0,3.4,94.79,681.3,Monday,1,1,695.09,Xpressbees,0
+26.0,Kolkata,Health & Wellness,1621.47,COD,700494,7,0,3.7,102.32,275.2,Tuesday,6,0,1519.15,Delhivery,0
+33.0,Guwahati,Fashion & Apparel,1690.08,COD,781050,0,0,3.2,112.81,968.7,Wednesday,4,1,1577.27,Ecom Express,1
+22.0,Jaipur,Home & Kitchen,1530.05,UPI,302785,0,0,3.4,0.0,643.0,Friday,3,1,1530.05,BlueDart,0
+24.0,Pune,Fashion & Apparel,1245.03,COD,411388,7,0,4.8,88.51,259.6,Friday,6,0,1156.52,BlueDart,1
+32.0,Delhi,Electronics,17682.67,COD,110678,5,3,3.7,104.71,,Saturday,2,0,8788.98,DTDC,1
+25.0,Kochi,Health & Wellness,1316.3,UPI,682745,14,1,4.3,0.0,802.0,Wednesday,7,0,1316.3,Xpressbees,0
+46.0,Chennai,Beauty & Personal Care,942.65,COD,600313,0,0,4.1,99.96,192.1,Monday,7,1,842.69,Delhivery,0
+36.0,Chennai,Fashion & Apparel,1088.74,UPI,,0,0,4.3,58.49,115.3,Wednesday,10,1,1088.74,Delhivery,0
+26.0,Hyderabad,Fashion & Apparel,1662.64,COD,500404,0,0,4.2,120.76,262.1,Friday,2,1,1541.88,Delhivery,0
+21.0,Guwahati,Electronics,3357.65,Credit Card,781120,1,0,4.1,0.0,938.8,Saturday,5,0,3357.65,Delhivery,0
+29.0,Bengaluru,Accessories & Jewelry,1650.14,UPI,560913,10,2,4.1,0.0,435.4,Monday,7,0,1650.14,Ecom Express,0
+36.0,Delhi,Beauty & Personal Care,2681.43,UPI,110906,7,2,3.8,0.0,159.3,Saturday,5,0,1373.01,Delhivery,0
+36.0,Surat,Footwear,2529.88,Wallet,395254,3,1,2.6,0.0,694.2,Sunday,7,0,2529.88,BlueDart,0
+18.0,Kochi,Fashion & Apparel,823.35,UPI,682326,0,0,4.4,90.45,805.5,Friday,3,1,783.81,Delhivery,1
+30.0,Bengaluru,Health & Wellness,1563.21,Credit Card,560242,0,0,4.2,0.0,180.8,Wednesday,7,1,799.97,Xpressbees,0
+22.0,Jaipur,Electronics,4861.58,COD,302270,0,0,5.0,96.87,423.2,Sunday,9,1,4764.71,Xpressbees,0
+33.0,Hyderabad,Beauty & Personal Care,889.53,Debit Card,500339,6,3,3.0,55.37,16.3,Sunday,7,0,860.76,Delhivery,0
+36.0,Kochi,Beauty & Personal Care,1409.85,Credit Card,682216,0,0,4.7,0.0,380.3,Wednesday,6,1,725.36,Shadowfax,0
+32.0,Delhi,Fashion & Apparel,943.62,COD,110292,11,4,4.1,,177.8,Tuesday,5,0,849.9,Delhivery,0
+33.0,Siliguri,Beauty & Personal Care,908.26,Credit Card,734762,2,0,4.4,80.52,1112.0,Sunday,12,0,837.83,Delhivery,0
+23.0,Delhi,Beauty & Personal Care,1075.12,Credit Card,110400,4,0,4.1,69.82,228.4,Saturday,10,0,1008.62,Xpressbees,0
+26.0,Mumbai,Beauty & Personal Care,999.0,COD,400567,0,0,4.6,93.75,25.8,Friday,7,1,905.25,BlueDart,0
+19.0,Chandigarh,Electronics,8656.12,UPI,160224,0,0,4.1,0.0,589.9,Sunday,8,1,8656.12,Shadowfax,0
+33.0,Ranchi,Beauty & Personal Care,4610.77,COD,834733,14,5,3.5,134.23,1149.8,Monday,6,0,2238.27,DTDC,1
+28.0,Kolkata,Home & Kitchen,2722.47,UPI,700350,0,0,3.4,0.0,81.6,Wednesday,5,1,1417.93,Delhivery,0
+31.0,Varanasi,Electronics,1933.11,Credit Card,221411,4,2,3.2,0.0,1080.6,Sunday,7,0,1933.11,BlueDart,0
+18.0,Varanasi,Home & Kitchen,2597.87,COD,221181,11,2,4.2,116.28,1119.4,Friday,7,0,2481.59,Ecom Express,1
+19.0,Mumbai,Health & Wellness,2907.86,COD,400761,8,0,4.1,94.26,415.9,Friday,10,0,1406.8,DTDC,0
+21.0,Lucknow,Home & Kitchen,6755.67,COD,226120,9,1,3.4,107.79,377.6,Wednesday,3,0,2215.96,DTDC,0
+38.0,Ahmedabad,Fashion & Apparel,783.81,COD,380655,0,0,4.1,106.14,15.0,Friday,5,1,677.67,Xpressbees,0
+42.0,Guwahati,Footwear,3210.67,Wallet,781371,1,0,4.0,0.0,1563.3,Monday,5,0,3210.67,Delhivery,0
+31.0,Bengaluru,Footwear,2648.12,COD,560039,0,0,3.7,102.84,509.3,Friday,9,1,1272.64,Ecom Express,1
+26.0,Mumbai,Health & Wellness,1061.44,COD,400701,0,0,3.9,121.21,386.2,Saturday,8,1,940.23,Delhivery,0
+39.0,Mumbai,Home & Kitchen,1741.66,Net Banking,400331,0,0,3.4,0.0,15.0,Tuesday,1,1,1741.66,Delhivery,0
+23.0,Pune,Fashion & Apparel,973.69,UPI,411969,8,0,4.0,71.19,410.1,Sunday,1,0,908.8,DTDC,0
+18.0,Varanasi,Fashion & Apparel,1318.79,COD,221815,11,3,4.3,173.57,2161.3,Monday,5,0,1145.22,Shadowfax,1
+29.0,Chennai,Footwear,1838.53,COD,600599,0,0,4.3,92.66,373.0,Tuesday,1,1,1745.87,Ecom Express,0
+29.0,Patna,Beauty & Personal Care,1501.3,COD,800261,0,0,4.7,124.72,768.9,Friday,1,1,458.86,Ecom Express,0
+24.0,Udaipur,Beauty & Personal Care,807.44,UPI,313379,5,0,4.6,107.1,1249.3,Tuesday,10,0,707.69,Delhivery,0
+24.0,Nagpur,Fashion & Apparel,2299.3,UPI,440838,5,0,4.1,0.0,853.1,Tuesday,12,0,2299.3,BlueDart,0
+33.0,Patna,Health & Wellness,1370.02,COD,800064,4,3,2.8,121.47,677.2,Saturday,10,0,1248.55,Delhivery,1
+28.0,Nagpur,Fashion & Apparel,1738.65,COD,440413,10,2,,115.3,545.9,Sunday,5,0,1623.35,Shadowfax,1
+38.0,Jaipur,Electronics,2740.52,COD,302591,9,0,4.6,138.96,926.2,Saturday,9,0,2601.56,Xpressbees,0
+20.0,Surat,Electronics,7691.74,Credit Card,395396,7,2,4.4,0.0,839.2,Friday,9,0,7691.74,BlueDart,0
+30.0,Mumbai,Accessories & Jewelry,1387.97,Credit Card,400633,1,1,1.5,0.0,355.6,Tuesday,10,0,1387.97,Ecom Express,0
+29.0,Bengaluru,Health & Wellness,1299.04,COD,560521,10,2,3.7,92.73,277.1,Tuesday,11,0,1206.31,Shadowfax,0
+34.0,Jaipur,Beauty & Personal Care,741.74,Credit Card,302735,3,0,4.5,78.67,1011.0,Wednesday,2,0,663.88,BlueDart,0
+18.0,Nagpur,Home & Kitchen,586.68,COD,440955,0,0,3.6,120.45,486.9,Friday,9,1,466.23,BlueDart,0
+25.0,Chennai,Fashion & Apparel,2310.56,COD,600050,4,2,4.4,108.26,88.5,Sunday,5,0,2202.3,BlueDart,1
+25.0,Delhi,Fashion & Apparel,958.05,COD,110197,12,2,,103.87,463.2,Sunday,1,0,854.18,Delhivery,0
+34.0,Bengaluru,Fashion & Apparel,1668.55,UPI,560115,0,0,4.0,0.0,233.1,Saturday,10,1,1668.55,BlueDart,0
+38.0,Patna,Beauty & Personal Care,698.68,UPI,800268,7,4,3.4,90.67,1291.7,Friday,3,0,645.88,Delhivery,0
+38.0,Mumbai,Beauty & Personal Care,2317.14,UPI,400702,2,1,2.6,0.0,44.0,Tuesday,3,0,1242.88,Delhivery,0
+,Chandigarh,Footwear,1841.6,COD,160935,0,0,4.0,141.33,977.3,Thursday,5,1,1700.27,DTDC,0
+41.0,Ahmedabad,Footwear,1783.32,UPI,380023,3,1,4.5,0.0,316.6,Tuesday,4,0,1783.32,Delhivery,0
+47.0,Nagpur,Fashion & Apparel,745.73,COD,440143,0,0,2.9,105.37,935.6,Monday,5,1,640.36,BlueDart,0
+40.0,Jaipur,Home & Kitchen,2518.38,UPI,302144,0,0,,0.0,494.7,Friday,8,1,2518.38,Delhivery,0
+,Pune,Electronics,5828.82,Credit Card,411968,5,2,2.6,0.0,387.9,Tuesday,2,0,2986.15,Shadowfax,0
+47.0,Lucknow,Footwear,3163.46,Credit Card,226720,7,1,4.2,0.0,410.2,Friday,8,0,1662.62,DTDC,0
+29.0,Mumbai,Accessories & Jewelry,2353.24,UPI,400927,2,0,4.3,0.0,215.8,Sunday,10,0,1256.28,Shadowfax,0
+,Guwahati,Beauty & Personal Care,1707.06,Credit Card,781329,4,0,4.2,0.0,1289.0,Monday,9,0,896.62,DTDC,0
+42.0,Varanasi,Footwear,1686.22,UPI,221545,0,0,4.5,0.0,1230.6,Thursday,11,1,1686.22,Shadowfax,0
+43.0,Lucknow,Beauty & Personal Care,373.53,UPI,226218,13,4,4.5,53.63,958.3,Friday,12,0,334.33,DTDC,0
+26.0,Varanasi,Footwear,3435.99,COD,221588,3,1,4.9,114.62,752.6,Sunday,5,0,3321.37,BlueDart,0
+,Chandigarh,Footwear,1877.4,Credit Card,160014,3,1,4.5,0.0,928.9,Tuesday,7,0,1877.4,Xpressbees,1
+26.0,Bengaluru,Fashion & Apparel,1937.6,COD,560734,2,2,3.5,104.24,314.0,Wednesday,4,0,1833.36,Delhivery,1
+20.0,Ranchi,Electronics,1802.45,UPI,834802,0,0,4.7,0.0,1571.3,Thursday,5,1,1802.45,Delhivery,0
+31.0,Pune,Fashion & Apparel,2222.34,COD,411524,0,0,4.0,98.86,247.7,Friday,6,1,1061.74,BlueDart,0
+23.0,Lucknow,Accessories & Jewelry,737.46,UPI,226851,7,0,4.8,60.36,120.0,Sunday,9,0,731.48,Xpressbees,0
+28.0,Mumbai,Fashion & Apparel,2344.88,Wallet,400696,0,0,4.2,0.0,94.3,Tuesday,1,1,1198.88,Delhivery,0
+29.0,Varanasi,Beauty & Personal Care,1783.84,UPI,221387,7,0,4.5,0.0,1128.9,Tuesday,3,0,1783.84,Ecom Express,0
+35.0,Bengaluru,Electronics,10786.25,COD,560314,1,1,2.8,98.08,209.9,Wednesday,7,0,10688.17,Xpressbees,1
+22.0,Udaipur,Fashion & Apparel,1185.96,Debit Card,313639,13,9,3.1,62.85,1011.6,Sunday,8,0,1176.52,Xpressbees,0
+33.0,Chandigarh,Accessories & Jewelry,753.77,UPI,160177,6,1,4.2,78.88,732.0,Monday,4,0,684.35,Shadowfax,0
+33.0,Ahmedabad,Electronics,8486.51,Net Banking,380936,0,0,3.5,0.0,354.0,Friday,9,1,4524.73,DTDC,0
+39.0,Ranchi,Footwear,3570.05,COD,834780,0,0,5.0,118.63,797.5,Thursday,5,1,1725.71,Shadowfax,0
+27.0,Pune,Fashion & Apparel,990.73,UPI,411816,0,0,3.9,43.04,22.9,Sunday,4,1,990.73,Delhivery,0
+18.0,Siliguri,Beauty & Personal Care,4279.87,UPI,734340,0,0,3.8,0.0,1300.6,Thursday,5,1,2274.95,Ecom Express,0
+27.0,Mumbai,Footwear,1754.07,UPI,400210,0,0,3.2,0.0,309.9,Saturday,2,1,908.54,BlueDart,0
+31.0,Surat,Electronics,14531.92,COD,395562,8,0,3.8,118.95,1122.0,Saturday,12,0,14412.97,Delhivery,0
+35.0,Delhi,Home & Kitchen,1114.78,Net Banking,110789,7,3,2.9,54.34,227.9,Thursday,11,0,1090.13,DTDC,0
+35.0,Chennai,Beauty & Personal Care,778.59,COD,600339,0,0,3.2,86.55,15.0,Saturday,11,1,692.04,Delhivery,0
+31.0,Patna,Beauty & Personal Care,577.18,Credit Card,800656,11,0,4.5,62.96,638.2,Tuesday,2,0,533.79,BlueDart,0
+28.0,Chennai,Health & Wellness,451.12,Credit Card,600791,11,4,3.6,67.8,348.4,Sunday,6,0,412.46,Shadowfax,1
+35.0,Siliguri,Electronics,4294.0,COD,734402,0,0,3.8,129.32,1178.2,Tuesday,11,1,4164.68,Shadowfax,1
+29.0,Chandigarh,Beauty & Personal Care,1179.94,COD,160058,0,0,4.1,111.25,529.8,Friday,1,1,1068.69,BlueDart,1
+18.0,Varanasi,Home & Kitchen,1859.56,Credit Card,221848,0,0,5.0,0.0,1432.2,Thursday,9,1,1859.56,Shadowfax,1
+21.0,Mumbai,Beauty & Personal Care,351.37,COD,400634,6,3,3.0,102.37,20.2,Sunday,5,0,249.0,Delhivery,0
+43.0,Kochi,Footwear,10156.83,COD,682522,4,0,,109.32,694.0,Tuesday,4,0,3349.17,Ecom Express,1
+18.0,Mumbai,Electronics,3572.27,COD,400103,0,0,4.5,109.79,258.1,Saturday,11,1,3462.48,Delhivery,0
+36.0,Ranchi,Accessories & Jewelry,634.36,UPI,834537,1,1,3.3,86.63,1399.1,Thursday,10,0,551.37,DTDC,1
+35.0,Ranchi,Footwear,3965.52,COD,834540,0,0,4.6,122.86,1062.4,Thursday,12,1,3842.66,Delhivery,1
+36.0,Surat,Beauty & Personal Care,310.53,Credit Card,395927,0,0,4.1,70.46,902.9,Friday,8,1,249.0,Delhivery,0
+27.0,Ahmedabad,Beauty & Personal Care,2254.8,UPI,380319,0,0,4.1,0.0,85.2,Sunday,1,1,786.54,Xpressbees,0
+30.0,Bengaluru,Fashion & Apparel,1442.31,COD,,0,0,,98.89,354.0,Saturday,9,1,1343.42,Xpressbees,0
+34.0,Bengaluru,Fashion & Apparel,730.14,Credit Card,560373,6,0,4.6,46.15,131.6,Monday,2,0,704.08,BlueDart,0
+46.0,Nagpur,Health & Wellness,1068.22,UPI,440665,4,1,3.7,61.84,460.0,Sunday,11,0,1028.44,,0
+20.0,Chandigarh,Health & Wellness,778.7,COD,160856,5,1,3.7,,655.4,Tuesday,6,0,662.79,Ecom Express,0
+34.0,Kochi,Beauty & Personal Care,731.13,UPI,682922,1,0,4.9,65.96,1111.2,Wednesday,4,0,690.64,Delhivery,0
+32.0,Surat,Health & Wellness,2365.09,COD,395560,2,0,4.5,102.42,369.9,Thursday,3,0,2262.67,BlueDart,0
+29.0,Hyderabad,Fashion & Apparel,2202.07,Net Banking,,0,0,4.1,0.0,418.0,Wednesday,7,1,2202.07,BlueDart,0
+48.0,Jaipur,Accessories & Jewelry,1205.87,Net Banking,302710,0,0,3.7,0.0,120.0,Monday,9,1,1205.87,Delhivery,0
+52.0,Patna,Beauty & Personal Care,892.27,Debit Card,800698,0,0,4.4,77.91,822.6,Sunday,2,1,862.57,Shadowfax,1
+18.0,Bengaluru,Footwear,695.36,UPI,560783,5,0,5.0,64.29,453.8,Tuesday,11,0,650.17,Ecom Express,0
+31.0,Mumbai,Health & Wellness,608.96,Net Banking,400992,0,0,5.0,58.35,263.7,Monday,10,1,588.08,Delhivery,0
+28.0,Varanasi,Fashion & Apparel,865.13,UPI,221074,0,0,4.7,67.64,1218.3,Tuesday,2,1,853.58,Xpressbees,0
+35.0,Jaipur,Beauty & Personal Care,471.56,UPI,302513,5,2,3.6,70.41,821.2,Monday,10,0,431.3,BlueDart,0
+18.0,Jaipur,Electronics,5826.76,UPI,302434,2,0,3.4,0.0,582.2,Friday,11,0,2100.86,Xpressbees,1
+18.0,Bengaluru,Fashion & Apparel,1423.4,UPI,560491,2,1,3.1,0.0,351.6,Wednesday,1,0,1423.4,BlueDart,0
+43.0,Surat,Beauty & Personal Care,572.06,UPI,395372,0,0,4.8,53.95,529.9,Friday,2,1,548.33,BlueDart,0
+25.0,Kolkata,Footwear,1260.71,COD,700085,10,6,2.9,92.33,208.4,Tuesday,11,0,1168.38,Delhivery,1
+39.0,Hyderabad,Beauty & Personal Care,1961.22,UPI,500742,0,0,4.2,0.0,176.2,Friday,3,1,990.58,Shadowfax,0
+28.0,Lucknow,Accessories & Jewelry,1326.86,COD,226008,0,0,4.0,109.71,624.8,Sunday,4,1,1217.15,DTDC,0
+18.0,Jodhpur,Health & Wellness,4747.45,COD,342458,11,5,3.2,122.19,855.7,Sunday,11,0,2312.63,DTDC,1
+28.0,Jodhpur,Home & Kitchen,871.14,UPI,342210,2,1,2.5,96.02,1413.2,Thursday,10,0,785.82,Delhivery,1
+40.0,Guwahati,Fashion & Apparel,1187.8,COD,781918,5,1,4.2,131.37,967.2,Wednesday,5,0,1056.43,Shadowfax,1
+32.0,Mumbai,Electronics,1729.95,Debit Card,400815,1,0,4.0,0.0,462.7,Sunday,7,0,1729.95,Xpressbees,0
+36.0,Hyderabad,Beauty & Personal Care,1373.61,COD,500528,9,2,4.4,88.77,101.1,Friday,5,0,642.42,Xpressbees,1
+21.0,Mumbai,Fashion & Apparel,2872.28,COD,400976,4,0,3.8,94.63,15.0,Friday,5,0,2777.65,Xpressbees,0
+27.0,Nagpur,Fashion & Apparel,1551.72,COD,440967,0,0,3.6,109.92,351.6,Sunday,11,1,1441.8,Shadowfax,1
+33.0,Ahmedabad,Health & Wellness,842.15,UPI,380611,7,3,2.8,58.85,182.3,Monday,9,0,810.71,BlueDart,0
+29.0,Jodhpur,Footwear,839.07,UPI,342082,9,3,5.0,91.99,1215.3,Saturday,3,0,811.61,Ecom Express,0
+,Ranchi,Accessories & Jewelry,696.85,COD,834642,6,1,,152.3,1450.0,Friday,9,0,544.55,Shadowfax,0
+26.0,Patna,Home & Kitchen,1197.35,COD,800195,0,0,,152.21,1766.6,Sunday,3,1,1045.14,Delhivery,0
+41.0,Hyderabad,Fashion & Apparel,1896.75,COD,500105,11,4,4.1,85.63,233.8,Sunday,1,0,1811.12,DTDC,0
+30.0,Guwahati,Electronics,10939.33,Net Banking,781431,9,6,2.4,0.0,900.0,Wednesday,7,0,10939.33,Ecom Express,1
+27.0,Mumbai,Fashion & Apparel,1703.66,COD,400164,1,0,4.6,121.08,323.7,Sunday,1,0,791.29,Ecom Express,1
+37.0,Delhi,Fashion & Apparel,7552.39,UPI,110896,12,3,3.1,0.0,15.0,Saturday,10,0,2579.52,DTDC,0
+,Jaipur,Electronics,8738.55,Debit Card,302174,0,0,3.8,0.0,1287.9,Monday,4,1,3102.78,Delhivery,0
+36.0,Indore,Accessories & Jewelry,741.24,UPI,452993,3,0,4.8,80.75,872.7,Thursday,11,0,665.11,Xpressbees,0
+41.0,Pune,Electronics,8021.36,UPI,411777,0,0,4.5,0.0,310.0,Friday,5,1,8021.36,Ecom Express,0
+34.0,Kochi,Electronics,3685.97,COD,682053,10,0,,131.63,955.8,Monday,8,0,3554.34,BlueDart,0
+30.0,Hyderabad,Home & Kitchen,643.86,COD,500008,1,0,4.9,91.12,234.7,Friday,12,0,552.74,Delhivery,0
+38.0,Kolkata,Fashion & Apparel,1022.44,COD,700457,0,0,4.3,123.97,417.2,Thursday,1,1,898.47,Xpressbees,0
+28.0,Mumbai,Beauty & Personal Care,1940.31,Debit Card,400047,0,0,4.5,0.0,188.2,Wednesday,6,1,1029.21,Ecom Express,0
+40.0,Kolkata,Footwear,1998.08,UPI,700649,3,1,2.6,0.0,264.4,Wednesday,4,0,1998.08,BlueDart,0
+44.0,Jodhpur,Fashion & Apparel,1201.19,UPI,342677,0,0,3.5,0.0,1143.9,Friday,12,1,1201.19,BlueDart,0
+41.0,Indore,Electronics,5150.28,Net Banking,452903,0,0,4.0,0.0,876.3,Tuesday,8,1,2669.36,Xpressbees,0
+29.0,Mumbai,Accessories & Jewelry,2738.85,UPI,400509,6,1,4.2,0.0,327.4,Monday,10,0,2738.85,Shadowfax,0
+34.0,Bengaluru,Footwear,3456.4,UPI,560926,2,0,4.4,0.0,269.2,Monday,8,0,1203.53,Delhivery,0
+31.0,Bengaluru,Electronics,12716.03,COD,560455,0,0,4.0,99.89,79.4,Tuesday,8,1,12616.14,Ecom Express,0
+23.0,Indore,Beauty & Personal Care,2731.63,UPI,452150,0,0,4.4,0.0,757.1,Tuesday,8,1,924.68,Ecom Express,0
+30.0,Surat,Home & Kitchen,1228.46,UPI,395130,0,0,3.9,0.0,412.8,Thursday,11,1,1228.46,Ecom Express,0
+45.0,Mumbai,Footwear,2583.35,COD,400039,4,1,4.2,97.6,171.0,Saturday,10,0,2485.75,Ecom Express,1
+41.0,Ahmedabad,Fashion & Apparel,722.08,UPI,380910,5,3,3.2,45.34,15.0,Saturday,8,0,703.98,Delhivery,0
+,Chandigarh,Health & Wellness,596.05,Wallet,160665,0,0,4.9,52.09,214.5,Wednesday,12,1,578.35,Ecom Express,0
+31.0,Mumbai,Footwear,2553.82,UPI,400746,0,0,3.0,0.0,182.8,Monday,9,1,2553.82,Delhivery,0
+24.0,Jodhpur,Fashion & Apparel,1033.71,UPI,342187,1,0,4.7,78.04,1137.3,Saturday,7,0,1014.36,BlueDart,0
+33.0,Bengaluru,Beauty & Personal Care,1896.66,COD,560186,4,0,4.5,103.95,111.9,Saturday,12,0,1792.71,DTDC,0
+29.0,Delhi,Beauty & Personal Care,542.79,UPI,110112,0,0,4.4,41.82,188.8,Saturday,12,1,501.13,Delhivery,0
+23.0,Bengaluru,Electronics,2917.71,COD,560727,5,0,4.5,111.38,180.8,Saturday,8,0,2806.33,Xpressbees,1
+35.0,Mumbai,Fashion & Apparel,1420.49,Credit Card,400059,7,0,4.0,0.0,225.3,Tuesday,8,0,1420.49,BlueDart,0
+48.0,Hyderabad,Fashion & Apparel,1476.87,UPI,500133,0,0,4.2,0.0,307.5,Thursday,12,1,1476.87,DTDC,0
+24.0,Lucknow,Footwear,1550.82,UPI,226932,0,0,4.1,0.0,576.6,Monday,10,1,1550.82,Ecom Express,0
+28.0,Mumbai,Fashion & Apparel,1428.63,COD,400343,3,0,5.0,91.62,108.0,Sunday,6,0,1337.01,BlueDart,1
+47.0,Mumbai,Home & Kitchen,616.11,Net Banking,400698,17,5,3.7,68.9,528.2,Tuesday,3,0,550.89,Delhivery,0
+31.0,Delhi,Fashion & Apparel,892.59,UPI,110575,0,0,3.7,55.07,266.2,Monday,8,1,845.4,Shadowfax,0
+34.0,Indore,Fashion & Apparel,1332.82,UPI,452532,0,0,3.8,0.0,1180.1,Wednesday,10,1,1332.82,Delhivery,1
+25.0,Bengaluru,Home & Kitchen,9797.86,Credit Card,560591,0,0,4.6,0.0,307.9,Friday,11,1,3533.99,Delhivery,0
+45.0,Pune,Home & Kitchen,1562.64,COD,411314,3,0,5.0,112.31,120.4,Thursday,1,0,1450.33,BlueDart,1
+40.0,Pune,Fashion & Apparel,1055.44,Wallet,411177,0,0,,42.17,15.0,Tuesday,1,1,1050.33,BlueDart,0
+25.0,Bengaluru,Beauty & Personal Care,1894.19,COD,560201,0,0,4.7,85.85,297.2,Saturday,8,1,1808.34,Shadowfax,0
+31.0,Ahmedabad,Beauty & Personal Care,725.21,COD,380660,6,1,3.9,100.18,260.3,Sunday,2,0,625.03,Xpressbees,0
+32.0,Chandigarh,Electronics,1863.88,UPI,160180,2,1,2.7,0.0,725.3,Wednesday,9,0,1863.88,Delhivery,0
+38.0,Chennai,Fashion & Apparel,1603.07,UPI,600313,5,0,5.0,0.0,209.6,Saturday,12,0,1603.07,BlueDart,0
+40.0,Udaipur,Footwear,2042.54,COD,313519,16,4,3.9,139.68,1049.7,Tuesday,7,0,1902.86,Shadowfax,1
+26.0,Jodhpur,Fashion & Apparel,1490.04,Net Banking,342381,0,0,4.2,0.0,1067.6,Thursday,3,1,1490.04,Delhivery,0
+30.0,Jodhpur,Electronics,972.54,UPI,342763,3,0,4.7,70.49,1325.0,Saturday,10,0,932.52,Ecom Express,0
+32.0,Hyderabad,Fashion & Apparel,1077.77,COD,500969,0,0,3.9,108.8,15.0,Friday,7,1,968.97,,1
+26.0,Indore,Home & Kitchen,1400.24,UPI,452034,0,0,4.0,0.0,587.6,Saturday,5,1,1400.24,DTDC,0
+37.0,Hyderabad,Fashion & Apparel,1285.44,COD,500368,0,0,3.7,86.91,15.0,Tuesday,12,1,1198.53,Delhivery,0
+18.0,Bengaluru,Accessories & Jewelry,1520.93,COD,560702,1,0,4.0,102.77,146.1,Thursday,4,0,1418.16,Shadowfax,1
+44.0,Kochi,Beauty & Personal Care,1007.53,UPI,682683,0,0,4.1,64.1,451.5,Tuesday,9,1,492.9,Ecom Express,0
+30.0,Bengaluru,Beauty & Personal Care,1262.06,COD,560743,11,2,4.2,113.05,265.7,Friday,9,0,1149.01,Delhivery,0
+40.0,Bengaluru,Home & Kitchen,4596.68,UPI,560474,0,0,4.1,0.0,15.0,Wednesday,11,1,2398.69,Delhivery,0
+46.0,Mumbai,Health & Wellness,841.49,Credit Card,400810,0,0,3.7,47.21,15.0,Tuesday,7,1,841.49,Ecom Express,0
+40.0,Kolkata,Beauty & Personal Care,1181.48,UPI,700717,10,5,3.4,0.0,61.5,Friday,9,0,405.3,Shadowfax,0
+34.0,Mumbai,Health & Wellness,1085.86,COD,400787,5,1,4.0,96.59,129.7,Sunday,2,0,989.27,Ecom Express,1
+18.0,Hyderabad,Fashion & Apparel,1549.06,UPI,500294,9,0,4.3,0.0,305.7,Thursday,11,0,1549.06,Shadowfax,0
+46.0,Ahmedabad,Accessories & Jewelry,2306.82,COD,380063,9,5,3.4,99.17,163.3,Monday,7,0,2207.65,Xpressbees,0
+26.0,Lucknow,Beauty & Personal Care,500.58,UPI,226506,12,2,4.2,49.07,679.4,Wednesday,1,0,472.7,Delhivery,0
+18.0,Delhi,Beauty & Personal Care,526.43,UPI,110162,0,0,4.2,57.71,200.7,Thursday,3,1,470.73,Shadowfax,0
+18.0,Kochi,Electronics,5936.14,Credit Card,682054,1,1,1.9,0.0,818.3,Sunday,3,0,5936.14,Ecom Express,1
+32.0,Bengaluru,Footwear,1552.15,COD,560983,0,0,5.0,86.44,65.6,Saturday,9,1,1465.71,Delhivery,0
+40.0,Patna,Fashion & Apparel,1225.08,Wallet,800986,9,6,3.5,0.0,1190.5,Sunday,2,0,1225.08,Xpressbees,1
+,Bengaluru,Fashion & Apparel,815.61,UPI,560454,2,0,4.1,43.89,138.2,Tuesday,2,0,811.03,Xpressbees,1
+24.0,Surat,Fashion & Apparel,711.75,Credit Card,395155,0,0,3.3,45.6,680.9,Monday,10,1,711.54,Xpressbees,1
+18.0,Pune,Home & Kitchen,2083.75,COD,411350,1,0,5.0,92.35,255.1,Wednesday,8,0,1991.4,Ecom Express,0
+35.0,Kochi,Footwear,1321.71,Net Banking,682119,3,0,4.0,0.0,541.8,Thursday,11,0,1321.71,Ecom Express,0
+35.0,Ahmedabad,Electronics,2277.55,COD,380764,0,0,4.5,89.55,292.6,Saturday,10,1,2188.0,DTDC,1
+37.0,Kochi,Electronics,5079.21,COD,682553,0,0,4.2,118.85,441.9,Monday,9,1,4960.36,BlueDart,0
+33.0,Kolkata,Fashion & Apparel,3422.57,COD,700930,2,0,4.8,113.99,67.8,Tuesday,4,0,1102.86,BlueDart,0
+30.0,Mumbai,Fashion & Apparel,1274.24,UPI,400712,0,0,4.2,0.0,256.9,Saturday,10,1,1274.24,Xpressbees,0
+38.0,Delhi,Electronics,4292.51,UPI,110655,2,0,4.6,0.0,300.7,Friday,3,0,4292.51,Ecom Express,0
+48.0,Ahmedabad,Home & Kitchen,1285.2,COD,380490,3,0,3.7,98.09,134.2,Friday,6,0,1187.11,Delhivery,0
+29.0,Mumbai,Accessories & Jewelry,765.64,UPI,400478,1,0,4.6,43.54,15.0,Tuesday,4,0,765.64,Shadowfax,0
+33.0,Mumbai,Beauty & Personal Care,1132.78,COD,400327,0,0,3.5,108.22,214.4,Sunday,11,1,1024.56,Xpressbees,1
+25.0,Patna,Beauty & Personal Care,4348.39,Net Banking,800217,3,0,4.2,0.0,821.5,Friday,10,0,1567.02,Xpressbees,0
+33.0,Guwahati,Fashion & Apparel,1702.16,COD,781489,4,0,3.6,142.97,1096.0,Sunday,11,0,1559.19,Delhivery,0
+24.0,Hyderabad,Health & Wellness,1403.92,COD,500315,0,0,3.5,102.88,22.9,Friday,3,1,1301.04,Xpressbees,0
+31.0,Chennai,Fashion & Apparel,1588.5,COD,600618,0,0,4.6,96.76,229.0,Friday,1,1,1491.74,Ecom Express,1
+34.0,Nagpur,Home & Kitchen,2170.44,COD,440014,5,1,3.4,109.91,411.2,Wednesday,1,0,2060.53,Xpressbees,0
+19.0,Jaipur,Beauty & Personal Care,1721.28,COD,302387,2,0,4.6,120.0,1375.8,Friday,4,0,1601.28,DTDC,0
+36.0,Delhi,Accessories & Jewelry,832.94,COD,110787,0,0,3.5,108.7,324.3,Friday,9,1,724.24,Shadowfax,1
+26.0,Chandigarh,Home & Kitchen,2164.3,COD,,17,1,4.3,110.64,525.8,Monday,12,0,2053.66,Delhivery,0
+18.0,Pune,Footwear,4042.7,Credit Card,411127,5,0,3.9,0.0,98.7,Saturday,6,0,4042.7,BlueDart,0
+26.0,Indore,Fashion & Apparel,1639.57,Debit Card,452153,14,3,3.2,0.0,565.2,Monday,8,0,1639.57,Shadowfax,0
+37.0,Hyderabad,Fashion & Apparel,1456.56,COD,500856,3,0,4.0,95.76,15.0,Saturday,10,0,1360.8,BlueDart,0
+47.0,Patna,Fashion & Apparel,1654.88,COD,800463,0,0,3.9,143.21,1676.1,Thursday,1,1,1511.67,BlueDart,0
+28.0,Hyderabad,Fashion & Apparel,706.72,Debit Card,500897,0,0,4.2,48.74,117.0,Monday,11,1,667.49,BlueDart,0
+29.0,Varanasi,Health & Wellness,748.4,COD,221419,7,0,4.9,127.49,1150.8,Monday,8,0,620.91,Xpressbees,1
+18.0,Chennai,Home & Kitchen,4206.4,UPI,600773,2,0,4.3,0.0,142.3,Wednesday,2,0,4206.4,BlueDart,0
+25.0,Ranchi,Home & Kitchen,2115.92,COD,834216,1,0,3.8,151.41,1333.2,Wednesday,10,0,1964.51,Delhivery,0
+18.0,Ahmedabad,Beauty & Personal Care,795.16,COD,380472,2,0,5.0,91.66,126.2,Saturday,3,0,351.75,BlueDart,0
+31.0,Varanasi,Fashion & Apparel,2433.57,UPI,221571,3,1,2.6,0.0,883.1,Friday,4,0,845.08,Ecom Express,1
+25.0,Delhi,Health & Wellness,910.92,UPI,110130,6,0,5.0,51.3,121.3,Tuesday,6,0,869.62,BlueDart,0
+38.0,Patna,Fashion & Apparel,1644.22,COD,800796,0,0,3.5,167.47,1584.8,Friday,11,1,492.25,Shadowfax,1
+18.0,Mumbai,Accessories & Jewelry,1801.15,COD,400037,0,0,4.1,113.71,171.5,Tuesday,1,1,843.72,BlueDart,0
+18.0,Chandigarh,Fashion & Apparel,1706.54,Credit Card,160612,1,1,2.3,0.0,679.6,Saturday,4,0,1706.54,Xpressbees,1
+34.0,Hyderabad,Fashion & Apparel,1472.31,COD,500060,6,0,3.4,103.54,127.8,Friday,9,0,1368.77,Xpressbees,0
+32.0,Delhi,Electronics,5612.11,UPI,110079,0,0,3.8,0.0,31.9,Saturday,8,1,5612.11,BlueDart,0
+34.0,Mumbai,Health & Wellness,1111.01,UPI,400581,3,0,4.7,78.0,501.7,Tuesday,6,0,1055.16,BlueDart,0
+20.0,Indore,Electronics,1366.09,COD,452417,3,2,3.3,118.47,476.1,Tuesday,11,0,1247.62,BlueDart,1
+18.0,Ahmedabad,Fashion & Apparel,4097.42,COD,380861,0,0,3.8,77.84,137.1,Friday,3,1,1339.86,Delhivery,0
+44.0,Udaipur,Home & Kitchen,3395.69,COD,313783,8,3,4.0,145.01,1268.3,Thursday,7,0,3250.68,Ecom Express,1
+28.0,Delhi,Fashion & Apparel,1166.05,COD,110890,8,0,5.0,84.65,66.2,Saturday,1,0,1081.4,Delhivery,0
+27.0,Pune,Fashion & Apparel,1449.82,COD,411121,3,1,3.2,119.96,86.4,Wednesday,4,0,1329.86,Delhivery,1
+44.0,Ahmedabad,Fashion & Apparel,1861.13,COD,380462,8,2,4.8,108.71,281.7,Tuesday,4,0,1752.42,BlueDart,0
+29.0,Udaipur,Footwear,739.71,Credit Card,313603,9,0,3.5,91.26,944.5,Tuesday,9,0,670.8,Delhivery,0
+22.0,Indore,Fashion & Apparel,1502.04,UPI,452295,4,1,4.2,0.0,810.4,Sunday,10,0,1502.04,BlueDart,0
+26.0,Lucknow,Electronics,4921.77,UPI,226471,8,3,3.0,0.0,938.0,Friday,11,0,4921.77,BlueDart,1
+20.0,Siliguri,Beauty & Personal Care,373.43,Credit Card,734834,7,3,5.0,76.32,1099.1,Wednesday,8,0,297.82,BlueDart,0
+18.0,Kochi,Home & Kitchen,725.21,COD,682176,1,0,4.4,99.44,345.7,Thursday,11,0,625.77,Shadowfax,1
+40.0,Ahmedabad,Home & Kitchen,1607.68,Credit Card,380669,10,7,3.2,0.0,217.1,Monday,4,0,1607.68,Xpressbees,0
+35.0,Patna,Beauty & Personal Care,842.02,COD,800141,0,0,3.5,151.23,1811.3,Tuesday,10,1,690.79,Ecom Express,1
+29.0,Nagpur,Fashion & Apparel,848.24,Debit Card,440395,19,3,4.2,76.63,966.4,Wednesday,5,0,775.04,Shadowfax,0
+47.0,Delhi,Beauty & Personal Care,2289.47,UPI,110945,3,0,4.9,0.0,134.9,Thursday,6,0,828.51,Xpressbees,0
+28.0,Mumbai,Footwear,675.8,UPI,400004,0,0,4.9,56.01,131.8,Thursday,10,1,632.15,Delhivery,0
+31.0,Lucknow,Electronics,2618.72,Credit Card,226139,2,0,4.1,0.0,970.2,Tuesday,2,0,2618.72,BlueDart,0
+30.0,Delhi,Home & Kitchen,3608.12,UPI,110190,7,5,3.1,0.0,,Saturday,11,0,3608.12,BlueDart,0
+26.0,Ranchi,Fashion & Apparel,1093.26,UPI,834855,1,0,4.1,68.92,997.3,Tuesday,10,0,1065.78,Shadowfax,0
+35.0,Delhi,Beauty & Personal Care,812.78,COD,110762,4,1,3.5,96.73,377.8,Thursday,2,0,716.05,Xpressbees,0
+36.0,Hyderabad,Electronics,2773.96,COD,500082,0,0,4.6,98.59,175.7,Thursday,11,1,2675.37,Ecom Express,0
+29.0,Delhi,Home & Kitchen,1386.69,Net Banking,110842,3,0,4.1,0.0,125.6,Saturday,2,0,1386.69,Ecom Express,0
+29.0,Ranchi,Fashion & Apparel,1164.48,COD,834886,4,0,4.8,141.89,1745.1,Sunday,1,0,1022.59,Ecom Express,1
+18.0,Guwahati,Electronics,1269.3,UPI,781761,0,0,3.8,0.0,1529.1,Sunday,1,1,1269.3,Delhivery,0
+18.0,Bengaluru,Home & Kitchen,1081.18,COD,560392,5,0,4.1,98.93,114.4,Wednesday,6,0,982.25,BlueDart,0
+34.0,Udaipur,Fashion & Apparel,1689.74,Credit Card,313604,11,6,3.0,0.0,729.1,Friday,10,0,1689.74,Delhivery,0
+34.0,Delhi,Beauty & Personal Care,926.95,Debit Card,110845,4,0,3.9,51.44,159.0,Sunday,3,0,926.79,BlueDart,0
+20.0,Chennai,Home & Kitchen,1117.4,Debit Card,600873,0,0,4.0,54.42,83.9,Tuesday,10,1,1090.88,Shadowfax,0
+18.0,Surat,Fashion & Apparel,2134.79,UPI,395560,0,0,5.0,0.0,548.2,Wednesday,3,1,2134.79,BlueDart,0
+24.0,Mumbai,Beauty & Personal Care,845.53,COD,400324,6,2,4.1,98.53,85.0,Tuesday,9,0,249.0,Xpressbees,0
+35.0,Mumbai,Fashion & Apparel,1122.42,Wallet,400340,1,0,4.7,46.12,28.4,Thursday,5,0,1122.42,Shadowfax,0
+34.0,Hyderabad,Electronics,11837.04,UPI,500724,5,2,3.8,0.0,304.8,Sunday,3,0,6294.3,Delhivery,0
+39.0,Surat,Home & Kitchen,1628.56,UPI,395511,4,0,4.3,0.0,768.5,Wednesday,9,0,1628.56,Delhivery,0
+23.0,Mumbai,Home & Kitchen,4083.31,UPI,400857,6,3,4.4,0.0,219.4,Tuesday,5,0,4083.31,Shadowfax,0
+24.0,Chandigarh,Health & Wellness,1956.75,Credit Card,160465,0,0,4.1,0.0,747.4,Monday,11,1,1035.59,BlueDart,0
+19.0,Chandigarh,Footwear,1219.45,COD,160845,10,0,4.1,118.07,438.5,Wednesday,3,0,1101.38,Shadowfax,0
+18.0,Lucknow,Home & Kitchen,1093.94,Credit Card,226213,0,0,3.3,66.61,614.2,Saturday,5,1,1042.92,Shadowfax,1
+37.0,Hyderabad,Electronics,3129.99,COD,500343,4,1,4.0,89.77,128.5,Sunday,9,0,1520.11,Ecom Express,0
+18.0,Patna,Footwear,5167.45,COD,800252,0,0,4.3,137.21,1507.9,Friday,6,1,5030.24,Delhivery,1
+27.0,Patna,Fashion & Apparel,2536.94,COD,800619,4,0,4.4,151.17,1698.7,Monday,3,0,2385.77,Delhivery,1
+35.0,Mumbai,Beauty & Personal Care,771.19,COD,400832,2,0,4.2,97.44,357.7,Thursday,11,0,673.75,Xpressbees,0
+24.0,Delhi,Home & Kitchen,2077.68,UPI,110895,7,1,3.3,0.0,185.0,Wednesday,12,0,2077.68,DTDC,0
+34.0,Hyderabad,Accessories & Jewelry,720.07,COD,500756,0,0,3.9,106.58,122.8,Wednesday,10,1,613.49,Delhivery,0
+22.0,Delhi,Fashion & Apparel,562.1,COD,110660,2,1,3.6,110.89,421.0,Tuesday,3,0,451.21,Ecom Express,1
+29.0,Pune,Fashion & Apparel,620.71,COD,411502,6,2,4.5,85.34,15.0,Monday,11,0,535.37,Xpressbees,1
+24.0,Jaipur,Footwear,3479.99,COD,302150,1,0,3.6,117.49,845.8,Thursday,4,0,1681.25,Delhivery,0
+36.0,Mumbai,Fashion & Apparel,1841.27,Credit Card,400007,0,0,3.2,0.0,326.3,Monday,10,1,1841.27,BlueDart,0
+33.0,Lucknow,Fashion & Apparel,751.9,UPI,226946,0,0,4.5,70.33,662.8,Wednesday,9,1,706.69,Delhivery,0
+32.0,Kolkata,Health & Wellness,1155.16,COD,700401,0,0,3.6,110.22,15.0,Saturday,8,1,1044.94,Ecom Express,0
+31.0,Chennai,Home & Kitchen,750.32,COD,600692,0,0,4.1,125.16,418.2,Thursday,4,1,625.16,Xpressbees,1
+23.0,Jaipur,Fashion & Apparel,1843.59,Wallet,302691,0,0,4.0,0.0,833.8,Monday,11,1,1843.59,Xpressbees,0
+33.0,Chennai,Health & Wellness,730.47,COD,600855,15,7,3.5,113.75,268.6,Wednesday,1,0,616.72,BlueDart,0
+21.0,Patna,Home & Kitchen,801.49,COD,800498,3,0,4.2,165.28,1798.1,Saturday,10,0,636.21,Xpressbees,0
+20.0,Bengaluru,Fashion & Apparel,640.48,Wallet,560347,0,0,3.9,59.16,,Thursday,2,1,610.08,Shadowfax,1
+,Mumbai,Accessories & Jewelry,1545.87,UPI,400773,0,0,3.4,0.0,206.8,Wednesday,12,1,784.7,Ecom Express,0
+18.0,Mumbai,Electronics,1346.65,COD,400012,4,0,4.0,78.45,79.4,Thursday,1,0,1268.2,Delhivery,0
+30.0,Jaipur,Fashion & Apparel,2236.31,Credit Card,302975,10,2,3.9,0.0,707.7,Sunday,1,0,1129.65,Delhivery,0
+24.0,Mumbai,Electronics,3880.4,COD,400193,0,0,4.1,105.88,83.9,Sunday,3,1,1887.26,Xpressbees,0
+27.0,Ranchi,Footwear,1669.96,COD,834489,7,0,3.6,141.29,1264.6,Saturday,11,0,1528.67,Xpressbees,1
+18.0,Hyderabad,Home & Kitchen,3587.9,UPI,500389,9,3,4.1,0.0,430.6,Monday,11,0,1279.68,Ecom Express,1
+34.0,Ahmedabad,Fashion & Apparel,2747.11,Debit Card,380539,3,0,3.9,0.0,94.4,Thursday,4,0,2747.11,Shadowfax,0
+31.0,Jaipur,Health & Wellness,679.07,Wallet,302704,0,0,4.1,64.99,465.9,Wednesday,9,1,627.58,Delhivery,0
+27.0,Bengaluru,Fashion & Apparel,2755.64,COD,560349,2,0,5.0,100.16,265.0,Saturday,7,0,2655.48,Delhivery,1
+38.0,Chandigarh,Fashion & Apparel,1250.56,Credit Card,160872,0,0,4.5,0.0,810.6,Tuesday,11,1,1250.56,Shadowfax,0
+31.0,Varanasi,Fashion & Apparel,3225.09,COD,221316,8,4,3.8,153.45,1297.3,Monday,1,0,1535.82,Xpressbees,1
+24.0,Chennai,Health & Wellness,3595.7,UPI,600976,0,0,4.0,0.0,386.7,Monday,3,1,1205.28,Delhivery,0
+34.0,Surat,Electronics,3992.69,COD,395469,4,0,4.0,149.7,915.4,Saturday,7,0,3842.99,Ecom Express,0
+29.0,Pune,Footwear,1291.28,Credit Card,411301,0,0,3.6,0.0,189.7,Friday,5,1,1291.28,Xpressbees,1
+18.0,Delhi,Health & Wellness,1144.74,COD,110174,3,0,,89.8,15.0,Wednesday,3,0,1054.94,DTDC,0
+49.0,Nagpur,Footwear,2257.04,Debit Card,440264,0,0,3.9,0.0,587.5,Thursday,4,1,2257.04,Xpressbees,0
+18.0,Varanasi,Fashion & Apparel,1818.38,COD,221773,2,0,4.0,106.56,1089.3,Friday,11,0,1711.82,Delhivery,0
+53.0,Delhi,Beauty & Personal Care,1657.91,COD,110255,6,2,4.0,111.13,15.0,Friday,11,0,773.39,Xpressbees,0
+20.0,Mumbai,Fashion & Apparel,1129.29,UPI,400970,0,0,4.4,48.31,185.7,Wednesday,6,1,1129.29,Xpressbees,0
+34.0,Bengaluru,Fashion & Apparel,2649.02,COD,560392,0,0,4.4,96.74,211.8,Tuesday,3,1,850.76,BlueDart,0
+23.0,Nagpur,Accessories & Jewelry,569.68,COD,440980,0,0,4.0,132.19,1024.5,Wednesday,12,1,437.49,Ecom Express,0
+33.0,Ahmedabad,Fashion & Apparel,771.62,UPI,380257,0,0,3.7,61.67,277.8,Saturday,1,1,733.32,Delhivery,0
+28.0,Varanasi,Fashion & Apparel,2643.43,UPI,221146,10,4,3.9,0.0,801.6,Thursday,3,0,2643.43,BlueDart,1
+34.0,Pune,Beauty & Personal Care,923.03,UPI,411471,12,2,3.7,65.48,195.0,Thursday,4,0,914.94,BlueDart,0
+21.0,Varanasi,Beauty & Personal Care,1101.25,Credit Card,221246,3,1,3.5,121.86,1790.8,Monday,7,0,1002.18,Delhivery,0
+34.0,Bengaluru,Home & Kitchen,1708.3,Wallet,560423,0,0,4.7,0.0,137.6,Friday,10,1,1708.3,Delhivery,0
+24.0,Udaipur,Fashion & Apparel,1392.65,Debit Card,313466,0,0,3.8,0.0,872.2,Sunday,1,1,1392.65,Delhivery,1
+30.0,Bengaluru,Electronics,7685.34,Wallet,560977,0,0,3.8,0.0,104.8,Friday,11,1,7685.34,Xpressbees,0
+34.0,Indore,Home & Kitchen,2656.98,COD,452577,3,0,4.3,106.01,432.4,Saturday,4,0,2550.97,,0
+39.0,Hyderabad,Fashion & Apparel,2035.39,UPI,500975,0,0,3.8,0.0,237.5,Sunday,2,1,2035.39,BlueDart,0
+33.0,Kochi,Electronics,20010.17,COD,682808,1,0,4.3,139.29,1154.5,Tuesday,12,0,9935.44,Shadowfax,0
+29.0,Guwahati,Home & Kitchen,5361.66,COD,781072,2,0,4.0,163.74,1545.6,Saturday,8,0,2598.96,DTDC,1
+32.0,Chandigarh,Fashion & Apparel,1821.74,Credit Card,160940,0,0,3.4,0.0,642.5,Sunday,7,1,976.22,Delhivery,0
+18.0,Lucknow,Health & Wellness,762.82,UPI,226578,9,0,4.5,65.12,867.9,Tuesday,10,0,706.86,BlueDart,0
+33.0,Surat,Accessories & Jewelry,1444.31,COD,395227,3,0,4.6,104.87,493.6,Monday,10,0,1339.44,Delhivery,0
+31.0,Udaipur,Fashion & Apparel,1113.03,UPI,313507,2,0,4.1,82.8,1111.8,Tuesday,4,0,1113.01,Delhivery,0
+18.0,Lucknow,Fashion & Apparel,858.61,UPI,226269,1,0,4.1,78.07,899.2,Sunday,5,0,399.0,BlueDart,0
+40.0,Bengaluru,Accessories & Jewelry,508.16,Debit Card,560319,0,0,4.4,52.03,121.5,Thursday,8,1,457.71,Ecom Express,0
+19.0,Chandigarh,Beauty & Personal Care,2805.59,UPI,160651,0,0,3.7,0.0,517.3,Monday,9,1,1505.85,Xpressbees,0
+26.0,Varanasi,Fashion & Apparel,5653.64,COD,221405,0,0,3.5,145.43,1429.8,Saturday,3,1,1836.07,Shadowfax,1
+25.0,Bengaluru,Fashion & Apparel,1545.07,COD,560428,6,0,4.6,102.97,240.8,Wednesday,10,0,1442.1,Ecom Express,0
+22.0,Nagpur,Fashion & Apparel,2345.32,COD,440890,7,1,4.3,104.66,587.2,Saturday,10,0,1120.33,Shadowfax,0
+39.0,Ahmedabad,Health & Wellness,1404.3,UPI,380600,0,0,4.7,0.0,240.3,Sunday,12,1,1404.3,BlueDart,0
+18.0,Ahmedabad,Fashion & Apparel,1194.92,Debit Card,380508,8,1,4.0,61.58,277.9,Saturday,11,0,1194.92,Delhivery,0
+28.0,Bengaluru,Beauty & Personal Care,775.88,Credit Card,560046,0,0,4.1,42.8,394.2,Saturday,2,1,767.5,Xpressbees,0
+29.0,Mumbai,Electronics,5041.75,Credit Card,400526,0,0,4.2,0.0,,Thursday,3,1,5041.75,Ecom Express,0
+29.0,Mumbai,Home & Kitchen,3141.26,COD,400354,0,0,3.8,93.73,15.0,Saturday,6,1,3047.53,Xpressbees,0
+18.0,Kochi,Health & Wellness,963.92,UPI,682456,2,1,3.6,73.61,692.2,Friday,9,0,955.94,Delhivery,0
+23.0,Hyderabad,Fashion & Apparel,2710.57,UPI,500045,0,0,4.3,0.0,416.1,Friday,12,1,1395.45,Delhivery,0
+40.0,Guwahati,Beauty & Personal Care,980.79,COD,781285,0,0,4.4,132.7,1013.2,Saturday,5,1,848.09,Xpressbees,1
+28.0,Hyderabad,Beauty & Personal Care,1279.89,Net Banking,500283,1,0,4.1,0.0,147.8,Thursday,2,0,1279.89,BlueDart,0
+28.0,Kochi,Footwear,1613.57,Wallet,682254,0,0,3.7,0.0,710.4,Tuesday,8,1,1613.57,Xpressbees,0
+37.0,Kochi,Fashion & Apparel,1606.76,COD,682625,4,2,3.0,117.36,642.8,Tuesday,8,0,1489.4,Delhivery,1
+47.0,Delhi,Health & Wellness,1154.92,COD,110202,1,0,4.2,108.18,351.7,Thursday,10,0,1046.74,Ecom Express,0
+21.0,Ranchi,Fashion & Apparel,1359.67,COD,834805,0,0,4.7,164.17,1840.2,Sunday,6,1,1195.5,Delhivery,1
+22.0,Udaipur,Home & Kitchen,1284.45,Credit Card,313984,3,1,4.2,0.0,1140.5,Sunday,4,0,1284.45,Ecom Express,0
+23.0,Hyderabad,Home & Kitchen,964.1,UPI,500729,2,1,4.0,55.32,173.1,Saturday,6,0,918.3,Ecom Express,1
+35.0,Patna,Health & Wellness,2924.98,COD,800221,0,0,4.0,109.88,740.6,Tuesday,9,1,1407.55,Delhivery,0
+30.0,Kolkata,Fashion & Apparel,2217.55,UPI,700743,7,0,4.9,0.0,335.3,Saturday,12,0,758.49,Shadowfax,0
+25.0,Bengaluru,Fashion & Apparel,3344.67,COD,560737,2,1,3.2,94.75,329.1,Friday,2,0,1624.96,Xpressbees,1
+21.0,Jodhpur,Fashion & Apparel,3073.4,COD,342075,0,0,4.2,137.0,1174.6,Sunday,3,1,978.8,BlueDart,1
+32.0,Mumbai,Beauty & Personal Care,695.55,COD,400684,1,1,3.3,114.65,233.1,Wednesday,10,0,580.9,Shadowfax,1
+42.0,Delhi,Health & Wellness,1384.68,Credit Card,110534,9,0,5.0,0.0,471.7,Tuesday,12,0,1384.68,BlueDart,1
+22.0,Delhi,Beauty & Personal Care,981.22,UPI,110948,5,4,3.7,40.14,192.7,Tuesday,2,0,975.52,Ecom Express,0
+28.0,Mumbai,Fashion & Apparel,1764.39,UPI,400037,2,1,3.6,0.0,288.4,Sunday,7,0,1764.39,BlueDart,1
+,Pune,Home & Kitchen,2284.34,UPI,411607,10,0,4.0,0.0,90.3,Thursday,2,0,2284.34,Delhivery,0
+42.0,Mumbai,Footwear,1417.93,Debit Card,400024,5,0,4.8,0.0,313.7,Saturday,9,0,1417.93,Delhivery,0
+28.0,Delhi,Fashion & Apparel,1738.42,COD,110190,0,0,4.8,130.64,525.0,Friday,8,1,803.89,Ecom Express,1
+34.0,Indore,Home & Kitchen,926.44,Debit Card,452802,0,0,4.5,66.76,441.6,Saturday,5,1,916.89,Shadowfax,0
+26.0,Kolkata,Fashion & Apparel,861.06,UPI,700358,9,0,4.6,26.14,15.0,Tuesday,3,0,849.84,,0
+47.0,Chandigarh,Fashion & Apparel,1912.58,Credit Card,160894,3,0,4.2,0.0,355.1,Tuesday,7,0,1912.58,Xpressbees,0
+37.0,Delhi,Health & Wellness,1342.37,UPI,110009,0,0,3.7,0.0,93.0,Tuesday,4,1,1342.37,Shadowfax,0
+20.0,Mumbai,Home & Kitchen,4183.22,Credit Card,400440,0,0,4.1,0.0,475.8,Tuesday,10,1,4183.22,BlueDart,0
+28.0,Udaipur,Fashion & Apparel,1106.42,COD,313695,0,0,4.7,142.77,1023.8,Thursday,12,1,963.65,BlueDart,0
+,Jodhpur,Home & Kitchen,2910.58,UPI,342100,0,0,4.1,0.0,893.7,Tuesday,6,1,2910.58,Delhivery,0
+29.0,Bengaluru,Footwear,1345.92,COD,560896,8,0,4.7,84.49,24.4,Tuesday,7,0,1261.43,Xpressbees,0
+26.0,Jodhpur,Home & Kitchen,2314.25,UPI,342279,1,0,4.6,0.0,878.9,Friday,9,0,2314.25,Ecom Express,0
+38.0,Patna,Health & Wellness,1197.72,COD,800668,8,3,3.7,138.85,1446.9,Saturday,2,0,1058.87,Ecom Express,0
+18.0,Delhi,Accessories & Jewelry,924.87,UPI,110880,0,0,3.7,60.27,393.3,Tuesday,4,1,903.6,Shadowfax,0
+44.0,Jaipur,Footwear,694.35,Debit Card,302921,0,0,4.0,68.87,499.1,Wednesday,5,1,637.72,BlueDart,0
+36.0,Udaipur,Beauty & Personal Care,2041.45,Wallet,313518,1,0,4.7,0.0,1314.0,Saturday,7,0,735.4,Ecom Express,0
+31.0,Mumbai,Electronics,8119.67,Credit Card,400856,0,0,4.4,0.0,15.0,Sunday,12,1,8119.67,Xpressbees,0
+18.0,Jaipur,Health & Wellness,2985.65,Net Banking,302240,2,2,3.3,0.0,539.4,Monday,1,0,2985.65,Shadowfax,1
+33.0,Guwahati,Footwear,1589.69,Credit Card,781667,2,0,3.8,0.0,1391.1,Friday,5,0,1589.69,Delhivery,1
+27.0,Ahmedabad,Electronics,4877.59,COD,380722,10,1,4.3,88.09,144.0,Tuesday,5,0,2394.75,Xpressbees,0
+18.0,Ranchi,Health & Wellness,586.8,Net Banking,834456,0,0,3.6,109.69,2056.1,Friday,12,1,477.4,Delhivery,0
+18.0,Surat,Electronics,10493.47,COD,395931,3,0,3.9,95.09,364.7,Tuesday,11,0,5199.19,BlueDart,1
+25.0,Indore,Home & Kitchen,910.55,UPI,452784,2,0,4.1,56.49,183.5,Friday,5,0,888.3,Xpressbees,0
+25.0,Kolkata,Electronics,3068.35,UPI,700413,4,2,3.4,0.0,310.2,Friday,8,0,3068.35,Delhivery,0
+28.0,Kolkata,Electronics,4793.33,COD,700041,1,0,4.7,89.69,335.8,Sunday,9,0,4703.64,BlueDart,0
+26.0,Pune,Home & Kitchen,1222.33,COD,411215,6,1,5.0,83.35,64.0,Tuesday,10,0,1138.98,Delhivery,0
+38.0,Chennai,Health & Wellness,1337.58,COD,600361,5,0,5.0,106.61,295.2,Sunday,11,0,1230.97,BlueDart,1
+32.0,Mumbai,Home & Kitchen,1645.04,COD,400250,13,3,3.4,89.89,97.9,Saturday,11,0,1555.15,Delhivery,0
+22.0,Surat,Electronics,5665.65,COD,395434,0,0,4.2,120.17,634.8,Monday,3,1,2772.74,Delhivery,1
+41.0,Jaipur,Fashion & Apparel,1289.47,COD,302688,6,2,3.7,83.96,399.8,Tuesday,10,0,1205.51,DTDC,0
+28.0,Hyderabad,Fashion & Apparel,3417.99,UPI,500625,8,1,4.2,0.0,15.0,Tuesday,12,0,1852.44,Xpressbees,0
+32.0,Chennai,Beauty & Personal Care,910.22,Credit Card,600156,8,1,4.4,31.72,340.3,Monday,4,0,892.09,Shadowfax,0
+23.0,Chandigarh,Fashion & Apparel,1405.15,COD,160644,0,0,3.4,123.87,770.3,Wednesday,8,1,1281.28,Ecom Express,0
+34.0,Jaipur,Fashion & Apparel,634.63,UPI,302991,3,2,3.7,74.07,704.0,Tuesday,9,0,598.23,Shadowfax,1
+35.0,Delhi,Beauty & Personal Care,1433.96,COD,110765,0,0,4.0,116.52,230.3,Friday,1,1,658.72,Delhivery,0
+26.0,Kolkata,Fashion & Apparel,2841.64,COD,700035,1,0,3.8,95.64,462.3,Friday,7,0,1373.0,DTDC,0
+,Delhi,Fashion & Apparel,710.11,Credit Card,110838,0,0,4.4,64.32,197.7,Friday,11,1,679.54,Ecom Express,0
+34.0,Jodhpur,Beauty & Personal Care,972.27,UPI,342875,5,0,4.2,78.05,1190.8,Friday,3,0,963.73,Shadowfax,0
+31.0,Kochi,Fashion & Apparel,785.79,UPI,682415,0,0,4.1,52.79,451.4,Wednesday,10,1,784.9,Xpressbees,0
+46.0,Varanasi,Electronics,5480.25,UPI,221781,3,0,3.3,0.0,1040.0,Sunday,10,0,1926.01,Xpressbees,1
+26.0,Kolkata,Fashion & Apparel,3651.22,Debit Card,700373,0,0,4.2,,133.9,Friday,10,1,3651.22,Shadowfax,0
+18.0,Bengaluru,Fashion & Apparel,949.92,UPI,560534,3,1,4.0,54.3,179.8,Monday,12,0,912.8,BlueDart,0
+40.0,Chandigarh,Footwear,1098.7,UPI,160709,7,1,3.4,57.19,530.7,Thursday,6,0,1041.74,Xpressbees,0
+38.0,Patna,Footwear,1295.26,UPI,800089,4,0,4.3,0.0,1556.0,Sunday,5,0,1295.26,BlueDart,0
+20.0,Bengaluru,Health & Wellness,1603.77,COD,560065,6,0,4.9,83.69,116.5,Monday,4,0,760.04,DTDC,0
+32.0,Udaipur,Fashion & Apparel,2363.62,COD,313207,0,0,3.5,121.19,1176.8,Thursday,2,1,2242.43,Shadowfax,1
+18.0,Bengaluru,Footwear,670.76,UPI,560998,0,0,3.8,31.66,15.0,Friday,11,1,658.16,Delhivery,0
+35.0,Chennai,Accessories & Jewelry,715.07,UPI,600957,8,1,4.5,44.63,54.3,Wednesday,3,0,683.12,Xpressbees,0
+28.0,Kochi,Fashion & Apparel,1116.62,COD,682555,0,0,3.4,106.47,311.1,Sunday,2,1,1010.15,Delhivery,1
+33.0,Surat,Fashion & Apparel,2186.4,UPI,395528,12,3,4.1,0.0,678.6,Wednesday,8,0,2186.4,Xpressbees,0
+38.0,Pune,Footwear,2651.54,UPI,411243,5,0,4.4,0.0,167.8,Sunday,2,0,2651.54,BlueDart,0
+21.0,Patna,Footwear,866.09,COD,800987,0,0,4.1,136.18,1388.3,Sunday,4,1,729.91,DTDC,1
+33.0,Kochi,Accessories & Jewelry,700.4,Credit Card,682160,6,2,4.0,55.42,123.0,Monday,1,0,650.44,DTDC,1
+28.0,Lucknow,Footwear,1074.19,Debit Card,226886,1,0,,69.91,658.3,Tuesday,4,0,1025.88,Xpressbees,0
+29.0,Bengaluru,Footwear,634.44,UPI,560741,2,0,4.2,65.23,371.0,Wednesday,1,0,599.0,Xpressbees,0
+37.0,Chandigarh,Accessories & Jewelry,1138.66,Credit Card,160060,0,0,3.6,88.32,926.0,Monday,1,1,1129.58,DTDC,0
+37.0,Kolkata,Fashion & Apparel,1172.55,UPI,700497,2,0,3.8,52.63,210.3,Wednesday,12,0,1172.55,DTDC,0
+30.0,Delhi,Home & Kitchen,1855.64,Credit Card,110274,4,0,4.4,0.0,191.7,Tuesday,11,0,980.6,Ecom Express,0
+35.0,Lucknow,Home & Kitchen,1873.37,UPI,226512,5,2,3.2,0.0,333.0,Monday,1,0,1873.37,Delhivery,1
+34.0,Kolkata,Health & Wellness,664.18,Credit Card,700177,3,0,3.2,39.13,294.9,Monday,11,0,630.93,Shadowfax,0
+32.0,Hyderabad,Beauty & Personal Care,1180.42,COD,500237,0,0,4.5,95.26,90.3,Monday,1,1,1085.16,Delhivery,0
+30.0,Ahmedabad,Electronics,1641.79,Credit Card,380602,0,0,3.3,0.0,236.9,Tuesday,11,1,1641.79,,0
+28.0,Chennai,Footwear,3894.69,COD,600945,4,0,4.2,82.63,128.1,Sunday,10,0,1906.03,Xpressbees,1
+37.0,Delhi,Footwear,1216.05,Net Banking,110045,4,3,3.1,0.0,146.8,Monday,6,0,1216.05,Ecom Express,1
+21.0,Jaipur,Beauty & Personal Care,536.67,COD,302603,2,1,2.6,119.31,508.9,Monday,4,0,417.36,BlueDart,1
+46.0,Jaipur,Fashion & Apparel,1517.23,UPI,302707,13,3,4.2,0.0,530.4,Thursday,10,0,1517.23,Xpressbees,1
+31.0,Chennai,Fashion & Apparel,5914.49,UPI,600497,4,0,4.3,0.0,311.2,Tuesday,6,0,3147.3,Xpressbees,0
+42.0,Lucknow,Home & Kitchen,1361.16,UPI,226569,1,1,2.0,0.0,380.9,Thursday,11,0,1361.16,Xpressbees,0
+34.0,Chandigarh,Health & Wellness,656.64,Wallet,160545,2,0,,76.64,495.3,Wednesday,5,0,600.12,DTDC,0
+30.0,Bengaluru,Fashion & Apparel,645.86,UPI,560702,0,0,4.8,31.31,337.3,Monday,1,1,638.15,Ecom Express,1
+34.0,Indore,Accessories & Jewelry,1851.12,Debit Card,452344,1,0,4.9,0.0,724.8,Friday,2,0,1851.12,Ecom Express,0
+18.0,Hyderabad,Fashion & Apparel,1597.28,Credit Card,500844,0,0,3.8,0.0,271.5,Monday,5,1,1597.28,Xpressbees,0
+34.0,Mumbai,Electronics,2057.76,COD,400252,1,0,3.7,104.48,270.8,Monday,4,0,1953.28,BlueDart,0
+19.0,Hyderabad,Fashion & Apparel,1404.65,UPI,500599,13,3,3.6,0.0,250.1,Friday,3,0,736.48,Shadowfax,0
+28.0,Ahmedabad,Health & Wellness,924.9,COD,380811,3,1,4.2,90.72,68.3,Monday,12,0,834.18,Ecom Express,0
+26.0,Hyderabad,Beauty & Personal Care,1671.93,COD,500064,16,4,3.9,104.91,330.7,Wednesday,2,0,783.51,Shadowfax,0
+23.0,Surat,Electronics,16478.84,COD,395158,0,0,3.4,137.88,796.2,Thursday,7,1,8170.48,Delhivery,1
+24.0,Bengaluru,Home & Kitchen,1003.7,Wallet,560146,0,0,4.2,55.32,401.1,Monday,3,1,995.66,DTDC,0
+33.0,Mumbai,Footwear,701.06,Debit Card,400506,0,0,4.1,44.71,251.2,Sunday,1,1,699.01,BlueDart,0
+37.0,Kolkata,Beauty & Personal Care,683.96,Debit Card,700024,0,0,4.0,39.55,224.1,Sunday,10,1,683.96,BlueDart,0
+22.0,Ranchi,Accessories & Jewelry,1995.97,UPI,834714,0,0,3.7,0.0,1770.1,Friday,12,1,1045.74,Xpressbees,0
+34.0,Patna,Health & Wellness,5478.76,Credit Card,800878,0,0,4.2,0.0,1707.8,Friday,7,1,1894.93,BlueDart,0
+25.0,Kolkata,Beauty & Personal Care,430.85,COD,700250,2,0,4.2,106.48,249.8,Saturday,10,0,324.37,DTDC,0
+34.0,Pune,Footwear,3031.34,Debit Card,411798,0,0,3.2,0.0,29.4,Tuesday,8,1,3031.34,Ecom Express,0
+41.0,Siliguri,Beauty & Personal Care,1101.09,Net Banking,734210,4,0,4.4,98.53,1397.9,Sunday,1,0,1078.29,Ecom Express,1
+25.0,Jaipur,Footwear,2599.18,Wallet,302072,6,5,2.2,0.0,580.2,Saturday,11,0,2599.18,BlueDart,1
+22.0,Guwahati,Fashion & Apparel,1096.92,Wallet,781477,1,0,4.4,102.25,1442.3,Sunday,3,0,1004.38,BlueDart,0
+25.0,Mumbai,Health & Wellness,1013.81,COD,400198,0,0,3.0,106.47,210.2,Monday,6,1,907.34,Delhivery,0
+35.0,Hyderabad,Beauty & Personal Care,961.58,Wallet,500270,0,0,3.2,60.11,289.6,Friday,2,1,961.58,Ecom Express,0
+30.0,Mumbai,Beauty & Personal Care,664.24,UPI,400622,0,0,4.2,50.61,463.1,Friday,8,1,663.77,BlueDart,0
+26.0,Ahmedabad,Home & Kitchen,2179.12,COD,380549,4,0,3.7,116.51,86.8,Sunday,1,0,2062.61,Shadowfax,0
+42.0,Mumbai,Home & Kitchen,1338.35,COD,400277,5,1,3.7,115.64,326.0,Sunday,1,0,1222.71,Xpressbees,0
+19.0,Ranchi,Beauty & Personal Care,2228.07,Net Banking,834341,0,0,3.3,0.0,1483.6,Friday,3,1,1163.54,Ecom Express,0
+25.0,Patna,Footwear,1445.48,COD,800680,0,0,4.6,144.4,1026.7,Tuesday,12,1,1301.08,BlueDart,0
+35.0,Hyderabad,Home & Kitchen,1504.79,Credit Card,500786,0,0,4.4,0.0,56.9,Tuesday,4,1,1504.79,Ecom Express,0
+25.0,Mumbai,Fashion & Apparel,1026.17,UPI,400214,2,0,4.5,45.14,55.2,Wednesday,9,0,1026.17,BlueDart,0
+31.0,Lucknow,Footwear,1774.11,UPI,226503,4,1,3.9,0.0,931.2,Wednesday,5,0,1774.11,Delhivery,0
+25.0,Chennai,Health & Wellness,1018.81,Credit Card,600068,3,1,2.9,51.82,310.8,Friday,5,0,989.95,DTDC,0
+42.0,Mumbai,Fashion & Apparel,1112.77,Wallet,400215,6,0,4.8,67.73,484.1,Thursday,8,0,1109.83,Xpressbees,0
+18.0,Hyderabad,Home & Kitchen,1298.38,UPI,500138,6,2,3.8,0.0,15.0,Monday,11,0,1298.38,Delhivery,0
+23.0,Varanasi,Health & Wellness,1310.86,UPI,221828,1,0,4.2,0.0,736.0,Friday,3,0,664.45,Ecom Express,0
+41.0,Hyderabad,Beauty & Personal Care,2277.2,COD,500203,0,0,4.2,108.22,217.8,Saturday,2,1,1084.49,Ecom Express,1
+42.0,Ranchi,Home & Kitchen,971.99,Credit Card,834292,0,0,4.6,97.39,1695.1,Thursday,7,1,892.29,BlueDart,0
+27.0,Jaipur,Fashion & Apparel,718.87,UPI,302581,7,2,4.3,40.45,226.0,Sunday,11,0,718.87,BlueDart,0
+37.0,Ranchi,Fashion & Apparel,739.64,UPI,834445,5,0,3.8,84.77,1144.6,Friday,7,0,680.48,BlueDart,0
+40.0,Lucknow,Fashion & Apparel,1246.31,COD,226715,3,0,4.0,125.73,933.1,Wednesday,10,0,1120.58,Ecom Express,0
+31.0,Hyderabad,Footwear,2166.48,UPI,500952,1,1,2.4,0.0,218.9,Monday,6,0,1143.73,,0
+28.0,Kochi,Fashion & Apparel,725.12,Net Banking,682406,9,4,3.6,66.18,238.5,Tuesday,9,0,705.27,Xpressbees,0
+32.0,Nagpur,Beauty & Personal Care,789.88,COD,440938,9,2,3.2,123.69,853.3,Friday,11,0,666.19,Shadowfax,1
+18.0,Indore,Fashion & Apparel,2326.07,COD,452220,3,0,5.0,142.29,894.2,Sunday,2,0,2183.78,Xpressbees,1
+35.0,Ahmedabad,Fashion & Apparel,1015.24,COD,380849,7,4,3.0,100.12,66.1,Friday,12,0,915.12,Delhivery,0
+29.0,Ahmedabad,Fashion & Apparel,2912.57,Net Banking,380146,0,0,4.7,0.0,204.6,Sunday,4,1,1580.36,Delhivery,0
+34.0,Hyderabad,Home & Kitchen,5508.64,UPI,500145,0,0,3.5,0.0,311.1,Tuesday,10,1,1845.28,Ecom Express,0
+22.0,Kochi,Beauty & Personal Care,1164.15,UPI,682152,18,3,4.1,47.66,212.9,Monday,6,0,565.28,BlueDart,1
+22.0,Guwahati,Beauty & Personal Care,1815.79,COD,781779,0,0,3.6,156.19,1806.9,Thursday,1,1,553.2,BlueDart,1
+18.0,Ahmedabad,Fashion & Apparel,766.16,COD,380933,0,0,2.8,103.5,203.5,Tuesday,1,1,662.66,Xpressbees,1
+26.0,Surat,Fashion & Apparel,701.85,UPI,395696,10,3,3.9,67.32,584.9,Tuesday,10,0,642.95,Shadowfax,0
+30.0,Mumbai,Fashion & Apparel,746.19,Credit Card,400116,0,0,4.5,76.98,486.3,Saturday,11,1,708.02,Shadowfax,0
+40.0,Ahmedabad,Fashion & Apparel,1432.93,Debit Card,380048,0,0,4.2,0.0,163.8,Sunday,9,1,1432.93,,0
+18.0,Hyderabad,Fashion & Apparel,1479.29,Credit Card,500019,17,14,2.6,0.0,114.4,Friday,7,0,1479.29,BlueDart,0
+41.0,Varanasi,Beauty & Personal Care,1049.86,Debit Card,221654,0,0,4.7,94.94,1500.9,Friday,7,1,1002.73,BlueDart,0
+39.0,Bengaluru,Beauty & Personal Care,3230.36,COD,560660,6,0,4.6,98.75,310.9,Wednesday,9,0,1043.87,Ecom Express,0
+21.0,Chandigarh,Accessories & Jewelry,989.15,UPI,160881,2,1,3.4,45.67,411.8,Tuesday,4,0,989.15,Shadowfax,1
+30.0,Bengaluru,Beauty & Personal Care,1762.85,Wallet,560395,3,0,4.2,0.0,302.4,Wednesday,3,0,926.3,Ecom Express,0
+41.0,Indore,Footwear,816.75,UPI,452231,1,1,2.6,66.79,452.5,Friday,7,0,792.04,Delhivery,0
+24.0,Chennai,Fashion & Apparel,1364.2,Debit Card,600542,0,0,3.1,0.0,15.0,Wednesday,12,1,1364.2,BlueDart,0
+18.0,Jaipur,Fashion & Apparel,1390.59,COD,302270,4,2,3.0,117.9,869.6,Monday,6,0,1272.69,Ecom Express,0
+29.0,Jodhpur,Beauty & Personal Care,699.62,UPI,342039,4,1,4.1,72.13,450.8,Monday,7,0,648.64,Shadowfax,0
+31.0,Jaipur,Beauty & Personal Care,739.21,Wallet,302512,0,0,3.7,56.05,120.0,Wednesday,6,1,689.69,Ecom Express,0
+34.0,Kochi,Accessories & Jewelry,1664.15,COD,682277,0,0,4.3,121.56,963.2,Wednesday,12,1,1542.59,BlueDart,0
+42.0,Mumbai,Electronics,2367.36,COD,400063,5,2,3.4,101.61,210.8,Thursday,4,0,2265.75,BlueDart,0
+27.0,Chennai,Electronics,4201.7,UPI,600192,1,0,3.9,0.0,15.0,Sunday,3,0,4201.7,BlueDart,0
+45.0,Chandigarh,Electronics,3541.43,COD,160027,1,0,4.8,138.74,746.4,Friday,5,0,3402.69,Xpressbees,1
+32.0,Pune,Home & Kitchen,3163.62,Wallet,411789,6,0,4.0,,,Thursday,6,0,1129.58,Ecom Express,0
+45.0,Jaipur,Electronics,8595.11,COD,302821,1,1,3.3,100.13,,Sunday,4,0,4247.49,Xpressbees,1
+29.0,Nagpur,Fashion & Apparel,1441.12,COD,440876,8,3,3.5,113.74,562.6,Wednesday,2,0,1327.38,Delhivery,0
+24.0,Ranchi,Beauty & Personal Care,1274.32,COD,834620,6,1,4.5,150.85,1711.3,Sunday,3,0,1123.47,Delhivery,1
+42.0,Ahmedabad,Fashion & Apparel,1011.58,UPI,380523,19,0,4.2,76.48,362.9,Thursday,1,0,1011.58,Xpressbees,0
+22.0,Delhi,Health & Wellness,1239.94,COD,110438,2,1,4.5,113.64,400.2,Thursday,11,0,1126.3,Delhivery,0
+29.0,Indore,Electronics,8149.09,UPI,452594,1,0,4.3,,855.8,Monday,1,0,8149.09,Shadowfax,1
+46.0,Delhi,Footwear,1296.61,COD,110410,4,1,3.4,103.53,233.1,Wednesday,6,0,1193.08,Delhivery,0
+32.0,Guwahati,Footwear,1595.83,UPI,781100,4,3,2.5,0.0,1566.5,Sunday,7,0,1595.83,Xpressbees,0
+45.0,Kochi,Accessories & Jewelry,3197.26,Net Banking,682429,4,1,5.0,0.0,420.3,Sunday,10,0,1633.73,Ecom Express,0
+36.0,Bengaluru,Fashion & Apparel,860.08,COD,560839,0,0,3.8,113.06,238.4,Saturday,1,1,747.02,Delhivery,0
+28.0,Guwahati,Fashion & Apparel,872.44,UPI,781416,0,0,4.0,82.44,1529.1,Saturday,10,1,794.87,Xpressbees,0
+27.0,Hyderabad,Fashion & Apparel,999.77,UPI,500021,3,0,4.5,79.47,394.5,Wednesday,10,0,932.9,BlueDart,0
+33.0,Guwahati,Footwear,1973.65,COD,781663,0,0,4.6,104.39,871.1,Monday,4,1,1869.26,Ecom Express,1
+34.0,Indore,Fashion & Apparel,675.32,UPI,452670,2,1,3.7,70.71,389.7,Monday,9,0,610.22,Shadowfax,0
+19.0,Nagpur,Fashion & Apparel,1209.6,Debit Card,440732,7,0,4.2,75.6,847.7,Sunday,5,0,1142.71,Delhivery,0
+43.0,Mumbai,Footwear,1651.23,COD,400400,0,0,4.1,133.98,479.3,Monday,6,1,1517.25,Xpressbees,0
+39.0,Delhi,Footwear,1964.04,UPI,110241,7,3,3.0,0.0,411.5,Thursday,2,0,1964.04,Delhivery,0
+18.0,Lucknow,Fashion & Apparel,5189.65,UPI,226937,0,0,3.9,0.0,120.0,Tuesday,9,1,1749.62,Xpressbees,0
+42.0,Kochi,Electronics,7628.37,COD,682566,6,2,4.1,106.21,120.0,Sunday,11,0,3761.08,Ecom Express,1
+23.0,Bengaluru,Fashion & Apparel,2332.57,Debit Card,560980,0,0,4.0,0.0,230.8,Friday,3,1,1221.02,Delhivery,0
+42.0,Chandigarh,Fashion & Apparel,871.88,COD,160082,10,2,4.1,127.7,847.0,Sunday,3,0,744.18,BlueDart,1
+32.0,Kolkata,Electronics,7461.01,COD,700200,14,2,3.9,95.8,92.0,Wednesday,12,0,7365.21,Ecom Express,1
+,Delhi,Footwear,1285.66,Net Banking,110279,0,0,3.7,0.0,117.3,Sunday,11,1,1285.66,Xpressbees,0
+21.0,Pune,Accessories & Jewelry,1517.65,COD,411013,3,0,4.6,101.43,353.9,Wednesday,10,0,1416.22,Ecom Express,0
+23.0,Lucknow,Electronics,2746.58,UPI,226653,0,0,4.4,0.0,1086.0,Saturday,5,1,1473.41,BlueDart,0
+30.0,Mumbai,Health & Wellness,952.1,UPI,400787,2,1,3.0,48.49,54.4,Wednesday,6,0,950.28,Shadowfax,0
+40.0,Udaipur,Fashion & Apparel,1209.02,COD,313779,10,2,4.4,142.36,1399.3,Thursday,3,0,1066.66,BlueDart,0
+35.0,Indore,Fashion & Apparel,989.44,Credit Card,452764,3,0,4.5,69.03,698.3,Sunday,4,0,980.9,Delhivery,0
+35.0,Mumbai,Electronics,3214.46,UPI,400076,10,2,3.8,0.0,253.5,Sunday,8,0,3214.46,Ecom Express,0
+18.0,Chennai,Fashion & Apparel,768.64,COD,600827,9,2,3.6,97.71,32.3,Tuesday,12,0,670.93,Delhivery,0
+31.0,Hyderabad,Electronics,2714.33,UPI,500891,10,2,3.7,0.0,,Wednesday,12,0,2714.33,Delhivery,0
+27.0,Nagpur,Beauty & Personal Care,1394.3,COD,440656,10,3,4.8,129.95,438.4,Monday,11,0,1264.35,BlueDart,0
+24.0,Udaipur,Beauty & Personal Care,2124.1,Debit Card,313160,7,1,4.1,0.0,1389.2,Thursday,3,0,1086.38,Xpressbees,0
+26.0,Mumbai,Beauty & Personal Care,1004.44,UPI,400404,5,1,4.1,35.39,282.6,Wednesday,10,0,1004.44,Shadowfax,0
+31.0,Jodhpur,Fashion & Apparel,1528.78,COD,342497,5,0,4.1,111.98,715.8,Sunday,1,0,708.4,Ecom Express,0
+26.0,Ranchi,Home & Kitchen,910.75,COD,834234,0,0,4.7,118.71,906.5,Saturday,8,1,792.04,Xpressbees,1
+18.0,Bengaluru,Fashion & Apparel,670.07,COD,560475,0,0,5.0,106.18,205.3,Wednesday,11,1,563.89,Delhivery,0
+39.0,Mumbai,Home & Kitchen,1011.29,Net Banking,400500,11,1,4.1,55.23,15.0,Friday,9,0,1011.29,Ecom Express,0
+34.0,Delhi,Health & Wellness,1122.6,UPI,110515,0,0,4.5,44.93,15.0,Wednesday,7,1,1122.6,Delhivery,0
+36.0,Delhi,Health & Wellness,882.35,UPI,110465,2,0,4.4,34.99,15.0,Sunday,7,0,871.13,Delhivery,0
+39.0,Patna,Fashion & Apparel,1361.53,COD,800115,0,0,3.7,156.97,1291.7,Wednesday,6,1,1204.56,Xpressbees,1
+25.0,Mumbai,Home & Kitchen,834.05,Credit Card,400273,5,2,3.9,57.63,59.3,Saturday,1,0,834.05,Delhivery,0
+26.0,Delhi,Home & Kitchen,1723.98,Credit Card,110307,4,3,3.3,0.0,372.8,Friday,7,0,1723.98,BlueDart,0
+34.0,Mumbai,Beauty & Personal Care,1261.67,COD,400433,3,1,4.6,86.91,189.1,Saturday,5,0,1174.76,Xpressbees,0
+27.0,Chandigarh,Fashion & Apparel,2906.97,COD,160872,0,0,4.5,118.14,617.4,Wednesday,12,1,2788.83,Ecom Express,1
+29.0,Delhi,Fashion & Apparel,2768.95,UPI,110336,4,0,3.8,0.0,559.2,Tuesday,7,0,1455.01,Ecom Express,0
+41.0,Surat,Beauty & Personal Care,776.42,COD,395242,1,0,4.7,108.86,120.0,Saturday,7,0,667.56,,0
+35.0,Mumbai,Footwear,1852.24,COD,400047,2,0,,100.12,108.2,Thursday,11,0,1752.12,Delhivery,1
+29.0,Surat,Electronics,5392.85,COD,395842,0,0,3.6,102.96,577.4,Monday,8,1,5289.89,DTDC,1
+24.0,Bengaluru,Beauty & Personal Care,1381.02,COD,560419,0,0,4.0,117.43,323.1,Thursday,6,1,1263.59,BlueDart,1
+37.0,Delhi,Fashion & Apparel,1045.6,Wallet,110367,4,0,4.1,70.11,353.4,Friday,10,0,1045.6,Shadowfax,0
+40.0,Hyderabad,Fashion & Apparel,1167.39,UPI,500874,0,0,4.4,53.93,466.2,Tuesday,10,1,579.18,Ecom Express,0
+26.0,Guwahati,Fashion & Apparel,1115.67,COD,781770,5,0,4.5,147.09,1359.0,Saturday,10,0,968.58,Xpressbees,0
+24.0,Pune,Beauty & Personal Care,1054.01,COD,411541,6,0,4.1,80.41,15.0,Wednesday,12,0,973.6,BlueDart,0
+29.0,Surat,Home & Kitchen,2267.34,COD,395056,0,0,4.3,119.24,447.1,Tuesday,6,1,2148.1,BlueDart,1
+18.0,Ahmedabad,Fashion & Apparel,1037.16,UPI,380796,2,0,3.9,53.13,350.2,Wednesday,4,0,986.49,Delhivery,0
+27.0,Nagpur,Fashion & Apparel,1207.08,UPI,440231,1,0,,73.19,635.4,Friday,9,0,1193.25,Ecom Express,0
+26.0,Surat,Home & Kitchen,1033.04,UPI,395927,4,2,2.8,69.48,640.8,Thursday,9,0,1031.09,Xpressbees,0
+31.0,Mumbai,Accessories & Jewelry,927.65,COD,400363,0,0,3.4,98.74,390.8,Sunday,6,1,828.91,Delhivery,0
+18.0,Hyderabad,Fashion & Apparel,677.13,UPI,500255,0,0,4.3,51.98,15.0,Friday,9,1,665.51,DTDC,0
+40.0,Delhi,Beauty & Personal Care,703.1,COD,110215,5,0,4.3,109.98,291.1,Monday,12,0,593.12,BlueDart,0
+36.0,Surat,Beauty & Personal Care,695.4,COD,395765,0,0,3.0,118.84,1166.7,Wednesday,6,1,576.56,BlueDart,0
+37.0,Udaipur,Footwear,3689.77,Net Banking,313864,2,1,4.1,0.0,1068.1,Saturday,12,0,1860.37,Xpressbees,1
+19.0,Delhi,Accessories & Jewelry,465.24,UPI,110490,9,1,4.9,56.0,168.1,Sunday,4,0,433.33,Ecom Express,0
+36.0,Patna,Home & Kitchen,2307.54,COD,800626,3,2,2.9,130.3,1109.8,Sunday,5,0,2177.24,Shadowfax,0
+18.0,Bengaluru,Fashion & Apparel,1247.33,COD,560566,2,0,3.8,102.44,272.3,Wednesday,3,0,1144.89,Ecom Express,0
+42.0,Siliguri,Beauty & Personal Care,3700.4,Debit Card,734395,4,0,3.5,0.0,1020.4,Thursday,7,0,1957.82,Shadowfax,0
+35.0,Bengaluru,Health & Wellness,2408.95,UPI,560374,9,2,3.5,0.0,137.8,Friday,5,0,1254.77,Ecom Express,1
+35.0,Delhi,Footwear,3429.92,Net Banking,110996,0,0,3.9,0.0,322.4,Sunday,11,1,1803.56,Delhivery,0
+46.0,Nagpur,Accessories & Jewelry,2070.15,COD,440726,3,1,3.3,131.58,834.2,Friday,8,0,646.19,Ecom Express,0
+37.0,Chennai,Beauty & Personal Care,1267.66,COD,600022,0,0,4.2,95.1,164.2,Monday,11,1,1172.56,Shadowfax,0
+34.0,Hyderabad,Fashion & Apparel,1843.03,UPI,500881,0,0,4.5,0.0,250.6,Saturday,9,1,1843.03,Xpressbees,1
+26.0,Ranchi,Health & Wellness,1130.95,COD,834797,0,0,4.1,104.65,350.0,Friday,4,1,1026.3,Delhivery,1
+18.0,Bengaluru,Home & Kitchen,2344.03,COD,560615,0,0,4.7,119.75,173.2,Friday,10,1,2224.28,Delhivery,0
+34.0,Delhi,Fashion & Apparel,690.05,UPI,110243,0,0,4.3,40.64,69.0,Thursday,9,1,690.05,Xpressbees,0
+42.0,Ahmedabad,Beauty & Personal Care,1091.37,Credit Card,380504,3,0,4.6,65.64,28.0,Monday,3,0,1091.37,Delhivery,0
+31.0,Mumbai,Home & Kitchen,1377.16,COD,400986,0,0,3.8,104.33,15.0,Saturday,10,1,1272.83,Shadowfax,0
+26.0,Mumbai,Electronics,6021.25,COD,400685,0,0,3.4,104.69,321.1,Thursday,12,1,2958.28,Xpressbees,1
+,Bengaluru,Beauty & Personal Care,408.25,COD,560217,0,0,4.3,113.87,134.8,Tuesday,10,1,294.38,Ecom Express,0
+32.0,Bengaluru,Beauty & Personal Care,2162.49,COD,560864,0,0,3.2,102.67,267.0,Wednesday,2,1,1029.91,Xpressbees,0
+28.0,Jaipur,Footwear,1992.14,COD,302435,0,0,5.0,106.81,686.6,Monday,8,1,1885.33,Delhivery,0
+35.0,Mumbai,Home & Kitchen,1434.82,UPI,400896,0,0,4.1,0.0,17.4,Wednesday,3,1,1434.82,Delhivery,0
+46.0,Chandigarh,Fashion & Apparel,1522.8,Net Banking,160648,9,1,3.7,0.0,827.4,Monday,8,0,1522.8,Delhivery,0
+30.0,Ahmedabad,Fashion & Apparel,480.71,COD,380004,9,2,4.1,81.71,15.0,Saturday,9,0,399.0,BlueDart,0
+18.0,Delhi,Footwear,1897.77,UPI,110691,6,0,4.5,0.0,96.8,Sunday,10,0,659.5,Delhivery,0
+43.0,Pune,Electronics,10868.16,Debit Card,411430,2,0,3.9,0.0,209.8,Saturday,4,0,5901.69,Ecom Express,0
+27.0,Guwahati,Footwear,5748.04,UPI,781309,3,0,4.0,0.0,578.5,Thursday,9,0,2875.72,Delhivery,0
+26.0,Mumbai,Electronics,13288.99,COD,400588,1,1,2.6,125.29,465.1,Sunday,11,0,6581.85,Ecom Express,1
+27.0,Chandigarh,Beauty & Personal Care,1566.37,COD,160413,3,1,4.0,135.62,788.7,Monday,6,0,1430.75,Xpressbees,1
+30.0,Jaipur,Fashion & Apparel,1245.93,COD,302332,2,1,3.7,114.63,945.8,Friday,9,0,1131.3,DTDC,1
+23.0,Mumbai,Home & Kitchen,1866.86,Credit Card,400822,0,0,4.0,0.0,,Monday,2,1,1866.86,DTDC,0
+18.0,Delhi,Electronics,3497.6,COD,110625,9,1,4.7,111.01,383.6,Wednesday,10,0,3386.59,Xpressbees,0
+22.0,Varanasi,Electronics,1031.33,COD,221300,2,1,3.2,132.33,1011.0,Monday,7,0,899.0,BlueDart,1
+30.0,Mumbai,Fashion & Apparel,1465.83,UPI,400925,2,0,4.5,0.0,330.7,Wednesday,3,0,1465.83,Delhivery,0
+27.0,Varanasi,Health & Wellness,1570.51,UPI,221479,12,0,5.0,0.0,1559.6,Sunday,5,0,842.39,Delhivery,0
+23.0,Chennai,Home & Kitchen,2425.93,COD,600744,3,0,4.8,98.63,197.0,Saturday,5,0,2327.3,BlueDart,0
+34.0,Indore,Beauty & Personal Care,728.9,Credit Card,452403,3,0,4.7,91.3,963.1,Saturday,11,0,667.93,Delhivery,0
+44.0,Delhi,Electronics,5670.52,COD,110892,0,0,3.4,100.18,297.3,Saturday,10,1,5570.34,DTDC,1
+35.0,Patna,Fashion & Apparel,2028.66,UPI,800617,2,0,4.9,0.0,2245.2,Wednesday,8,0,1067.7,Ecom Express,0
+26.0,Mumbai,Footwear,2256.32,COD,400268,0,0,4.9,116.99,386.5,Wednesday,10,1,2139.33,BlueDart,0
+41.0,Bengaluru,Footwear,3774.3,Debit Card,560131,4,0,4.6,0.0,15.0,Sunday,12,0,3774.3,Delhivery,0
+46.0,Jodhpur,Beauty & Personal Care,1890.15,UPI,342076,7,0,3.8,0.0,1315.2,Friday,8,0,972.93,Delhivery,0
+,Kochi,Fashion & Apparel,1228.3,Credit Card,682358,3,0,4.6,77.61,703.6,Friday,11,0,1152.13,Delhivery,0
+32.0,Delhi,Electronics,1266.56,UPI,110930,12,5,3.6,0.0,245.6,Tuesday,2,0,1266.56,,0
+,Udaipur,Fashion & Apparel,2363.98,COD,313126,2,2,2.2,148.61,1035.5,Friday,1,0,2215.37,DTDC,1
+33.0,Siliguri,Fashion & Apparel,900.44,UPI,734946,2,2,2.1,82.57,1093.2,Saturday,10,0,818.59,BlueDart,1
+35.0,Mumbai,Footwear,3111.89,COD,400456,5,0,5.0,92.87,290.7,Thursday,8,0,1006.34,BlueDart,0
+18.0,Ahmedabad,Fashion & Apparel,1288.02,COD,380691,17,5,3.6,88.61,15.0,Sunday,4,0,1199.41,Ecom Express,0
+36.0,Delhi,Footwear,1184.63,COD,110419,0,0,4.8,99.94,377.9,Tuesday,12,1,1084.69,Delhivery,0
+19.0,Bengaluru,Electronics,6312.05,UPI,560276,0,0,4.7,0.0,15.0,Tuesday,11,1,6312.05,BlueDart,0
+47.0,Ranchi,Electronics,4526.66,UPI,834542,0,0,3.9,0.0,1370.8,Thursday,4,1,4526.66,Ecom Express,0
+26.0,Delhi,Electronics,3056.72,Debit Card,110747,0,0,4.8,0.0,15.0,Friday,6,1,3056.72,Shadowfax,0
+20.0,Pune,Home & Kitchen,710.3,COD,411603,9,0,5.0,100.77,19.0,Saturday,3,0,609.53,Ecom Express,0
+26.0,Lucknow,Fashion & Apparel,1720.96,UPI,,11,2,4.7,0.0,875.3,Saturday,3,0,1720.96,DTDC,0
+25.0,Kochi,Fashion & Apparel,1021.62,UPI,682748,4,0,4.2,91.67,1450.0,Wednesday,5,0,969.8,Ecom Express,0
+29.0,Kochi,Electronics,1740.93,UPI,682582,0,0,4.0,0.0,694.2,Tuesday,10,1,1740.93,Xpressbees,0
+48.0,Pune,Electronics,3756.5,COD,411276,0,0,3.9,95.42,250.9,Saturday,5,1,3661.08,Shadowfax,0
+26.0,Guwahati,Beauty & Personal Care,894.96,COD,781559,5,1,3.2,109.71,623.8,Sunday,8,0,785.25,BlueDart,1
+25.0,Siliguri,Electronics,4599.83,COD,734639,2,1,3.2,149.62,1698.5,Friday,8,0,4450.21,Delhivery,1
+18.0,Chennai,Accessories & Jewelry,1227.11,COD,600363,0,0,3.3,86.73,114.3,Saturday,1,1,1140.38,Xpressbees,1
+38.0,Jodhpur,Fashion & Apparel,836.68,COD,342668,5,2,3.1,145.64,1187.2,Monday,5,0,691.04,BlueDart,0
+29.0,Indore,Fashion & Apparel,2655.33,UPI,452653,1,0,4.3,0.0,619.5,Sunday,4,0,2655.33,BlueDart,0
+18.0,Delhi,Fashion & Apparel,3057.65,COD,110420,1,0,4.6,116.22,348.4,Sunday,11,0,2941.43,BlueDart,0
+26.0,Ahmedabad,Accessories & Jewelry,1866.76,UPI,380555,13,2,3.9,0.0,15.0,Monday,9,0,981.42,BlueDart,0
+18.0,Udaipur,Footwear,1333.23,COD,313896,2,1,4.0,132.84,1085.8,Wednesday,6,0,1200.39,Shadowfax,1
+48.0,Hyderabad,Fashion & Apparel,1053.72,UPI,500599,8,1,3.3,48.32,384.1,Saturday,3,0,1034.01,Ecom Express,0
+27.0,Ranchi,Health & Wellness,1777.44,Debit Card,834680,2,1,3.6,0.0,1427.5,Thursday,3,0,915.69,BlueDart,0
+29.0,Bengaluru,Footwear,1854.35,UPI,560787,6,0,4.9,0.0,248.2,Thursday,4,0,1854.35,Xpressbees,0
+27.0,Mumbai,Beauty & Personal Care,1010.08,COD,400103,8,5,2.9,101.19,,Saturday,5,0,908.89,BlueDart,0
+22.0,Chennai,Fashion & Apparel,1047.8,Credit Card,600493,3,0,4.4,38.74,69.8,Friday,1,0,1037.88,Ecom Express,0
+40.0,Nagpur,Beauty & Personal Care,646.33,UPI,440779,5,0,4.6,64.42,433.5,Wednesday,10,0,589.53,Xpressbees,0
+37.0,Chandigarh,Electronics,2826.91,COD,160521,4,1,4.0,107.96,773.2,Friday,7,0,2718.95,BlueDart,1
+39.0,Guwahati,Footwear,2555.77,COD,781706,2,0,3.4,128.17,1035.8,Monday,4,0,2427.6,BlueDart,0
+21.0,Delhi,Footwear,1496.51,Credit Card,110154,9,3,,0.0,136.0,Saturday,3,0,1496.51,Xpressbees,0
+18.0,Mumbai,Electronics,1566.32,UPI,400385,6,0,4.4,0.0,15.0,Monday,11,0,1566.32,BlueDart,0
+38.0,Bengaluru,Fashion & Apparel,948.75,Credit Card,560416,0,0,4.6,45.41,263.3,Tuesday,10,1,948.75,Xpressbees,0
+34.0,Jodhpur,Beauty & Personal Care,453.59,Net Banking,342386,6,4,2.8,77.8,,Sunday,3,0,407.98,DTDC,1
+,Bengaluru,Beauty & Personal Care,606.76,UPI,560643,7,0,4.5,62.04,229.6,Sunday,7,0,571.99,Delhivery,0
+30.0,Mumbai,Home & Kitchen,909.92,COD,400814,3,2,3.2,100.17,149.9,Sunday,2,0,809.75,Delhivery,1
+32.0,Kolkata,Footwear,1354.64,COD,700889,4,0,5.0,85.03,189.2,Sunday,8,0,1269.61,Xpressbees,0
+43.0,Ranchi,Fashion & Apparel,1089.42,UPI,834844,6,1,4.9,110.97,1592.9,Thursday,2,0,1047.9,BlueDart,1
+18.0,Mumbai,Fashion & Apparel,579.21,UPI,400496,5,0,3.7,52.89,171.4,Saturday,4,0,537.51,Delhivery,0
+31.0,Pune,Electronics,5727.45,Wallet,411733,0,0,4.5,0.0,297.2,Thursday,6,1,5727.45,Xpressbees,0
+32.0,Hyderabad,Electronics,3506.38,COD,500435,0,0,4.5,109.04,57.5,Saturday,11,1,1698.67,BlueDart,1
+37.0,Surat,Fashion & Apparel,798.7,COD,395577,7,1,3.8,115.89,827.8,Thursday,1,0,682.81,BlueDart,1
+20.0,Varanasi,Footwear,1539.59,UPI,221910,11,8,3.7,0.0,1433.7,Friday,11,0,1539.59,Shadowfax,1
+29.0,Patna,Footwear,1211.29,Debit Card,800149,6,1,4.7,0.0,1320.4,Thursday,10,0,1211.29,BlueDart,1
+39.0,Chennai,Electronics,2942.04,COD,600336,5,2,3.4,95.19,98.8,Sunday,1,0,2846.85,Xpressbees,0
+28.0,Nagpur,Fashion & Apparel,588.51,COD,440457,0,0,3.7,104.83,435.6,Saturday,3,1,483.68,Xpressbees,1
+18.0,Hyderabad,Home & Kitchen,926.62,Credit Card,500596,0,0,4.6,60.27,236.8,Saturday,6,1,906.64,Delhivery,0
+23.0,Delhi,Beauty & Personal Care,511.13,UPI,110128,0,0,3.5,50.17,17.5,Tuesday,9,1,464.57,BlueDart,0
+,Jodhpur,Beauty & Personal Care,804.61,COD,342743,0,0,3.0,108.25,1066.7,Tuesday,5,1,696.36,Ecom Express,1
+18.0,Jodhpur,Beauty & Personal Care,1192.84,COD,342322,2,0,4.6,142.27,1502.5,Friday,6,0,1050.57,Delhivery,0
+50.0,Nagpur,Home & Kitchen,4367.12,COD,440494,2,0,4.2,127.04,790.1,Saturday,4,0,4240.08,BlueDart,0
+28.0,Hyderabad,Footwear,1377.45,COD,500096,4,0,,103.11,15.0,Wednesday,4,0,637.17,Shadowfax,1
+34.0,Mumbai,Accessories & Jewelry,709.52,COD,400800,2,0,3.7,99.12,336.9,Tuesday,11,0,610.4,Delhivery,0
+20.0,Hyderabad,Fashion & Apparel,1699.07,Credit Card,500234,5,0,,0.0,250.2,Sunday,5,0,1699.07,Ecom Express,0
+18.0,Udaipur,Fashion & Apparel,1821.41,UPI,313520,0,0,4.2,0.0,801.3,Sunday,9,1,647.49,Shadowfax,0
+34.0,Guwahati,Home & Kitchen,850.8,Wallet,781973,0,0,5.0,78.1,938.0,Thursday,1,1,835.87,Delhivery,0
+42.0,Lucknow,Home & Kitchen,1647.69,UPI,226684,0,0,4.1,0.0,750.1,Tuesday,11,1,1647.69,Ecom Express,0
+37.0,Nagpur,Health & Wellness,2280.26,COD,440104,3,1,2.9,94.64,463.3,Friday,7,0,1092.81,BlueDart,0
+19.0,Ahmedabad,Electronics,2473.65,Debit Card,380044,3,1,3.2,0.0,379.9,Monday,3,0,2473.65,Ecom Express,0
+22.0,Jaipur,Home & Kitchen,3121.47,UPI,302975,0,0,3.6,0.0,520.3,Monday,4,1,3121.47,,0
+29.0,Delhi,Fashion & Apparel,1437.23,COD,110141,8,0,4.3,104.14,222.5,Thursday,8,0,1333.09,Delhivery,0
+22.0,Delhi,Electronics,3327.99,COD,110062,0,0,3.8,106.49,426.1,Monday,12,1,3221.5,Shadowfax,1
+35.0,Kolkata,Footwear,1192.32,Credit Card,700646,11,3,3.5,22.9,51.2,Tuesday,7,0,1171.01,Delhivery,0
+18.0,Delhi,Electronics,5224.0,UPI,110624,4,0,3.8,0.0,15.0,Thursday,4,0,5224.0,Delhivery,0
+34.0,Udaipur,Fashion & Apparel,2006.85,COD,313012,2,2,3.1,123.5,718.6,Thursday,10,0,1883.35,Shadowfax,1
+24.0,Mumbai,Home & Kitchen,895.52,Wallet,400703,0,0,4.3,61.92,296.0,Friday,9,1,886.42,Xpressbees,0
+29.0,Hyderabad,Beauty & Personal Care,1423.78,Wallet,500979,4,2,4.2,0.0,38.4,Saturday,12,0,1423.78,Delhivery,1
+27.0,Surat,Beauty & Personal Care,769.05,UPI,395438,0,0,4.8,78.8,254.2,Wednesday,4,1,725.43,Ecom Express,0
+23.0,Chennai,Fashion & Apparel,985.74,UPI,600894,0,0,3.3,50.94,15.0,Friday,1,1,965.34,Ecom Express,0
+38.0,Jaipur,Accessories & Jewelry,301.04,UPI,302136,1,0,4.2,49.54,547.7,Sunday,4,0,259.86,Xpressbees,0
+23.0,Hyderabad,Beauty & Personal Care,1166.29,UPI,500362,0,0,4.5,0.0,192.8,Sunday,7,1,623.5,Delhivery,0
+32.0,Delhi,Health & Wellness,3168.47,Debit Card,110058,0,0,3.6,0.0,28.5,Saturday,1,1,1604.76,Ecom Express,0
+18.0,Mumbai,Fashion & Apparel,1427.66,UPI,400326,5,0,3.9,0.0,15.0,Sunday,6,0,1427.66,BlueDart,0
+35.0,Hyderabad,Footwear,3491.31,UPI,500392,6,1,4.5,0.0,170.7,Friday,6,0,3491.31,BlueDart,1
+29.0,Delhi,Home & Kitchen,3386.5,COD,110263,1,0,4.8,95.24,84.2,Thursday,8,0,1645.63,Xpressbees,0
+32.0,Hyderabad,Footwear,1105.57,COD,500345,10,2,3.0,97.24,103.8,Saturday,5,0,1008.33,DTDC,1
+28.0,Delhi,Footwear,2797.19,COD,110550,13,6,3.3,111.29,251.4,Wednesday,10,0,1342.95,Xpressbees,0
+39.0,Mumbai,Beauty & Personal Care,1119.33,Debit Card,400819,2,1,3.3,48.8,15.0,Sunday,8,0,1090.91,DTDC,0
+36.0,Chandigarh,Accessories & Jewelry,1147.66,UPI,160978,0,0,3.8,85.77,857.4,Saturday,12,1,532.99,BlueDart,0
+45.0,Pune,Beauty & Personal Care,704.81,COD,411341,0,0,3.7,104.52,91.8,Wednesday,5,1,600.29,Shadowfax,0
+20.0,Mumbai,Beauty & Personal Care,1105.9,Wallet,,14,3,4.4,42.69,,Sunday,12,0,1105.9,Delhivery,0
+19.0,Chennai,Accessories & Jewelry,4482.69,COD,600148,0,0,4.2,97.29,122.7,Friday,5,1,1461.8,Delhivery,1
+39.0,Guwahati,Beauty & Personal Care,576.37,COD,781461,0,0,3.9,102.77,505.3,Friday,8,1,473.6,Delhivery,1
+44.0,Indore,Beauty & Personal Care,635.47,UPI,452961,0,0,3.4,63.09,544.7,Wednesday,3,1,593.41,BlueDart,0
+31.0,Ranchi,Footwear,2322.72,Credit Card,834487,0,0,3.8,0.0,1637.0,Monday,2,1,2322.72,BlueDart,1
+32.0,Hyderabad,Footwear,1865.71,Credit Card,500998,0,0,2.7,0.0,216.1,Sunday,1,1,1865.71,Xpressbees,0
+28.0,Indore,Footwear,1955.87,UPI,452689,6,1,4.6,0.0,653.8,Wednesday,8,0,1955.87,Xpressbees,1
+36.0,Jaipur,Health & Wellness,467.04,UPI,302356,0,0,3.9,56.55,328.6,Monday,12,1,441.43,Xpressbees,0
+18.0,Lucknow,Footwear,1074.73,UPI,226887,8,2,4.2,55.05,741.3,Sunday,2,0,1062.73,Delhivery,0
+27.0,Patna,Electronics,10129.45,COD,800442,0,0,4.0,126.97,528.9,Wednesday,9,1,5001.24,BlueDart,1
+22.0,Chandigarh,Accessories & Jewelry,2352.39,COD,160320,7,2,4.6,97.75,787.6,Tuesday,7,0,1127.32,Delhivery,1
+25.0,Ranchi,Health & Wellness,928.84,Credit Card,834393,13,5,3.4,92.06,1198.2,Wednesday,2,0,901.43,Delhivery,0
+37.0,Ranchi,Home & Kitchen,1188.18,Credit Card,834202,0,0,3.7,103.85,1636.5,Friday,6,1,1161.28,Delhivery,0
+39.0,Surat,Fashion & Apparel,2681.71,COD,395551,2,0,3.9,137.92,1246.6,Thursday,6,0,847.93,Xpressbees,0
+31.0,Nagpur,Beauty & Personal Care,4162.78,Credit Card,440330,2,0,4.2,0.0,657.4,Sunday,12,0,2155.01,BlueDart,0
+29.0,Jaipur,Home & Kitchen,2523.9,COD,302854,2,0,3.1,113.22,735.0,Tuesday,11,0,803.56,BlueDart,0
+31.0,Patna,Beauty & Personal Care,707.15,COD,800733,0,0,4.0,165.13,1917.8,Saturday,8,1,542.02,Delhivery,1
+20.0,Nagpur,Fashion & Apparel,1778.69,UPI,440931,0,0,4.6,0.0,1076.6,Monday,2,1,1778.69,Shadowfax,0
+23.0,Jaipur,Home & Kitchen,2190.97,COD,302138,6,2,4.0,116.58,649.3,Wednesday,6,0,2074.39,BlueDart,1
+18.0,Ahmedabad,Electronics,12749.3,Wallet,380337,3,1,3.7,0.0,396.8,Tuesday,7,0,6772.47,DTDC,0
+37.0,Chandigarh,Electronics,8464.05,UPI,160115,0,0,3.7,0.0,649.1,Thursday,7,1,8464.05,BlueDart,0
+38.0,Bengaluru,Fashion & Apparel,766.35,COD,560393,0,0,3.8,112.98,96.1,Monday,10,1,653.37,BlueDart,1
+21.0,Udaipur,Fashion & Apparel,2328.25,Net Banking,313355,12,1,4.6,0.0,1600.4,Monday,6,0,1232.02,Shadowfax,0
+31.0,Kochi,Fashion & Apparel,2258.59,COD,682134,0,0,3.0,113.83,235.6,Friday,6,1,1072.38,Shadowfax,1
+31.0,Mumbai,Health & Wellness,753.25,UPI,400885,0,0,3.3,59.8,186.6,Monday,7,1,715.13,BlueDart,0
+26.0,Mumbai,Accessories & Jewelry,886.56,UPI,400197,5,1,3.3,55.41,250.4,Saturday,11,0,886.56,Delhivery,0
+42.0,Bengaluru,Fashion & Apparel,1420.01,COD,560270,0,0,4.1,105.78,270.5,Sunday,11,1,1314.23,Xpressbees,1
+18.0,Pune,Footwear,1222.7,Credit Card,411206,7,2,4.1,0.0,,Sunday,10,0,1222.7,Xpressbees,0
+41.0,Delhi,Home & Kitchen,2125.73,Credit Card,,0,0,5.0,0.0,154.5,Thursday,10,1,2125.73,Delhivery,0
+44.0,Bengaluru,Electronics,1094.03,COD,560203,0,0,4.2,102.33,283.9,Saturday,5,1,991.7,Delhivery,0
+30.0,Lucknow,Home & Kitchen,749.42,UPI,226300,3,0,3.8,57.85,240.2,Saturday,10,0,692.33,Shadowfax,0
+22.0,Surat,Electronics,1698.53,COD,395592,5,0,4.5,97.41,352.3,Saturday,11,0,1601.12,Shadowfax,0
+26.0,Jodhpur,Health & Wellness,835.32,COD,342652,9,2,3.5,110.83,691.6,Monday,12,0,724.49,DTDC,1
+38.0,Mumbai,Beauty & Personal Care,412.62,COD,400008,0,0,4.7,124.94,560.4,Tuesday,3,1,287.68,Delhivery,0
+44.0,Lucknow,Electronics,7126.58,COD,226013,5,1,3.6,113.14,251.3,Thursday,11,0,3506.72,Xpressbees,0
+30.0,Patna,Beauty & Personal Care,2869.19,COD,800192,6,2,3.3,117.56,1055.0,Thursday,4,0,917.21,Xpressbees,1
+42.0,Varanasi,Health & Wellness,1103.14,UPI,221677,0,0,3.7,78.52,935.7,Friday,3,1,1087.84,Ecom Express,0
+38.0,Chennai,Home & Kitchen,719.49,UPI,600585,0,0,4.2,50.26,309.7,Friday,4,1,711.42,BlueDart,0
+37.0,Delhi,Electronics,2513.13,Credit Card,110951,4,0,4.9,0.0,376.1,Tuesday,4,0,2513.13,BlueDart,0
+25.0,Mumbai,Footwear,1690.1,COD,400211,7,2,4.1,108.58,524.0,Monday,5,0,1581.52,Shadowfax,0
+28.0,Delhi,Fashion & Apparel,593.41,COD,110419,12,0,3.7,90.88,76.0,Wednesday,1,0,502.53,Delhivery,0
+53.0,Hyderabad,Fashion & Apparel,1394.36,Credit Card,500813,0,0,3.8,0.0,241.1,Friday,12,1,1394.36,Ecom Express,0
+23.0,Nagpur,Fashion & Apparel,1373.89,Wallet,440370,10,8,3.3,0.0,958.7,Wednesday,7,0,742.53,Delhivery,1
+37.0,Lucknow,Fashion & Apparel,1865.89,UPI,226539,4,0,5.0,0.0,120.0,Thursday,3,0,1865.89,Ecom Express,0
+28.0,Bengaluru,Footwear,1091.77,COD,560214,2,0,5.0,83.42,278.4,Wednesday,11,0,1008.35,Ecom Express,0
+21.0,Surat,Footwear,1543.71,COD,395854,1,0,3.7,126.05,1135.3,Wednesday,10,0,1417.66,BlueDart,1
+33.0,Udaipur,Beauty & Personal Care,898.27,COD,313891,0,0,4.1,151.27,1693.1,Sunday,2,1,249.0,Ecom Express,1
+28.0,Surat,Beauty & Personal Care,889.24,COD,395003,5,0,4.4,105.04,750.9,Monday,7,0,784.2,Delhivery,0
+47.0,Hyderabad,Fashion & Apparel,2238.44,Credit Card,500294,0,0,4.1,0.0,236.3,Thursday,12,1,2238.44,Delhivery,0
+18.0,Bengaluru,Beauty & Personal Care,503.34,UPI,560158,3,1,3.5,64.08,312.4,Sunday,8,0,442.82,Delhivery,0
+30.0,Ranchi,Beauty & Personal Care,1892.67,UPI,834645,0,0,4.6,0.0,1731.5,Tuesday,2,1,976.37,Ecom Express,0
+45.0,Kolkata,Health & Wellness,1521.4,Net Banking,700965,0,0,5.0,0.0,207.2,Wednesday,9,1,1521.4,Xpressbees,0
+25.0,Bengaluru,Fashion & Apparel,1009.22,Net Banking,560700,0,0,3.6,52.01,75.4,Tuesday,1,1,1009.22,Xpressbees,1
+24.0,Lucknow,Health & Wellness,2655.13,Wallet,226687,0,0,3.9,0.0,155.4,Friday,4,1,929.57,BlueDart,0
+34.0,Bengaluru,Home & Kitchen,1279.87,UPI,560424,6,2,3.6,0.0,146.2,Wednesday,1,0,1279.87,Xpressbees,0
+22.0,Bengaluru,Home & Kitchen,2403.07,COD,560252,3,1,3.4,121.46,,Sunday,11,0,2281.61,Ecom Express,0
+51.0,Chennai,Beauty & Personal Care,1623.71,COD,600173,2,0,5.0,88.66,154.4,Monday,8,0,1535.05,Ecom Express,0
+39.0,Hyderabad,Home & Kitchen,1493.97,UPI,500082,0,0,3.8,0.0,393.5,Tuesday,10,1,1493.97,Shadowfax,0
+32.0,Mumbai,Footwear,676.82,UPI,400376,0,0,4.0,54.19,437.1,Saturday,11,1,638.32,Delhivery,1
+40.0,Siliguri,Footwear,1346.44,UPI,734540,5,1,5.0,0.0,1466.6,Saturday,1,0,1346.44,Xpressbees,0
+34.0,Kochi,Home & Kitchen,2967.19,COD,682976,2,0,4.2,91.97,302.1,Wednesday,8,0,1437.61,Shadowfax,0
+33.0,Pune,Electronics,2067.66,UPI,411428,0,0,3.6,0.0,422.3,Saturday,12,1,2067.66,Ecom Express,0
+23.0,Kolkata,Fashion & Apparel,923.08,COD,700048,7,3,3.6,104.9,223.8,Thursday,4,0,818.18,Shadowfax,0
+32.0,Kochi,Beauty & Personal Care,575.43,COD,682653,2,0,4.5,91.82,120.0,Tuesday,4,0,483.61,Xpressbees,1
+35.0,Kolkata,Health & Wellness,714.62,COD,700603,0,0,5.0,,71.9,Monday,4,1,613.55,Shadowfax,0
+43.0,Indore,Fashion & Apparel,2088.15,UPI,452476,3,0,4.9,0.0,455.7,Thursday,10,0,2088.15,Delhivery,0
+36.0,Mumbai,Beauty & Personal Care,824.19,UPI,400572,2,1,3.4,51.68,429.9,Saturday,11,0,796.67,Delhivery,0
+31.0,Kochi,Electronics,8936.19,UPI,682865,0,0,4.3,0.0,592.6,Tuesday,4,1,4816.72,BlueDart,0
+48.0,Lucknow,Beauty & Personal Care,796.14,UPI,226387,0,0,4.6,57.19,760.1,Wednesday,4,1,767.89,BlueDart,1
+24.0,Bengaluru,Footwear,2803.1,COD,560687,2,0,3.8,87.06,207.0,Wednesday,5,0,1358.02,Delhivery,0
+39.0,Jodhpur,Health & Wellness,2022.78,UPI,342288,0,0,4.1,0.0,1329.6,Friday,10,1,2022.78,BlueDart,0
+28.0,Nagpur,Home & Kitchen,2869.15,COD,440281,6,1,4.1,108.81,706.5,Sunday,6,0,1380.17,DTDC,1
+25.0,Patna,Electronics,1934.94,Credit Card,800231,0,0,4.3,0.0,1074.2,Tuesday,11,1,1934.94,BlueDart,0
+31.0,Kolkata,Footwear,1747.72,Credit Card,700009,2,1,4.0,0.0,167.3,Monday,8,0,1747.72,Shadowfax,0
+30.0,Patna,Fashion & Apparel,2099.56,UPI,800975,4,0,4.5,0.0,1470.8,Saturday,12,0,1067.53,Ecom Express,0
+18.0,Patna,Beauty & Personal Care,825.4,Credit Card,800343,7,2,3.5,122.8,1735.0,Saturday,10,0,720.85,Xpressbees,0
+31.0,Delhi,Beauty & Personal Care,1471.74,COD,110780,5,4,3.6,81.94,216.7,Tuesday,9,0,1389.8,DTDC,1
+31.0,Mumbai,Electronics,2057.04,Credit Card,400886,3,1,3.7,0.0,272.4,Thursday,12,0,2057.04,DTDC,0
+27.0,Guwahati,Accessories & Jewelry,1140.52,UPI,781622,5,1,4.3,77.96,849.8,Friday,5,0,1081.85,Delhivery,1
+29.0,Delhi,Health & Wellness,2648.89,COD,110593,8,0,4.3,110.13,300.3,Friday,3,0,2538.76,Shadowfax,0
+37.0,Varanasi,Footwear,924.72,Wallet,221652,9,3,4.3,88.31,1089.4,Saturday,9,0,878.3,BlueDart,1
+29.0,Udaipur,Electronics,2292.26,COD,313802,0,0,3.2,140.5,968.8,Thursday,6,1,2151.76,BlueDart,1
+49.0,Chennai,Health & Wellness,1677.11,Net Banking,600835,6,2,3.6,0.0,260.0,Saturday,10,0,1677.11,Xpressbees,0
+29.0,Pune,Accessories & Jewelry,2236.67,Debit Card,411641,4,0,4.3,0.0,343.8,Sunday,9,0,1188.34,Xpressbees,0
+18.0,Bengaluru,Accessories & Jewelry,865.19,UPI,560618,6,0,3.7,67.39,397.2,Saturday,5,0,827.6,Ecom Express,0
+23.0,Chandigarh,Fashion & Apparel,1376.36,COD,160571,0,0,4.4,116.05,626.8,Tuesday,4,1,1260.31,Delhivery,1
+24.0,Varanasi,Fashion & Apparel,1391.68,UPI,221961,2,1,3.6,0.0,,Thursday,9,0,1391.68,Xpressbees,1
+44.0,Delhi,Fashion & Apparel,1738.57,UPI,110605,0,0,3.7,0.0,154.1,Sunday,2,1,1738.57,Ecom Express,0
+31.0,Lucknow,Health & Wellness,1074.01,COD,226074,0,0,3.9,105.88,249.3,Sunday,5,1,968.13,Delhivery,1
+28.0,Bengaluru,Electronics,2042.96,UPI,560141,8,5,3.8,0.0,155.8,Monday,4,0,2042.96,Ecom Express,0
+31.0,Mumbai,Beauty & Personal Care,807.3,COD,400518,0,0,4.2,97.74,15.0,Monday,9,1,709.56,BlueDart,0
+45.0,Chandigarh,Fashion & Apparel,1555.91,COD,160184,4,1,4.2,133.14,794.2,Friday,7,0,1422.77,Delhivery,0
+36.0,Ranchi,Home & Kitchen,1150.05,COD,834827,8,5,2.6,127.87,1025.4,Sunday,9,0,1022.18,Delhivery,1
+24.0,Pune,Accessories & Jewelry,634.65,COD,411167,3,2,3.5,102.57,185.8,Saturday,2,0,532.08,BlueDart,0
+20.0,Ranchi,Beauty & Personal Care,987.39,UPI,834028,0,0,4.6,76.68,857.9,Sunday,9,1,939.34,Delhivery,0
+35.0,Mumbai,Accessories & Jewelry,2426.91,UPI,400826,0,0,3.8,0.0,15.0,Sunday,2,1,2426.91,Xpressbees,0
